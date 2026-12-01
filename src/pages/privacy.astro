@@ -5,43 +5,36 @@ import { SITE } from "../site.config.js";
 ---
 <PageLayout
   title="Privacy Policy"
-  description={`How ${SITE.name} handles data: what the site stores, how advertising cookies from Google and its partners work, and how to opt out.`}
+  description={`How a student's practice data is handled: answers stay on the device, plus analytics, optional ad cookies and email.`}
   updated={pageDates("/privacy/").updated ?? pageDates("/privacy/").published}
 >
-  <p>This policy explains what information {SITE.name} ({SITE.domain}) collects, how it is used and the choices you have. If you have questions, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>{SITE.name} is a study site for students preparing for the SAT and related English tests. It has no accounts, no sign-up and no score history. This policy covers {SITE.domain}.</p>
 
-  <h2>Using the site</h2>
-  <p>You don't need an account to use {SITE.name}. Practice sets run entirely in your browser. The answers you choose are not sent to our servers and are not stored after you leave the page. Your light or dark theme choice is saved in your browser only.</p>
+  <h2>Your answers and scores</h2>
+  <p>Practice questions, timers, calculators and level tests run on your own device. We do not receive your answers, scores or the numbers you type into a calculator, and the site does not keep them: reload the page and they are gone. If you want to track progress, write your results down yourself.</p>
+  <p>Only two settings are remembered, in your browser's local storage: your light or dark theme and your answer to the cookie message.</p>
 
-  <h2>Information you send us</h2>
-  <p>If you email us or use the contact form, we receive your name, email address and message. We use them only to reply and to fix any problem you report. We do not sell or share them.</p>
+  <h2>For students, parents and teachers</h2>
+  <p>This site is not directed at children under 13, and we do not knowingly collect their personal information. Students under 13 should use it with a parent or teacher. Nobody needs to give a name, school or email address to practise, so a class can use the questions without registering anyone. On a shared computer, the next person will see the same theme and cookie choice but not your answers.</p>
 
-  <h2>Server logs</h2>
-  <p>Like most websites, our hosting provider records basic technical data for each request, such as IP address, browser type, the page requested and the time. This is used for security and to keep the site running, and is kept only for a limited time.</p>
+  <h2 id="cookies">Advertising</h2>
+  <p>We intend to show Google AdSense ads to keep the practice free. The ad script loads only after someone presses Accept on the cookie message; after Reject, or with no choice, it is not requested and this site sets no advertising cookies. <button type="button" id="reopen-consent" class="underline text-brand cursor-pointer">Change your choice</button> (a withdrawal takes effect once you reload).</p>
+  <p>With consent, third-party vendors including Google may set cookies such as the DoubleClick cookie and use your visits to this and other websites to select and measure ads and to prevent fraud. Personalised advertising can be switched off in <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a> and, for many other companies, at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>. Google explains <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>. Parents may prefer to press Reject on a student's device.</p>
 
-  <h2 id="cookies">Advertising and cookies</h2>
-  <p>This site is intended to show ads served by Google AdSense and its advertising partners. <strong>The ad code is not loaded until you click Accept on the cookie message.</strong> If you click Reject, or make no choice, no ad script is requested and no advertising cookies are set by this site. Your choice is saved in your browser (local storage) so you are not asked again. <button type="button" id="reopen-consent" class="underline text-brand cursor-pointer">Change your choice</button> (reload the page to apply a withdrawal of consent).</p>
-  <p>If you accept, ads are shown, and:</p>
-  <ul>
-    <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.</li>
-    <li>Google uses the DoubleClick advertising cookie (also called the DART cookie) on sites that use AdSense. It lets Google and its partners serve ads based on your visits to this site and others, and it is also used to measure ads and prevent fraud.</li>
-    <li>You can opt out of personalized advertising by visiting Google's <a href="https://adssettings.google.com" rel="noopener" target="_blank">Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>.</li>
-  </ul>
-  <p>For more on how Google uses data from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use our services</a>. Visitors everywhere, including the European Economic Area, the United Kingdom and Switzerland, are asked for consent before any advertising cookies are used.</p>
+  <h2>Page statistics and hosting</h2>
+  <p>Cloudflare Web Analytics tells us which lessons and question sets are opened and how quickly they load. It runs independently of the advertising choice, and Cloudflare states that it uses no cookies or local storage. As our host, Cloudflare also handles request data, including IP address and browser type, to serve and protect the site.</p>
 
-  <h2>Your privacy rights</h2>
-  <p><strong>EU, EEA, UK and Switzerland (GDPR):</strong> the legal basis for advertising cookies is your consent, which you can withdraw at any time. You may have the right to access, correct, delete, restrict or object to the processing of your personal data, to receive a copy of it, and to complain to your data protection authority.</p>
-  <p><strong>California and other US states (CCPA/CPRA and similar laws):</strong> you may have the right to know what personal information is collected about you, to request its deletion or correction, and to opt out of the sale or sharing of personal information for targeted advertising. Choosing Reject on the cookie message keeps advertising cookies off.</p>
-  <p>To make a request, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We will answer within 30 days and will not treat you differently for exercising these rights.</p>
+  <h2>Reporting a mistake by email</h2>
+  <p>If you tell us a question is wrong, write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. The message reaches us through Cloudflare Email Routing. We use your address and what you wrote to check the question and reply, and for nothing else. We do not sell it. Please do not send us your test registration details or score reports.</p>
 
-  <h2>Children</h2>
-  <p>This site is not directed at children under 13, and we do not knowingly collect personal information from them. This site is for students preparing for college admissions tests and the adults who help them. Students under 13 should use it with a parent or teacher.</p>
+  <h2>Links to test makers</h2>
+  <p>Links to the College Board and other sites lead to services we do not run and whose privacy practices are their own. We are not affiliated with them.</p>
 
-  <h2>Links to other sites</h2>
-  <p>Pages may link to other websites, such as the College Board. Their privacy practices are their own.</p>
+  <h2>Your legal rights</h2>
+  <p><strong>Europe and the UK:</strong> consent is the basis for advertising cookies and can be withdrawn at any time. You can request access to, correction or deletion of, restriction of, or a copy of your personal data, object to its processing, and complain to a supervisory authority. <strong>United States:</strong> depending on your state, including California, you can request to know, correct or delete personal information and opt out of its sale or sharing for targeted advertising. A student, or a parent on their behalf, can email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We reply within 30 days and treat you no differently for asking.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>When this policy changes, the date at the top of the page changes too.</p>
+  <h2>Changes</h2>
+  <p>If the way the site handles data changes, we update this text and its date.</p>
   <script is:inline>
     (function () {
       var b = document.getElementById("reopen-consent");
