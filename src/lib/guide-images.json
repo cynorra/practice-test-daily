@@ -118,5 +118,10 @@
     "alt": "Tree diagram with the main idea at the top supported by three detail boxes beneath it.",
     "figAlt": "Three-part scale: a choice that only covers one detail is too narrow, one that covers the whole passage is just right, and one that claims more than the passage says is too broad.",
     "caption": "Wrong choices usually fail by being too narrow or going beyond the text."
+  },
+  "english-vocabulary-test-everyday-to-advanced-words-in-context": {
+    "alt": "Sentence 'The scientist's explanation was lucid, so even beginners understood it' with the word lucid highlighted and the clue 'even beginners understood it' pointing to the meaning clear.",
+    "figAlt": "Three cards for vocabulary clues: a definition clue that restates the word, a contrast clue that signals an opposite, and an example clue that gives a sample.",
+    "caption": "Check the words next to an unknown word before guessing."
   }
 }

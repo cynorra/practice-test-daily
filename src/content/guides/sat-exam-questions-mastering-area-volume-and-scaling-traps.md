@@ -1,10 +1,10 @@
 ---
 title: "SAT Exam Questions: Mastering Area, Volume and Scaling Traps"
 description: "Review targeted sat exam questions focusing on area, volume and similar figure scaling traps with verified step by step math solutions."
-published: 2026-11-22
+published: 2026-12-07
 tool: math
 draft: false
-draft: true
+draft: false
 updated: 2026-11-18
 ---
 

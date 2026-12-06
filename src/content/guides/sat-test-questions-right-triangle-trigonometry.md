@@ -1,10 +1,10 @@
 ---
 title: "SAT Test Questions: Right Triangle Trigonometry"
 description: "Master right triangle trigonometry for the digital SAT test questions using a clear step-by-step decision procedure and verified math examples."
-published: 2026-11-28
+published: 2026-12-10
 tool: math
 draft: false
-draft: true
+draft: false
 updated: 2026-11-18
 ---
 
