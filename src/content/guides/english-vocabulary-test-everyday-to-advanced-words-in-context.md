@@ -21,3 +21,5 @@ draft: true
 <p>The Common European Framework of Reference divides language proficiency into <code>6</code> distinct levels spanning <code>A1</code> to <code>C2</code> across basic, independent, and proficient user groups.</p>
 <h3>How long does a typical English proficiency test take?</h3>
 <p>Tests like the TOEFL iBT take approximately <code>2</code> hours to complete, spread across reading, listening, speaking, and writing sections containing a total of around <code>120</code> items.</p>
+
+<p>TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS.</p>
