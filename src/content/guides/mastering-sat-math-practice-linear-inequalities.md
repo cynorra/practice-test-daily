@@ -102,8 +102,6 @@ For related coverage, see our guide on [SAT Probability Questions: Two-Way Table
 
 For related coverage, see our guide on [SAT Systems of Equations: Elimination, Substitution and Special Cases](/guides/sat-systems-of-equations/).
 
-For related coverage, see our guide on [SAT Math Practice Test: Mean, Median and Data Questions](/guides/sat-math-practice-test-mean-median-and-data-questions/).
 
 For related coverage, see our guide on [Mastering SAT Math Questions on Ratios and Rates](/guides/mastering-sat-math-questions-on-ratios-and-rates/).
 
-For related coverage, see our guide on [SAT Exam Questions: Mastering Area, Volume and Scaling Traps](/guides/sat-exam-questions-mastering-area-volume-and-scaling-traps/).

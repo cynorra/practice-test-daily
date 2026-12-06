@@ -127,4 +127,3 @@ For related coverage, see our guide on [SAT Vocabulary: 30 Words in Context and 
 
 For related coverage, see our guide on [SAT Reading Questions: Central Ideas and Details](/guides/sat-reading-questions-central-ideas-and-details/).
 
-For related coverage, see our guide on [SAT Writing Practice: Rhetorical Synthesis & Notes](/guides/sat-writing-practice-rhetorical-synthesis-notes/).

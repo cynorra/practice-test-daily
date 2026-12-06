@@ -113,8 +113,6 @@ Graphing is helpful for checking answers and for systems, but most one-variable 
 
 For related coverage, see our guide on [SAT Linear Inequalities: The Sign-Flip Rule and Four Worked Problems](/guides/mastering-sat-math-practice-linear-inequalities/).
 
-For related coverage, see our guide on [SAT Math Practice Test: Mean, Median and Data Questions](/guides/sat-math-practice-test-mean-median-and-data-questions/).
 
-For related coverage, see our guide on [SAT Test Questions: Right Triangle Trigonometry](/guides/sat-test-questions-right-triangle-trigonometry/).
 
 For related coverage, see our guide on [SAT Math Practice: Exponential Functions & Traps](/guides/sat-math-practice-exponential-functions-traps/).

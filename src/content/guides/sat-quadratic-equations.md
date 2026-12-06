@@ -128,8 +128,6 @@ Quadratic equations and functions belong to the Advanced Math domain, one of the
 
 For related coverage, see our guide on [SAT Circle Questions: Arc Length, Sector Area and Circle Equations](/guides/sat-circle-questions/).
 
-For related coverage, see our guide on [SAT Math Prep: Exponent Rules and Practice](/guides/sat-math-prep-exponent-rules-and-practice/).
 
 For related coverage, see our guide on [Mastering SAT Math Questions on Ratios and Rates](/guides/mastering-sat-math-questions-on-ratios-and-rates/).
 
-For related coverage, see our guide on [SAT Test Questions: Right Triangle Trigonometry](/guides/sat-test-questions-right-triangle-trigonometry/).

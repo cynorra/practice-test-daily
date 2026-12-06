@@ -115,6 +115,5 @@ No. "Myself" is a reflexive pronoun, so it needs a subject that refers to the sa
 
 It marks the object of a verb or a preposition in formal English. In speech it is rare, but formal writing and exams still expect it.
 
-For related coverage, see our guide on [English Grammar Rules Adult Learners Get Wrong Most](/guides/english-grammar-rules-adults/).
 
 For related coverage, see our guide on [GRE Vocabulary: How to Learn High-Frequency Words](/guides/gre-vocabulary-study-plan/).
