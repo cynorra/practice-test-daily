@@ -123,5 +123,10 @@
     "alt": "Sentence 'The scientist's explanation was lucid, so even beginners understood it' with the word lucid highlighted and the clue 'even beginners understood it' pointing to the meaning clear.",
     "figAlt": "Three cards for vocabulary clues: a definition clue that restates the word, a contrast clue that signals an opposite, and an example clue that gives a sample.",
     "caption": "Check the words next to an unknown word before guessing."
+  },
+  "pronoun-exam-guide-master-subject-object-and-reflexives": {
+    "alt": "Table of English pronoun forms: subject, object, possessive and reflexive, for I, he, she, we and they.",
+    "figAlt": "Example 'Maria and me went home' tested by removing Maria to get 'me went home', which is wrong, so the correct sentence is 'Maria and I went home'.",
+    "caption": "Remove the other person from the sentence and see which pronoun still sounds right."
   }
 }
