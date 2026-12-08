@@ -69,6 +69,7 @@ const dateArg = process.argv.indexOf('--date');
 const PUBLISH_DATE = dateArg > -1 ? process.argv[dateArg + 1] : new Date().toISOString().slice(0, 10);
 const MAX_OUTPUT_TOKENS = 8192;
 const MIN_WORDS = 900;
+const ETS_DISCLAIMER = 'TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS.';
 
 // ---- evidence: practice items the article must use ---------------------------------------
 
@@ -160,7 +161,9 @@ function assemble(d: Draft, topic: SatTopic, knownSlugs: Set<string>): { md: str
   // Rule 3: unwrap links to guides that don't exist (practice pages under /sat/ always exist).
   body = body.replace(/<a [^>]*href=["'](?:https?:\/\/[^/"']+)?\/guides\/([^"'#?/]+)\/?["'][^>]*>([\s\S]*?)<\/a>/gi, (m, slug, text) => (knownSlugs.has(slug) ? m : text));
   const faq = d.faqs.length ? `\n\n<h2>Frequently asked questions</h2>\n${d.faqs.map((f) => `<h3>${f.question.trim()}</h3>\n<p>${f.answer.trim()}</p>`).join('\n')}` : '';
-  const html = `<div class="key-takeaway"><p><strong>Quick answer:</strong> ${d.quickAnswer.trim()}</p></div>\n\n${figureHtml(topic)}${body}${faq}\n`;
+  let html = `<div class="key-takeaway"><p><strong>Quick answer:</strong> ${d.quickAnswer.trim()}</p></div>\n\n${figureHtml(topic)}${body}${faq}\n`;
+  // tests/english.test.js blocks every deploy if a guide mentions TOEFL without this exact sentence.
+  if (/toefl/i.test(`${d.title} ${d.metaDescription} ${html}`) && !html.includes(ETS_DISCLAIMER)) html += `\n<p><em>${ETS_DISCLAIMER}</em></p>\n`;
   const title = d.title.trim().slice(0, 80);
   const description = d.metaDescription.trim().replace(/\s+/g, ' ');
   const md = `---\ntitle: "${esc(title)}"\ndescription: "${esc(description)}"\npublished: ${PUBLISH_DATE}\ntool: ${topic.tool}\ndraft: true\n---\n\n${html}`;

@@ -1,6 +1,6 @@
 ---
 title: "Pronoun Exam Guide: Master Subject, Object, and Reflexives"
-description: "Prepare for your next pronoun exam with clear rules, wrong-attempt breakdowns, and official practice questions for subject, object, and reflexive forms."
+description: "Prepare for your next pronoun exam with clear rules, wrong-attempt breakdowns, and worked practice questions for subject, object, and reflexive forms."
 published: 2026-12-07
 tool: english
 draft: true
@@ -19,3 +19,5 @@ draft: true
 <p>An English language exam tests grammar, reading, writing, and listening; for example, the TOEFL iBT features 4 sections across about 2 hours, including 12 Writing tasks scored on a 1–6 scale.</p>
 <h3>How do pronoun exam questions test possessive forms?</h3>
 <p>Exam items test whether a student can distinguish possessive determiners requiring a noun from stand-alone possessive pronouns like <code>hers</code> or <code>theirs</code> across 4 distinct answer choices.</p>
+
+<p><em>TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS.</em></p>
