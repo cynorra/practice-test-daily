@@ -127,7 +127,7 @@ interface Draft { title: string; metaDescription: string; quickAnswer: string; b
 const SYSTEM = `You write for ${SITE_NAME}, a free SAT practice site (${SITE_NICHE}). You are precise and plain-spoken. You never invent facts, statistics, studies, quotes, percentiles or score promises. You only state facts about the test that appear in the FACTS block, and you only use practice problems that are supplied to you, with their exact numbers. Return only the requested JSON.`;
 
 function buildPrompt(topic: SatTopic, ex: Example[], plan: KeywordPlan, formBlock: string, candidates: ArticleRow[], feedback = ''): string {
-  const links = candidates.filter((c) => c.status === 'published').slice(0, 25).map((c) => `- /guides/${c.slug}/ — ${c.title}`).join('\n');
+  const links = candidates.filter((c) => c.status === 'published' && !(c.published_at && new Date(c.published_at) > new Date())).slice(0, 25).map((c) => `- /guides/${c.slug}/ — ${c.title}`).join('\n');
   return `Write ${isEnglishTopic(topic) ? 'an English-learning guide' : 'an SAT guide'}.
 Working title: "${topic.title}"
 What this page must deliver that an AI Overview cannot: ${topic.asset}.
@@ -230,7 +230,8 @@ async function main() {
   const corpus = {
     headings: collectHeadingSet(all.map((r) => r.body_md)),
     openings: new Set(all.map((r) => openingKey(r.body_md)).filter(Boolean)),
-    slugs: new Set(all.filter((r) => r.status === 'published').map((r) => r.slug)),
+    // Only guides already live: a link to a later-dated guide fails check-links and blocks the whole deploy.
+    slugs: new Set(all.filter((r) => r.status === 'published' && !(r.published_at && new Date(r.published_at) > new Date())).map((r) => r.slug)),
   };
 
   const topic = TOPICS.find((t) => findTopicIssues(t).length === 0 && !isDuplicateTopic(t.title, titles) && !all.some((r) => r.slug === slugify(t.title)));

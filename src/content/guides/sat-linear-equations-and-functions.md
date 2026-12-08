@@ -115,4 +115,4 @@ For related coverage, see our guide on [SAT Linear Inequalities: The Sign-Flip R
 
 
 
-For related coverage, see our guide on [SAT Math Practice: Exponential Functions & Traps](/guides/sat-math-practice-exponential-functions-traps/).
+For related coverage, see our guide on SAT Math Practice: Exponential Functions & Traps.

@@ -22,4 +22,4 @@ updated: 2026-11-18
 <h3>What is the total score range for sat exam questions?</h3>
 <p>Scores range from 400 to 1600 overall, with each of the two main sections scored separately on a scale from 200 to 800.</p>
 
-For related coverage, see our guide on [SAT Math Practice: Exponential Functions & Traps](/guides/sat-math-practice-exponential-functions-traps/).
+For related coverage, see our guide on SAT Math Practice: Exponential Functions & Traps.
