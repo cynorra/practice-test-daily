@@ -23,6 +23,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, copyFileSync } fr
 import { join } from 'node:path';
 // @ts-ignore plain .mjs shared with tools/content-audit.mjs
 import { gateGuide } from '../lib/content-quality.mjs';
+import { evidenceProblems } from '../lib/evidence-checks.mjs';
 import { initGemini, callGemini, slugify, isDuplicateTopic, fetchAllArticles, upsertArticle, SITE_NAME, SITE_NICHE, type ArticleRow } from './lib/shared';
 import { TOPICS } from './topics';
 import { findTopicIssues, type SatTopic } from './lib/sat-intent';
@@ -149,6 +150,7 @@ FORMAT
 - Internal links: only to the practice pages named above and, if relevant, to these guides (copy the path exactly):
 ${links || '- (none yet)'}
 - Do not start with "In this article", "Whether you", "Are you", or any sentence about the article itself.
+- Evidence rules: no LaTeX or dollar-sign formulas, no durability or "up to N%" claims, and avoid commanding words (never, must, strictly); say what is usual instead.
 - Never claim to be official, never use the words guarantee/guaranteed, never promise a score increase.
 - Finish all paragraphs and sentences cleanly. Do not leave trailing or unfinished sentences.
 ${feedback ? `\nYOUR PREVIOUS DRAFT FAILED THESE CHECKS — fix every one:\n${feedback}\n` : ''}`;
@@ -194,6 +196,8 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   issues.push(...findUnsupportedClaims(plain));
   issues.push(...findTitlePromiseIssues(a.title, a.html));
   issues.push(...findHypeIssues(plain, 'body'));
+  // Evidence rules shared across the sites: raw LaTeX, commanding voice, unsourced durability or percentage claims.
+  issues.push(...evidenceProblems({ title: a.title, description: a.description }, plain, '', { brands: false }).map((e: string) => `evidence: ${e}`));
   issues.push(...findOfficialWording(plain));
   issues.push(...findFieldClaimIssues({ title: a.title, metaDescription: a.description, faqs: d.faqs }));
   issues.push(...findBrokenInternalLinks(a.html, corpus.slugs));
