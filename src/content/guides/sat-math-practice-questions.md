@@ -2,12 +2,13 @@
 title: "SAT Math Practice Questions: 12 Problems Across All Four Domains"
 description: "12 SAT math practice questions covering Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry, each solved step by step with the trap explained."
 published: 2026-11-01
+updated: 2026-12-12
 tool: math
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> SAT math questions come from four domains: Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry. The 12 practice questions below cover all four. Try each one before reading the solution, then practice your weakest skill with a full set.</p></div>
 
-The fastest way to see where you stand in SAT Math is to try a few questions from every domain and notice which ones slow you down. These 12 SAT math practice questions are written in the style of the Digital SAT, and every answer was checked by code before publishing. Each solution shows the steps and names the wrong answer that the question is designed to catch, because on the SAT the wrong choices are rarely random.
+The fastest way to see where you stand in SAT Math is to try a few questions from every domain and notice which ones slow you down. These 12 SAT Math questions are written in the style of the Digital SAT, and every answer was checked by code before publishing. Each solution shows the steps and names the wrong answer that the question is designed to catch, because on the SAT the wrong choices are rarely random.
 
 Work each question on paper first. Cover the solution, pick an answer, then check.
 
@@ -162,7 +163,7 @@ SAT Math questions come from four domains: Algebra, Advanced Math, Problem-Solvi
 
 The Math section has 44 questions in two modules of 22, with 35 minutes for each module.
 
-### Can I use a calculator on SAT math practice questions?
+### Can I use a calculator on SAT Math questions?
 
 On the real test you can use a calculator for every Math question, including the built-in Desmos graphing calculator. For practice, solve by hand first so you understand each step, then use the calculator to check.
 

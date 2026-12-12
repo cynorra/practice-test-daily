@@ -147,9 +147,9 @@ FORMAT
 - WORKED PRACTICE PROBLEMS: You MUST include at least 3 distinct practice problems from the 'PRACTICE ITEMS YOU MUST USE' list below. For each one, reproduce its exact question stem and numbers faithfully, quote the correct answer, and explain the step-by-step solution and wrong-answer traps in detail. Walking through all 3 problems step-by-step ensures thoroughness and meets the 1,200+ word requirement.
 - quickAnswer: 2-3 sentences that answer the title directly with a concrete detail; it is shown in a box at the top.
 - faqs: 3 or 4 questions people actually search. MANDATORY RULE: EVERY FAQ answer MUST include at least one concrete number, test duration/count from facts (e.g. 134 minutes, 44 questions, 2 modules), score range (e.g. 200 to 800), or math formula in <code>. Never write an answer without a number or code token; generic textbook definitions without numbers are strictly rejected.
-- metaDescription: 120-160 characters, MUST include the primary keyword ("${topic.keyword}"), no hype.
+- metaDescription: 120-160 characters, MUST include the primary keyword ("${topic.keyword}"), no hype; do not open with "Master", "Unlock" or "Discover".
 - title: 40-70 characters, MUST include the primary keyword ("${topic.keyword}") naturally, no year, no promises.
-- Primary keyword ("${topic.keyword}") placement: MUST appear naturally in the title, in the metaDescription, in the first 120 words of the body, in at least one <h2> or <h3> heading (or FAQ question), and at least 3 times in the body prose.
+- Primary keyword ("${topic.keyword}") placement: MUST appear naturally in the title, in the metaDescription, in the first 120 words of the body, in at least one <h2> or <h3> heading (or FAQ question), and at least 3 times in the body prose. Never bold the keyword, and never use a bare search phrase (lowercase, like "practice test free") as a heading.
 - Internal links: only to the practice pages named above and, if relevant, to these guides (copy the path exactly):
 ${links || '- (none yet)'}
 - Do not start with "In this article", "Whether you", "Are you", or any sentence about the article itself.
@@ -173,6 +173,18 @@ function assemble(d: Draft, topic: SatTopic, knownSlugs: Set<string>): { md: str
   const description = d.metaDescription.trim().replace(/\s+/g, ' ');
   const md = `---\ntitle: "${esc(title)}"\ndescription: "${esc(description)}"\npublished: ${PUBLISH_DATE}\ntool: ${topic.tool}\ndraft: true\n---\n\n${html}`;
   return { md, html, title, description };
+}
+
+/** Search phrases pasted in as headings or bolded, and "Master ..." meta descriptions: they read as SEO filler to a reviewer. */
+function findKeywordStuffing(html: string, description: string, keyword: string): string[] {
+  const out: string[] = [];
+  const heads = [...html.matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/gi)].map((m) => m[1].replace(/<[^>]+>/g, '').trim());
+  const lower = heads.filter((h) => /^[a-z]/.test(h));
+  if (lower.length) out.push(`headings that are bare search phrases (start lowercase): ${lower.slice(0, 3).join(' | ')}`);
+  const kw = keyword.toLowerCase();
+  if ([...html.matchAll(/<(strong|b)>([^<]+)<\/\1>/gi)].some((m) => m[2].toLowerCase().includes(kw))) out.push(`primary keyword "${keyword}" is bolded; write it as plain text`);
+  if (/^(master|unlock|discover|dive into|explore)\b/i.test(description.trim())) out.push('metaDescription opens with a stock verb (Master/Unlock/Discover); say what the guide covers');
+  return out;
 }
 
 function validate(a: { html: string; title: string; description: string }, d: Draft, topic: SatTopic, ex: Example[], plan: KeywordPlan, corpus: { headings: Set<string>; openings: Set<string>; slugs: Set<string> }): string[] {
@@ -203,6 +215,7 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   issues.push(...evidenceProblems({ title: a.title, description: a.description }, plain, '', { brands: false }).map((e: string) => `evidence: ${e}`));
   // Links only to known publishers (generated drafts invented look-alike domains on another site), and well-formed tables.
   issues.push(...untrustedLinks(a.html, TRUSTED_HOSTS), ...tableProblems(a.html));
+  issues.push(...findKeywordStuffing(a.html, a.description, topic.keyword));
   issues.push(...findOfficialWording(plain));
   issues.push(...findFieldClaimIssues({ title: a.title, metaDescription: a.description, faqs: d.faqs }));
   issues.push(...findBrokenInternalLinks(a.html, corpus.slugs));
