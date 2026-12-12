@@ -1,6 +1,5 @@
 {
   "queue": [
-    "sat-math-practice-test-mean-median-and-data-questions",
     "sat-math-prep-exponent-rules-and-practice",
     "sat-exam-questions-mastering-area-volume-and-scaling-traps",
     "sat-test-questions-right-triangle-trigonometry",
@@ -11,5 +10,6 @@
     "sat-reading-questions-central-ideas-and-details",
     "pronoun-exam-guide-master-subject-object-and-reflexives"
   ],
-  "lastPushed": null
+  "lastPushed": "2026-12-12",
+  "pushedToday": 1
 }
