@@ -110,9 +110,3 @@ Linear equations, linear functions, systems, and inequalities make up the Algebr
 ### Should I use Desmos for linear equations?
 
 Graphing is helpful for checking answers and for systems, but most one-variable linear equations are faster by hand. Practice both so you can choose quickly.
-
-For related coverage, see our guide on [SAT Linear Inequalities: The Sign-Flip Rule and Four Worked Problems](/guides/mastering-sat-math-practice-linear-inequalities/).
-
-
-
-For related coverage, see our guide on SAT Math Practice: Exponential Functions & Traps.

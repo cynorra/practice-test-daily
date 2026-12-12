@@ -98,5 +98,3 @@ ETS says writing assistance software is not permitted during the test. Read the 
 ### Do I have to take all four sections?
 
 Yes. ETS says that if you do not complete at least one question or task in each section, your test will not be scored.
-
-For related coverage, see our guide on [TOEFL vs IELTS: Differences in Format, Scoring and Acceptance](/guides/toefl-vs-ielts/).

@@ -20,5 +20,3 @@ updated: 2026-11-18
 <p>The test has two main sections: Reading and Writing followed by Math, yielding a total testing time of about 134 minutes across 4 total modules.</p>
 <h3>What is the total score range for SAT questions?</h3>
 <p>Scores range from 400 to 1600 overall, with each of the two main sections scored separately on a scale from 200 to 800.</p>
-
-For related coverage, see our guide on SAT Math practice: Exponential Functions & Traps.

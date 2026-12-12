@@ -35,11 +35,13 @@ const articles: Loader = {
           draft: false,
         },
       });
+      // Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
+      const body = row.body_md.replace(/\n*For related coverage, see our guide on [^\n]*/g, "");
       store.set({
         id: row.slug,
         data,
-        body: row.body_md,
-        rendered: await renderMarkdown(row.body_md),
+        body,
+        rendered: await renderMarkdown(body),
         digest: generateDigest(row),
       });
     }

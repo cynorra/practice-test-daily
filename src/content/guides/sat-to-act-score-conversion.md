@@ -119,5 +119,3 @@ ACT's concordance page does not say. We did not find a statement either way, so 
 ### Why do the tables give a range of SAT scores for one ACT score?
 
 The SAT scale has many more score points than the ACT's 1–36 scale, so several SAT totals map to the same ACT composite.
-
-For related coverage, see our guide on [Mastering SAT Practice Through Skill-Based Prep](/guides/mastering-sat-practice-through-skill-based-prep/).

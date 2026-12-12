@@ -121,9 +121,3 @@ No. Every correct answer is supported by the passage itself. If a choice needs i
 
 Choosing an answer that's true or reasonable but doesn't match what the question asks, such as a detail when the question wants the main idea, or a claim that goes further than the text.
 
-For related coverage, see our guide on [SAT Transitions Questions: Transition Words and How to Choose Them](/guides/sat-transitions-questions/).
-
-For related coverage, see our guide on [SAT Vocabulary: 30 Words in Context and How the Test Uses Them](/guides/sat-vocabulary-words-in-context/).
-
-For related coverage, see our guide on [SAT Reading Questions: Central Ideas and Details](/guides/sat-reading-questions-central-ideas-and-details/).
-

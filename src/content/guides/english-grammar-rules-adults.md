@@ -131,5 +131,3 @@ Collect the corrections from your teacher or from a language exchange partner, a
 ### Is it a mistake to end a sentence with a preposition?
 
 No. "Who did you give it to?" is natural English, and in formal writing "To whom did you give it?" is also correct. Choose the form that suits your audience.
-
-For related coverage, see our guide on [How to Improve Your English Vocabulary: A 30-Day Plan](/guides/how-to-improve-english-vocabulary/).

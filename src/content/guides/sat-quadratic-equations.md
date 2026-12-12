@@ -126,8 +126,3 @@ It's worth memorizing. It isn't needed often, but when a quadratic doesn't facto
 
 Quadratic equations and functions belong to the Advanced Math domain, one of the four Math domains, along with exponential functions and equivalent expressions.
 
-For related coverage, see our guide on [SAT Circle Questions: Arc Length, Sector Area and Circle Equations](/guides/sat-circle-questions/).
-
-
-For related coverage, see our guide on [Mastering SAT Math Questions on Ratios and Rates](/guides/mastering-sat-math-questions-on-ratios-and-rates/).
-

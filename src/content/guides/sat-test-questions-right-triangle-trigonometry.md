@@ -20,5 +20,3 @@ updated: 2026-11-18
 <p>You should practice by working through specific problem types and mastering core formulas like the Pythagorean theorem <code>a^2 + b^2 = c^2</code> and trigonometric ratios across the 22 questions in each Math module.</p>
 <h3>What is the scoring scale for the digital SAT?</h3>
 <p>The total score ranges from 400 to 1600. Each of the two main sections, Reading and Writing and Math, is scored separately on a scale from 200 to 800.</p>
-
-For related coverage, see our guide on [SAT questions: Mastering Area, Volume and Scaling Traps](/guides/sat-exam-questions-mastering-area-volume-and-scaling-traps/).

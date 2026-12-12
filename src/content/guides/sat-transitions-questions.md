@@ -118,5 +118,3 @@ No. They test logic, not grammar rules. They're part of the Expression of Ideas 
 
 Know at least one word from each group: contrast (however), addition (moreover), cause and effect (therefore), example (for instance), sequence (subsequently), and clarification (in other words). Knowing the groups matters more than memorizing long lists.
 
-For related coverage, see our guide on [SAT Reading Questions: Central Ideas and Details](/guides/sat-reading-questions-central-ideas-and-details/).
-

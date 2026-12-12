@@ -149,5 +149,3 @@ Use a colon only when the part before it is a complete sentence and the part aft
 ### What is the fastest way to improve at SAT grammar?
 
 Learn the rules on this page, then practice one rule at a time, naming the rule before you answer each question and reading the explanation for every choice.
-
-For related coverage, see our guide on [SAT Transitions Questions: Transition Words and How to Choose Them](/guides/sat-transitions-questions/).
