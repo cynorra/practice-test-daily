@@ -36,7 +36,13 @@ const articles: Loader = {
         },
       });
       // Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
-      const body = row.body_md.replace(/\n*For related coverage, see our guide on [^\n]*/g, "");
+      // Also drop two stock lines stamped into many guides: the affiliation notice (the footer carries it)
+      // and the identical "come from College Board's own description(s)" intro above each sources list.
+      const body = row.body_md
+        .replace(/\n*For related coverage, see our guide on [^\n]*/g, "")
+        .replace(/\n*(?:The explanations, examples and practice questions are our own\. )?This site is independent and not affiliated with College Board\.[^\n]*/g, "")
+        .replace(/\n*The [^\n]{0,80} in this guide come from College Board[’']s own descriptions?(?: of the test)?, last checked on [^\n]*:[ \t\r]*(?=\n|$)/g, "")
+        .replace(/<p>The [^<]{0,80} in this guide come from College Board[’']s own descriptions?(?: of the test)?, last checked on [^<]*:<\/p>\s*/g, "");
       store.set({
         id: row.slug,
         data,
