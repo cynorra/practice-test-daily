@@ -23,7 +23,10 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, copyFileSync } fr
 import { join } from 'node:path';
 // @ts-ignore plain .mjs shared with tools/content-audit.mjs
 import { gateGuide } from '../lib/content-quality.mjs';
-import { evidenceProblems } from '../lib/evidence-checks.mjs';
+import { evidenceProblems, untrustedLinks, tableProblems } from '../lib/evidence-checks.mjs';
+
+// Publishers a guide may link to (.gov is always allowed).
+const TRUSTED_HOSTS = ["collegeboard.org", "ets.org", "ielts.org", "act.org", "cambridge.org", "purdue.edu", "coe.int", "merriam-webster.com", "britannica.com", "khanacademy.org", "ed.gov", "uworld.com", "oxfordlearnersdictionaries.com", "britishcouncil.org"];
 import { initGemini, callGemini, slugify, isDuplicateTopic, fetchAllArticles, upsertArticle, SITE_NAME, SITE_NICHE, type ArticleRow } from './lib/shared';
 import { TOPICS } from './topics';
 import { findTopicIssues, type SatTopic } from './lib/sat-intent';
@@ -198,6 +201,8 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   issues.push(...findHypeIssues(plain, 'body'));
   // Evidence rules shared across the sites: raw LaTeX, commanding voice, unsourced durability or percentage claims.
   issues.push(...evidenceProblems({ title: a.title, description: a.description }, plain, '', { brands: false }).map((e: string) => `evidence: ${e}`));
+  // Links only to known publishers (generated drafts invented look-alike domains on another site), and well-formed tables.
+  issues.push(...untrustedLinks(a.html, TRUSTED_HOSTS), ...tableProblems(a.html));
   issues.push(...findOfficialWording(plain));
   issues.push(...findFieldClaimIssues({ title: a.title, metaDescription: a.description, faqs: d.faqs }));
   issues.push(...findBrokenInternalLinks(a.html, corpus.slugs));
