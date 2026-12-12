@@ -24,6 +24,8 @@ import { join } from 'node:path';
 // @ts-ignore plain .mjs shared with tools/content-audit.mjs
 import { gateGuide } from '../lib/content-quality.mjs';
 import { evidenceProblems, untrustedLinks, tableProblems } from '../lib/evidence-checks.mjs';
+// @ts-ignore shared JS module
+import { styleProblems } from '../lib/style-checks.mjs';
 
 // Publishers a guide may link to (.gov is always allowed).
 const TRUSTED_HOSTS = ["collegeboard.org", "ets.org", "ielts.org", "act.org", "cambridge.org", "purdue.edu", "coe.int", "merriam-webster.com", "britannica.com", "khanacademy.org", "ed.gov", "uworld.com", "oxfordlearnersdictionaries.com", "britishcouncil.org"];
@@ -215,6 +217,7 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   issues.push(...evidenceProblems({ title: a.title, description: a.description }, plain, '', { brands: false }).map((e: string) => `evidence: ${e}`));
   // Links only to known publishers (generated drafts invented look-alike domains on another site), and well-formed tables.
   issues.push(...untrustedLinks(a.html, TRUSTED_HOSTS), ...tableProblems(a.html));
+  issues.push(...styleProblems({ title: a.title, description: a.description, body: a.html }).map((e: string) => `style: ${e}`));
   issues.push(...findKeywordStuffing(a.html, a.description, topic.keyword));
   issues.push(...findOfficialWording(plain));
   issues.push(...findFieldClaimIssues({ title: a.title, metaDescription: a.description, faqs: d.faqs }));

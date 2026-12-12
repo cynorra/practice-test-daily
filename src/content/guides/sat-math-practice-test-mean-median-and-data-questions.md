@@ -1,6 +1,6 @@
 ---
 title: "Mean, Median and Missing Values: SAT Data Questions Worked Through"
-description: "How to find a median from an unsorted list, solve for a missing value from a mean, and avoid the mistakes the SAT builds its wrong answers on."
+description: "How to find a median from an unsorted list, solve for a missing value from a mean, and spot the traps behind the wrong answer choices."
 published: 2026-12-08
 updated: 2026-12-12
 tool: math
