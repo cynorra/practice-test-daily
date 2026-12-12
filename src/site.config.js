@@ -42,7 +42,7 @@ export const AUTHOR = {
   linkedin: "https://www.linkedin.com/in/ernsmsr/",
   github: "https://github.com/cynorra",
   shortBio:
-    "Computer engineer (M.Sc. student at Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering. Writes the question generators on this site and the explanations behind every answer; each math question is checked by code before it is published.",
+    "Computer engineer (M.Sc. Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering. Writes the question generators on this site and the explanations behind every answer; each math question is checked by code before it is published.",
 };
 
 export const NAV = [
