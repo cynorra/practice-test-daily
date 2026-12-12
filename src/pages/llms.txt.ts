@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
 
 > ${SITE.description} Written by ${AUTHOR.name}. Independent; not affiliated with College Board or ETS. Questions are original practice, not official questions.
 
-## SAT Math practice (generated questions, answers verified by code)
+## SAT Math practice (new numbers each set, answers double-checked)
 
 ${mathSkills().map((s) => `- [${s.name}](${u(s.href)}): ${s.domain}`).join("\n")}
 

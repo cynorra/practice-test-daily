@@ -3,10 +3,9 @@
 // example, the practice set and links to the rest of the domain.
 import HubLayout from "../../layouts/HubLayout.astro";
 import Quiz from "./Quiz.tsx";
-import Faq from "../Faq.astro";
 import { LESSONS } from "../../lib/quiz/lessons.js";
 import { pageDates } from "../../page-dates.js";
-import { faqSchema, webAppSchema } from "../../lib/schema.js";
+import { webAppSchema } from "../../lib/schema.js";
 import { CHECKED } from "../../lib/data/sources.js";
 
 interface Props {
@@ -26,11 +25,7 @@ const crumbs = [{ name: "Home", path: "/" }, { name: `SAT ${sectionName}`, path:
 const ex = questions[0];
 const LET = ["A", "B", "C", "D"];
 const sameDomain = siblings.filter((s) => s.domain === skill.domain && s.key !== skill.key);
-const faq = [
-  { q: `Is this ${skill.name.toLowerCase()} practice like the real SAT?`, a: `The questions follow the format of the digital SAT's ${skill.domain} domain: ${section === "math" ? "four answer choices built from common mistakes" : "a short text with one blank or question and four choices"}. They are written for this site; they are not official College Board questions.` },
-  ...(generated ? [{ q: "How many practice questions are there?", a: "As many as you want. Each math question is generated from a template with new numbers, and its answer is checked by code. Use \"New set\" for another ten." }] : []),
-  { q: "Where is the domain on the test?", a: `${skill.domain} is one of the four content domains of the SAT ${sectionName} section, alongside ${(section === "math" ? ["Algebra", "Advanced Math", "Problem-Solving and Data Analysis", "Geometry and Trigonometry"] : ["Information and Ideas", "Craft and Structure", "Expression of Ideas", "Standard English Conventions"]).filter((x) => x !== skill.domain).join(", ")}.` },
-];
+
 ---
 <HubLayout
   topic={section}
@@ -48,7 +43,7 @@ const faq = [
     { label: "Questions here", value: generated ? "10 per set, unlimited sets" : `${questions.length}` },
     { label: "Explanations", value: "Every choice" },
   ]}
-  extraSchema={[webAppSchema({ name: `${skill.name} SAT practice`, description: L.description, path: skill.href }), faqSchema(faq)]}
+  extraSchema={[webAppSchema({ name: `${skill.name} SAT practice`, description: L.description, path: skill.href })]}
 >
   <h2>The rules that solve most questions</h2>
   <ul>{L.rules.map((r: string) => <li>{r}</li>)}</ul>
@@ -64,7 +59,6 @@ const faq = [
   </div>
 
   <h2 id="practice-set">Practice set</h2>
-  <p>Answer each question to see whether you're right and why{generated ? ". When you finish, draw a new set: the numbers change every time" : ""}.</p>
   <div class="not-prose">
     <Quiz client:visible questions={questions} skill={skill.key} generated={generated} />
   </div>
@@ -76,5 +70,4 @@ const faq = [
     </>
   )}
 
-  <Faq items={faq} />
 </HubLayout>

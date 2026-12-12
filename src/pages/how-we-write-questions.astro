@@ -11,15 +11,15 @@ const rwCount = r.reduce((n, s) => n + s.count, 0);
   topic="strategy"
   title="How We Write and Check Our SAT Practice Questions"
   h1="How we write and check our questions"
-  description="How Practice Tests Daily's SAT practice questions are made: hand-written templates, answers verified by code, wrong choices built from real mistakes, and no copied official questions."
-  lead={`Every question on this site is original. ${m} math skills generate new questions from templates and are verified by code; ${rwCount} Reading and Writing questions are written and reviewed by hand. None are copied from official tests or other prep sites.`}
+  description="How Practice Tests Daily's SAT practice questions are made: hand-written question designs, answers verified by code, wrong choices built from real mistakes, and no copied official questions."
+  lead={`Every question on this site is original. ${m} math skills use a question design I wrote by hand, with new numbers in each set and every answer checked a second way; ${rwCount} Reading and Writing questions are written and reviewed by hand. None are copied from official tests or other prep sites.`}
   published={d.published}
   updated={d.updated}
   checked={CHECKED}
 >
-  <h2>Math: templates checked by code</h2>
-  <p>Each math skill has a template written by hand: the shape of the question, how its numbers are chosen, how the explanation is worded and which mistakes the wrong choices represent. Numbers are chosen so the answer comes out exact, without awkward decimals.</p>
-  <p>Every template also has an independent check, written to solve the problem a different way. For an equation, the check substitutes the answer back into both sides; for a probability, it recounts from the table; for an equivalent expression, it evaluates both expressions at a test value. Our test suite generates hundreds of questions for every skill and fails if any check disagrees with the key, if two choices are the same, or if any text is malformed. A template that fails never ships.</p>
+  <h2>Math: hand-built question designs, checked twice</h2>
+  <p>Each math skill has a question design I wrote by hand: the shape of the question, how its numbers are chosen, how the explanation is worded and which mistakes the wrong choices represent. Numbers are chosen so the answer comes out exact, without awkward decimals.</p>
+  <p>Every design also has an independent check, written to solve the problem a different way. For an equation, the check substitutes the answer back into both sides; for a probability, it recounts from the table; for an equivalent expression, it evaluates both expressions at a test value. Our test suite generates hundreds of questions for every skill and fails if any check disagrees with the key, if two choices are the same, or if any text is malformed. A template that fails never ships.</p>
 
   <h2>Wrong answers that teach</h2>
   <p>Random wrong answers teach nothing. Ours come from specific errors: a sign flipped while moving a term, a percent change divided by the new value instead of the old one, a median taken from an unsorted list. When you pick a wrong choice, the explanation tells you which mistake leads there.</p>
