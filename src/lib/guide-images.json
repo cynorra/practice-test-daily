@@ -138,5 +138,10 @@
     "alt": "Bar chart of the data set 3, 5, 6, 8 and 28 with the median 6 and the mean 10 marked, showing the outlier 28 pulls the mean above the median.",
     "figAlt": "Steps for finding a missing value: five numbers have a mean of 12 so the total is 60; four known numbers sum to 48, so the fifth number is 12.",
     "caption": "Turn the mean into a total, subtract what you know, and what is left is the missing value."
+  },
+  "english-verb-exam-practice-past-present-perfect": {
+    "alt": "Timeline comparing past simple 'She visited Rome in 2019' with present perfect 'She has visited Rome twice' and present simple 'She visits Rome every year'.",
+    "figAlt": "Four groups of time clue words: yesterday and ago for past simple, since and already for present perfect, every day and usually for present simple, and tomorrow and next week for future.",
+    "caption": "Look for the time word first, then choose the verb form."
   }
 }
