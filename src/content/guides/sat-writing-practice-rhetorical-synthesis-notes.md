@@ -20,3 +20,6 @@ draft: false
 <p>Reading and Writing practice involves solving questions in the Expression of Ideas and Standard English Conventions domains, testing skills like rhetorical synthesis, clause structure, and punctuation across 2 modules of 27 questions each.</p>
 <h3>Is there a practice sat test available?</h3>
 <p>Yes, official full-length practice tests are available on Bluebook, reflecting the exact digital format of 54 Reading and Writing questions (64 minutes) and 44 Math questions (70 minutes) for a total time of 134 minutes.</p>
+
+<h2>Sources</h2>
+<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing/types" rel="noopener">College Board — SAT Reading and Writing (Expression of Ideas)</a>, College Board. Published specifications for Rhetorical Synthesis bullet-note questions.</li></ul>

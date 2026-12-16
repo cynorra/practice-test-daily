@@ -7,7 +7,7 @@ tool: math
 draft: false
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> When solving data analysis questions on an practice test, the median requires placing values in order first, while the mean requires taking the total sum divided by the number of items. A standard strategy for finding a missing value is setting the target total equal to <code>n &times; mean</code> and subtracting the known sum.</p></div>
+<div class="key-takeaway"><p><strong>Quick answer:</strong> When solving data analysis questions on a practice test, the median requires placing values in order first, while the mean requires taking the total sum divided by the number of items. A standard strategy for finding a missing value is setting the target total equal to <code>n &times; mean</code> and subtracting the known sum.</p></div>
 
 <figure class="guide-figure"><img src="/images/guides/topic-one-variable-data-figure.png" alt="Steps for finding a missing value: five numbers have a mean of 12 so the total is 60; four known numbers sum to 48, so the fifth number is 12." width="1000" height="560" loading="lazy" decoding="async"><figcaption>Turn the mean into a total, subtract what you know, and what is left is the missing value.</figcaption></figure>
 
@@ -15,8 +15,11 @@ draft: false
 
 <h2>Frequently asked questions</h2>
 <h3>Are there official practice tests with answer keys?</h3>
-<p>Official practice PDFs from College Board provide full tests formatted with complete answer keys. The Math portion comprises <code>44</code> total questions across two <code>35</code>-minute modules, scored between <code>200</code> and <code>800</code> points.</p>
+<p>Published practice PDFs from College Board provide full tests formatted with complete answer keys. The Math portion comprises <code>44</code> total questions across two <code>35</code>-minute modules, scored between <code>200</code> and <code>800</code> points.</p>
 <h3>What is Practice Test 4 in Bluebook?</h3>
 <p>Practice Test 4 is one of the official full-length adaptive tests provided in the Bluebook app. It reflects the standard timing of <code>70</code> total minutes for Math across <code>44</code> questions.</p>
 <h3>Which practice test is the hardest?</h3>
 <p>Difficulty varies by student background, but hard questions often appear in Module 2 when adaptive routing places test takers in the higher-difficulty pathway after Module 1. Each Math module contains <code>22</code> questions answered in <code>35</code> minutes.</p>
+
+<h2>Sources</h2>
+<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — Problem-Solving and Data Analysis Domain</a>, College Board. Published Digital SAT Math specifications for one-variable distributions, mean and median.</li><li><a href="https://satsuite.collegeboard.org/sat/what-to-bring-do/calculator-policy" rel="noopener">College Board — Digital SAT Calculator Policy (Desmos)</a>, College Board. Rules for the built-in graphing calculator across both Math modules.</li></ul>

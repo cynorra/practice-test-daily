@@ -20,3 +20,6 @@ draft: false
 <p>The Digital SAT Math section presents <code>44</code> questions divided across <code>2</code> modules. Test takers have <code>70</code> minutes total (<code>35</code> minutes per module) to answer multiple-choice and student-produced response items scored from <code>200</code> to <code>800</code>.</p>
 <h3>How to get better at sat math exponential questions?</h3>
 <p>Memorize the general exponential form <code>f(x) = a · b^x</code>, where <code>a</code> is the initial value and <code>b</code> is the growth or decay factor. Always calculate <code>b^x</code> first before multiplying by <code>a</code> to avoid order-of-operations errors.</p>
+
+<h2>Sources</h2>
+<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — Digital SAT Math Specifications (Advanced Math)</a>, College Board. Published domain description for nonlinear and exponential functions.</li></ul>

@@ -20,3 +20,6 @@ updated: 2026-11-18
 <p>The test has two main sections: Reading and Writing followed by Math, yielding a total testing time of about 134 minutes across 4 total modules.</p>
 <h3>What is the total score range for SAT questions?</h3>
 <p>Scores range from 400 to 1600 overall, with each of the two main sections scored separately on a scale from 200 to 800.</p>
+
+<h2>Sources</h2>
+<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — SAT Math Content Domains (Geometry and Trigonometry)</a>, College Board. Published scope for area, volume and scaling questions on the Digital SAT.</li></ul>

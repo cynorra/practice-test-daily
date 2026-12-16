@@ -88,3 +88,7 @@ Review each word on a schedule (after about a day, a week and a month), and use 
 ### Should I translate new words into my first language?
 
 A translation can help at first. Over time, try to add a short English meaning and an example sentence, because that moves you away from translating and toward thinking in English.
+
+## Sources
+
+- [Merriam-Webster Dictionary & Word Roots](https://www.merriam-webster.com/), Merriam-Webster. Standard American English definitions, etymologies and usage notes.

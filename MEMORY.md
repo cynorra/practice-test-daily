@@ -1,0 +1,22 @@
+# PracticeTestsDaily (`practicetestsdaily.com`) — Project Memory & Change Log
+
+## Editorial & AdSense Rules
+- **No duplicate / colliding live pages:** Before promoting a draft from `rewrite-queue.json`, verify no published guide already covers the same worked problem set or topic.
+- **Primary sources on every published guide:** Every published SAT/GRE/English guide must cite an official external source (College Board SAT Suite domain specs, Desmos calculator policy, ETS, Purdue OWL, Merriam-Webster).
+- **No quality-gate weakening:** Keep all existing audit/test checks untouched.
+
+---
+
+## Change Log
+
+### 2026-12-16 — Deduplication & External Primary Sources
+1. **Removed exact live duplicate:** Deleted `src/content/guides/sat-math-practice-test-mean-and-median-questions.md` (which duplicated the exact same 4 worked problems and figure as the already-published `sat-math-practice-test-mean-median-and-data-questions.md` and had a 27-vs-22 Math module typo). Fixed minor typo (`an practice test` → `a practice test`) in the kept guide.
+2. **Added official external primary sources to all 8 published guides that lacked them (0 / 32 remaining without external sources):**
+   - `english-grammar-rules-adults.md` (Purdue OWL)
+   - `how-to-improve-english-vocabulary.md` (Merriam-Webster)
+   - `sat-exam-questions-mastering-area-volume-and-scaling-traps.md` (College Board)
+   - `sat-math-practice-exponential-functions-traps.md` (College Board)
+   - `sat-math-practice-test-mean-median-and-data-questions.md` (College Board + Desmos policy)
+   - `sat-math-prep-exponent-rules-and-practice.md` (College Board)
+   - `sat-test-questions-right-triangle-trigonometry.md` (College Board)
+   - `sat-writing-practice-rhetorical-synthesis-notes.md` (College Board)

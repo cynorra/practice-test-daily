@@ -20,3 +20,6 @@ updated: 2026-11-18
 <p>You should practice by working through specific problem types and mastering core formulas like the Pythagorean theorem <code>a^2 + b^2 = c^2</code> and trigonometric ratios across the 22 questions in each Math module.</p>
 <h3>What is the scoring scale for the digital SAT?</h3>
 <p>The total score ranges from 400 to 1600. Each of the two main sections, Reading and Writing and Math, is scored separately on a scale from 200 to 800.</p>
+
+<h2>Sources</h2>
+<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — SAT Geometry and Trigonometry Domain</a>, College Board. Published test blueprint for right-triangle ratios, special triangles and complementary angles.</li></ul>

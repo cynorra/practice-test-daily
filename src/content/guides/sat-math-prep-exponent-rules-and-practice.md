@@ -25,3 +25,6 @@ draft: false
 <p>Free practice tools let you master key domain rules like exponent properties <code>(xᵃ)ᵇ = xᵃ ˣ ᵇ</code> and review performance across the <code>200</code> to <code>800</code> score range without cost.</p>
 <h3>What is the best SAT Math preparation book strategy for exponent questions?</h3>
 <p>The best prep book strategy involves breaking down multi-term algebraic expressions into isolated steps, evaluating constant powers like <code>5³ = 125</code> before applying variable rules.</p>
+
+<h2>Sources</h2>
+<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — Digital SAT Math Domain Overview</a>, College Board. Published Advanced Math coverage for equivalent expressions, radicals and rational exponents.</li></ul>
