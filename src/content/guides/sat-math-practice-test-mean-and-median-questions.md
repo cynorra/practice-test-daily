@@ -1,9 +1,9 @@
 ---
 title: "SAT Math Practice Test: Mean and Median Questions"
 description: "Take an SAT math practice test module on mean, median, and missing values with step-by-step solutions to avoid common data analysis traps."
-published: 2026-12-12
+published: 2026-12-16
 tool: math
-draft: true
+draft: false
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Data questions on the SAT evaluate your ability to compute the arithmetic mean, locate the median of sorted data sets, and calculate missing data points using totals. The primary mistake students make on median questions is failing to sort the numbers in ascending order before identifying the middle value.</p></div>
