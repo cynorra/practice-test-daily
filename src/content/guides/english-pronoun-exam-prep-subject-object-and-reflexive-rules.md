@@ -1,9 +1,9 @@
 ---
 title: "English Pronoun Exam Prep: Subject, Object, and Reflexive Rules"
 description: "Prepare for your next English pronoun exam with clear rules, worked practice questions, and trap analysis for subject, object, and reflexive forms."
-published: 2026-12-08
+published: 2026-12-17
 tool: english
-draft: true
+draft: false
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> A pronoun replaces a noun in a sentence, changing its form based on whether it functions as a subject, an object, a possessive, or a reflexive element. Succeeding on a pronoun exam requires identifying sentence structure, checking prepositional objects, and selecting independent possessive pronouns like <code>hers</code> or <code>theirs</code> over determiners.</p></div>
