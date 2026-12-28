@@ -143,5 +143,10 @@
     "alt": "Timeline comparing past simple 'She visited Rome in 2019' with present perfect 'She has visited Rome twice' and present simple 'She visits Rome every year'.",
     "figAlt": "Four groups of time clue words: yesterday and ago for past simple, since and already for present perfect, every day and usually for present simple, and tomorrow and next week for future.",
     "caption": "Look for the time word first, then choose the verb form."
+  },
+  "sat-math-practice-guide-to-linear-inequalities-and-sign-traps": {
+    "alt": "Number line showing the solution x < −2 to the inequality 3 − 2x > 7, with an open circle at −2 and shading to the left, and the steps showing the sign flip.",
+    "figAlt": "Four number lines showing x less than 1 (open circle, shade left), x less than or equal to 1 (closed circle, shade left), x greater than 1 (open circle, shade right), and x greater than or equal to 1 (closed circle, shade right).",
+    "caption": "Strict inequalities use an open circle; inequalities that include equality use a closed circle."
   }
 }
