@@ -1,122 +1,111 @@
 ---
-title: "SAT Practice: Daily Skill Prep for Math, Reading and Writing"
-description: "A daily SAT practice routine built around the eight test domains: a 45-minute session, an 8-day rotation, timed set sizes and three worked questions."
+title: "SAT Practice in 20 Minutes a Day: An Eight-Day Skill Rotation"
+description: "A short daily routine that visits all eight SAT domains in turn, with a method for reviewing mistakes and three sample items from the rotation."
 published: 2026-11-06
-tool: strategy
+updated: 2026-12-29
+tool: math
+draft: false
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> Good SAT practice is one skill per day, not a random mix. Spend 45 minutes: 5 on yesterday's error log, 30 on a timed set of one domain (25 Reading and Writing questions or 18 Math questions), and 10 reviewing every miss. Rotate through the eight domains so each one comes back every 8 days.</p></div>
+Full practice tests are valuable and tiring, so most students take few of them. The gaps between them are where skills are built. This routine asks for twenty minutes and gives each part of the test a regular turn.
 
-Most students who "practice every day" are really doing a random mix: a few algebra questions, a grammar question, a passage. It feels productive, but it hides the pattern in your mistakes. The Digital SAT is built from eight skill domains, four in Reading and Writing and four in Math, so a daily routine that visits one domain at a time shows you exactly where the points are leaking.
+It differs from a [six-week study plan](/guides/sat-study-plan/), which schedules the whole preparation period. This is what you do inside a single sitting.
 
-This guide gives you a session you can repeat, a rotation that covers all eight domains, set sizes that match the real clock, and three worked questions so you can see the review step in action.
+## The eight days
 
-## The numbers your practice should match
+The test has four domains in Reading and Writing and four in Math. Alternate between the sections so that neither goes cold.
 
-The real test has four timed modules, and your daily sets should use the same time per question.
+<div class="table-wrap"><table>
+<thead><tr><th>Day</th><th>Domain</th><th>A place to practise</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Algebra</td><td><a href="/sat/math/linear-functions/">linear functions</a></td></tr>
+<tr><td>2</td><td>Information and Ideas</td><td><a href="/sat/reading-writing/central-ideas-and-details/">central ideas</a></td></tr>
+<tr><td>3</td><td>Advanced Math</td><td><a href="/sat/math/quadratic-equations/">quadratics</a></td></tr>
+<tr><td>4</td><td>Craft and Structure</td><td><a href="/sat/reading-writing/words-in-context/">words in context</a></td></tr>
+<tr><td>5</td><td>Problem-Solving and Data Analysis</td><td><a href="/sat/math/percentages/">percentages</a></td></tr>
+<tr><td>6</td><td>Expression of Ideas</td><td><a href="/sat/reading-writing/transitions/">transitions</a></td></tr>
+<tr><td>7</td><td>Geometry and Trigonometry</td><td><a href="/sat/math/circles/">circles</a></td></tr>
+<tr><td>8</td><td>Standard English Conventions</td><td><a href="/sat/reading-writing/boundaries/">boundaries</a></td></tr>
+</tbody></table></div>
 
-| Section | Modules | Questions per module | Minutes per module | Seconds per question |
-| --- | --- | --- | --- | --- |
-| Reading and Writing | 2 | 27 | 32 | about 71 |
-| Math | 2 | 22 | 35 | about 95 |
+On day 9, return to Algebra with a different skill from that domain.
 
-The arithmetic is `32 × 60 ÷ 27 = 71.1` seconds and `35 × 60 ÷ 22 = 95.5` seconds. Across both sections that is 98 questions and 134 minutes, scored from 400 to 1600 with each section worth 200 to 800. Each module also holds 2 unscored pretest questions, which you cannot spot, so treat every question as if it counts. The [Digital SAT format guide](/guides/digital-sat-format/) explains how the first module decides how hard the second one is.
+## Inside the twenty minutes
 
-Now size your daily set to a 30-minute block:
+1. **Three minutes:** redo one question you got wrong last week, without looking at the solution.
+2. **Twelve minutes:** answer a set of new questions with a timer running.
+3. **Five minutes:** review every miss and every lucky guess.
 
-- **Reading and Writing:** `30 × 60 ÷ 71.1 = 25.3`, so a set of 25 questions fits in about 29.6 minutes.
-- **Math:** `30 × 60 ÷ 95.5 = 18.8`, so a set of 18 questions fits in about 28.6 minutes.
+The review is the part people drop, and it is the part that changes the next score.
 
-## The 45-minute daily session
+## Keep a three-column log
 
-1. **Minutes 0 to 5, error log.** Reread the three most recent entries in your log. For each one, say the rule out loud without looking at the answer.
-2. **Minutes 5 to 35, timed set.** Pick the day's domain, set a 30-minute timer, and answer 25 Reading and Writing questions or 18 Math questions. Mark any question that takes longer than its time budget and move on.
-3. **Minutes 35 to 45, review.** Look at every miss and every marked question. Write one line per miss in the log: the domain, the rule, and the reason you missed it.
+Write the skill, the reason for the miss, and one sentence on what to do next time. Reasons fall into a few groups: did not know the rule, misread the question, made an arithmetic slip, or ran out of time. After two rotations, count them. A pile of misreadings calls for slower reading of the final line, while missing rules call for study.
 
-Classify each reason as one of three types. A **concept gap** means you did not know the rule. A **careless error** means you knew it and slipped, for example answering `x` when the question asked for `3x`. A **timing miss** means you ran out of clock. Each type has a different fix, which is why the log matters more than the set itself. Keep the log in one place so you can scan it before each session.
+## A sample from day 8
 
-## The 8-day domain rotation
+Which choice completes the text correctly? "The museum opens at nine ___ the café does not serve food until ten."
 
-| Day | Domain | Set |
-| --- | --- | --- |
-| 1 | Math: Algebra | 18 questions |
-| 2 | Reading and Writing: Craft and Structure | 25 questions |
-| 3 | Math: Advanced Math | 18 questions |
-| 4 | Reading and Writing: Information and Ideas | 25 questions |
-| 5 | Math: Problem-Solving and Data Analysis | 18 questions |
-| 6 | Reading and Writing: Expression of Ideas | 25 questions |
-| 7 | Math: Geometry and Trigonometry | 18 questions |
-| 8 | Reading and Writing: Standard English Conventions | 25 questions |
+A) , B) ; C) (no punctuation) D) , however
 
-Alternating Math and Reading and Writing keeps both sections fresh. After each cycle, compare your percentage in every domain. If a domain scores under 70% twice in a row, give it two slots in the next cycle and drop your strongest domain to one. Once a week, replace a daily session with a full module from [a full-length practice test](/guides/sat-practice-test/) so you feel the real 32 or 35 minutes.
+**Answer: B.** Each side is a complete sentence. A comma alone creates a splice, no punctuation runs them together, and "however" after a comma still leaves a splice.
 
-## Three worked questions
+## A sample from day 1
 
-These show what a good review looks like. Each one names the skill, the steps and the trap.
+A plumber charges <code>$45</code> for a visit plus <code>$30</code> an hour. A bill is <code>$150</code>. How long was the job?
 
-### Question 1: Algebra
+Solve <code>45 + 30h = 150</code>, giving <code>30h = 105</code> and <code>h = 3.5</code> hours. Dividing <code>150</code> by <code>30</code> forgets the visit fee and gives <code>5</code>.
 
-If `4(x − 3) + 2x = 30`, what is the value of `3x`?
+## A sample from day 5
 
-**Solution:** Distribute: `4x − 12 + 2x = 30`. Combine like terms: `6x − 12 = 30`. Add 12: `6x = 42`. The question asks for `3x`, which is half of `6x`, so `3x = 21`. You can also find `x = 7` and then compute `3 × 7 = 21`.
+A <code>$80</code> jacket is reduced by <code>25%</code>, then taxed at <code>8%</code>. What is paid?
 
-**Trap:** Stopping at `x = 7`. The log entry for this miss would read "careless: answered the variable, not the expression".
+The sale price is <code>80 × 0.75 = 60</code>. With tax it is <code>60 × 1.08 = $64.80</code>. Subtracting <code>17%</code> in one step is wrong because the two percentages apply to different amounts.
 
-### Question 2: Problem-Solving and Data Analysis
+## When to add a full test
 
-A jacket costs $84 after a 30% discount. What was the original price?
+Every few weeks, replace one day with a full-length timed test under quiet conditions, then use its results to decide which domains deserve an extra turn. Our guide to [taking a practice test at home](/guides/sat-practice-test/) covers the set-up, and [reviewing a mock test](/guides/sat-mock-test-review/) covers what to do afterwards.
 
-**Solution:** A 30% discount leaves 70% of the price, so `0.70 × p = 84`. Divide: `p = 84 ÷ 0.70 = 120`. The original price was $120.
+## Missed days
 
-**Trap:** Adding 30% to $84, which gives `84 × 1.30 = 109.20`. A discount applies to the original price, not the sale price, so you must divide by `0.70` rather than multiply by `1.30`. Check by reversing: `120 × 0.70 = 84`.
+Carry on from where you stopped. Skipping ahead to "catch up" with the calendar leaves whichever domain fell on that day unpractised for another eight.
 
-### Question 3: Standard English Conventions
+## Adjusting the rotation
 
-Which choice completes the text so it follows Standard English conventions? "The museum extended its hours this summer ______ visitors can now enter until 8 p.m."
+The table gives every domain one turn, which suits a student who does not yet know where the weak spots are. After a full test, change the weighting. If Algebra is secure and grammar is not, give day 1 to Standard English Conventions for a cycle or two. Do not drop a strong domain completely; one short visit every other rotation keeps it from fading.
 
-- A) summer, visitors
-- B) summer; visitors
-- C) summer visitors
-- D) summer, which visitors
+Within a day, mix difficulty. Start with two questions you expect to get right, so the rule is fresh, then spend most of the time on items that make you hesitate. A set where every answer comes instantly teaches very little, and a set where none does is a sign to read the lesson first.
 
-**Solution:** The text before the blank is a complete sentence (`museum extended`) and so is the text after it (`visitors can enter`). Two complete sentences need a period, a semicolon, or a comma plus a conjunction. Choice B uses the semicolon.
+## What a filled log looks like
 
-**Trap:** Choice A joins two independent clauses with only a comma, a comma splice. Choice C has no punctuation at all, which makes a run-on. Choice D turns the second clause into a fragment.
+<div class="table-wrap"><table>
+<thead><tr><th>Skill</th><th>Why I missed it</th><th>Next time</th></tr></thead>
+<tbody>
+<tr><td>Percent decrease</td><td>Divided by the new value</td><td>Divide by the starting value</td></tr>
+<tr><td>Transitions</td><td>Chose by sound</td><td>Name the relationship first</td></tr>
+<tr><td>Circle equation</td><td>Read r² as r</td><td>Take the square root</td></tr>
+</tbody></table></div>
 
-For more rules like this one, see the [SAT grammar rules guide](/guides/sat-grammar-rules/).
+Keep the third column short enough to read in a few seconds. Before each session, look at the last five lines. They are a list of the mistakes you are most likely to make again, and reading them takes less time than finding your pencil.
 
-## Adjusting the routine
+## Using the results
 
-- **If you have 25 minutes, not 45:** shrink the timed set to 12 Reading and Writing or 9 Math questions, which is `12 × 71 = 14.2` or `9 × 95 = 14.3` minutes, and keep the log steps.
-- **If your test is within three weeks:** switch the rotation to your three weakest domains only, and add a full module every second day.
-- **If your timing misses outnumber your concept gaps:** practice a shorter 10-minute set with a stricter budget, 60 seconds per Reading and Writing question or 90 seconds per Math question.
+Count a skill as secure when you get it right on two visits in a row without hints. Until then it stays in the three-minute warm-up. This gives you a plain signal of progress that does not depend on a score, and it stops you from practising what you already know simply because it feels good.
 
-Pair this routine with a longer plan using the [SAT study plan](/guides/sat-study-plan/), and use the skill pages for [SAT Math](/sat/math/) and [Reading and Writing](/sat/reading-writing/) for the rules behind each domain.
+## Timing inside the set
+
+Reading and Writing gives a little over a minute per question, and Math about a minute and a half. In a twelve-minute block that is roughly ten reading items or eight math items. Do not stretch the block when you fall behind. Mark what you did not reach, review it in the last five minutes, and note "time" in the log if it keeps happening.
 
 ## Sources
 
-The skills and question types in this guide come from College Board's own description of the test, last checked on November 17, 2026:
-
-- [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
-- [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
-- [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
-
-The explanations, examples and practice questions are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+The eight domain names follow [College Board: SAT content domains](https://satsuite.collegeboard.org/practice/content-domains). The routine and sample items are our own suggestions and are not endorsed by the College Board. SAT® is its registered trademark.
 
 ## Frequently asked questions
 
-### How many SAT practice questions should I do per day?
+### Is twenty minutes enough to improve?
 
-Aim for one 30-minute timed set: 25 Reading and Writing questions or 18 Math questions, plus 10 minutes of review. That fits inside a 45-minute session and matches the real pace of about 71 and 95 seconds per question.
+It builds individual skills well. It does not build stamina, which is why the occasional full test still matters.
 
-### How long does it take to cover all SAT domains once?
+### Should I practise my weak areas every day?
 
-The rotation above takes 8 days, one for each of the 4 Reading and Writing domains and the 4 Math domains. Over a 6-week plan you will visit every domain about five times.
-
-### Should daily SAT practice be timed?
-
-Yes, at least once you know the rules. A set with a 30-minute timer trains you to spend at most 71 seconds on a Reading and Writing question and 95 seconds on a Math question, which is the budget the real modules give you.
-
-### How many points can an error log recover?
-
-It does not promise a number, but it targets the misses you can control. If three of your last ten misses were careless errors, fixing the check-your-answer habit alone recovers questions without learning any new content.
+Give them extra turns, but keep the rotation. Skills you already have fade when they are never used.

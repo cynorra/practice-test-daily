@@ -1,23 +1,105 @@
 ---
-title: "English Pronoun Exam Prep: Subject, Object, and Reflexive Rules"
-description: "Prepare for your next English pronoun exam with clear rules, worked practice questions, and trap analysis for subject, object, and reflexive forms."
+title: "Pronoun Agreement and Unclear Reference: Exam Questions Worked"
+description: "Match a pronoun to the noun it replaces, fix vague this, which and they, and work through five exam-style items with the reasoning for each choice."
 published: 2026-12-17
+updated: 2026-12-29
 tool: english
 draft: false
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> A pronoun replaces a noun in a sentence, changing its form based on whether it functions as a subject, an object, a possessive, or a reflexive element. Succeeding on a pronoun exam requires identifying sentence structure, checking prepositional objects, and selecting independent possessive pronouns like <code>hers</code> or <code>theirs</code> over determiners.</p></div>
+Choosing between "I" and "me" is one skill. A second, which longer sentences test, is whether a pronoun agrees with its noun and whether a reader can tell which noun that is. This guide is about the second. For the forms themselves, see [English pronouns: rules and tables](/guides/english-pronouns-rules/).
 
-<figure class="guide-figure"><img src="/images/guides/topic-english-pronouns-figure.png" alt="Example 'Maria and me went home' tested by removing Maria to get 'me went home', which is wrong, so the correct sentence is 'Maria and I went home'." width="1000" height="560" loading="lazy" decoding="async"><figcaption>Remove the other person from the sentence and see which pronoun still sounds right.</figcaption></figure>
+## Find the noun first
 
-<h2>Mastering Pronoun Rules for Standardized English Tests</h2><p>Preparing for an English <code>pronoun exam</code> requires a clear understanding of how words replace nouns across different grammatical functions. Standardized tests measure your ability to identify whether a sentence calls for a subject pronoun, an object pronoun, a possessive form, or a reflexive pronoun. Mastering these concepts prevents common errors on standardized tests like the TOEFL iBT or general proficiency assessments.</p><p>To build your confidence before taking a <code>pronoun exam</code>, review the systematic checklist below. Each item outlines the grammatical rule, demonstrates how to solve realistic practice problems, and highlights the tempting trap that leads test-takers to choose wrong answers. For additional practice with customized feedback, explore our complete <a href="/english/grammar-test/pronouns/">English Pronoun Grammar Test</a>.</p><h2>Pronoun Types and Forms Overview</h2><p>Before reviewing the checklist, study how personal pronouns change across their main grammatical categories in English:</p><table><thead><tr><th>Subject Pronoun</th><th>Object Pronoun</th><th>Possessive Determiner</th><th>Possessive Pronoun</th><th>Reflexive Pronoun</th></tr></thead><tbody><tr><td><code>I</code></td><td><code>me</code></td><td><code>my</code></td><td><code>mine</code></td><td><code>myself</code></td></tr><tr><td><code>you</code></td><td><code>you</code></td><td><code>your</code></td><td><code>yours</code></td><td><code>yourself</code></td></tr><tr><td><code>he</code></td><td><code>him</code></td><td><code>his</code></td><td><code>his</code></td><td><code>himself</code></td></tr><tr><td><code>she</code></td><td><code>her</code></td><td><code>her</code></td><td><code>hers</code></td><td><code>herself</code></td></tr><tr><td><code>it</code></td><td><code>it</code></td><td><code>its</code></td><td><code>its</code></td><td><code>itself</code></td></tr><tr><td><code>we</code></td><td><code>us</code></td><td><code>our</code></td><td><code>ours</code></td><td><code>ourselves</code></td></tr><tr><td><code>they</code></td><td><code>them</code></td><td><code>their</code></td><td><code>theirs</code></td><td><code>themselves</code></td></tr></tbody></tbody></table><h2>Checklist Item 1: Isolate Compound Subject Pronouns</h2><p><strong>The Rule:</strong> When a pronoun joins another noun or pronoun to perform the main verb's action, it acts as a subject and must take the subjective form (such as <code>I</code>, <code>he</code>, <code>she</code>, <code>we</code>, or <code>they</code>).</p><p><strong>What Goes Wrong Without It:</strong> Test-takers often choose <code>me</code> or <code>myself</code> because compound phrases like <code>My brother and me</code> sound familiar in casual speech. To verify the correct choice, isolate the pronoun by removing the compound element (<code>My brother and</code>).</p><h3>Worked Practice Problem #1</h3><p><em>Question Stem:</em> <code>My brother and ______ are going to the concert.</code></p><p><em>Choices:</em> <code>mine</code> | <code>myself</code> | <code>me</code> | <code>I</code></p><p><em>Correct Answer:</em> <code>I</code></p><p><em>Step-by-Step Solution:</em> The pronoun is part of the compound subject performing the action of going to the concert. Remove the phrase <code>My brother and</code> to test each option: <code>I am going to the concert</code> is grammatically correct. <code>Me are going</code> and <code>Mine are going</code> are invalid. The reflexive <code>myself</code> cannot act as a subject because there is no prior occurrence of <code>I</code> in the sentence to reflect back upon.</p><h2>Checklist Item 2: Use Object Pronouns After Prepositions</h2><p><strong>The Rule:</strong> Any pronoun following a preposition (such as <code>to</code>, <code>for</code>, <code>with</code>, <code>between</code>, or <code>about</code>) serves as an object of the preposition and must take the objective form (<code>me</code>, <code>him</code>, <code>her</code>, <code>us</code>, <code>them</code>).</p><p><strong>What Goes Wrong Without It:</strong> Learners frequently hypercorrect and use subject pronouns like <code>I</code> after prepositions in phrases like <code>to Sara and I</code>, falsely assuming <code>I</code> is always more formal or polite than <code>me</code>.</p><h3>Worked Practice Problem #2</h3><p><em>Question Stem:</em> <code>The teacher gave the extra tickets to Sara and ______.</code></p><p><em>Choices:</em> <code>me</code> | <code>I</code> | <code>myself</code> | <code>my</code></p><p><em>Correct Answer:</em> <code>me</code></p><p><em>Step-by-Step Solution:</em> The preposition <code>to</code> requires an objective pronoun. Isolate the target pronoun by removing <code>Sara and</code>: <code>The teacher gave the extra tickets to me</code>. Choosing <code>I</code> creates an ungrammatical prepositional phrase. The reflexive pronoun <code>myself</code> is incorrect because the subject of the action is <code>The teacher</code>, not the speaker. The possessive determiner <code>my</code> requires a following noun.</p><h2>Checklist Item 3: Distinguish Standalone Possessive Pronouns from Determiners</h2><p><strong>The Rule:</strong> Independent possessive pronouns (<code>mine</code>, <code>yours</code>, <code>his</code>, <code>hers</code>, <code>its</code>, <code>ours</code>, <code>theirs</code>) replace a possessive noun phrase entirely and stand alone without a following noun. Possessive determiners (<code>my</code>, <code>your</code>, <code>her</code>, <code>their</code>) must modify a noun directly.</p><p><strong>What Goes Wrong Without It:</strong> Students confuse possessive determiners (e.g., <code>her</code>, <code>their</code>) with independent possessive pronouns (e.g., <code>hers</code>, <code>theirs</code>) when the noun is omitted from the sentence clause.</p><h3>Worked Practice Problem #3</h3><p><em>Question Stem:</em> <code>That seat is taken. It's ______.</code></p><p><em>Choices:</em> <code>her</code> | <code>hers</code> | <code>herself</code> | <code>she</code></p><p><em>Correct Answer:</em> <code>hers</code></p><p><em>Step-by-Step Solution:</em> The blank requires a standalone possessive pronoun to mean <code>her seat</code>. <code>Hers</code> functions independently as a predicate pronoun. <code>Her</code> is a determiner that requires a noun immediately following it (e.g., <code>It's her seat</code>). <code>Herself</code> is reflexive, and <code>she</code> is a subject pronoun.</p><h3>Worked Practice Problem #5</h3><p><em>Question Stem:</em> <code>Is this your umbrella, or is it ______?</code></p><p><em>Choices:</em> <code>they</code> | <code>them</code> | <code>their</code> | <code>theirs</code></p><p><em>Correct Answer:</em> <code>theirs</code></p><p><em>Step-by-Step Solution:</em> The sentence asks whether the object belongs to third-party owners without repeating the noun <code>umbrella</code>. <code>Theirs</code> stands alone as an independent possessive pronoun. <code>Their</code> is incorrect because no noun follows the blank. <code>They</code> is a subject form, and <code>them</code> is an object form.</p><h2>Checklist Item 4: Reserve Reflexive Pronouns for Coreferential Actions</h2><p><strong>The Rule:</strong> Use reflexive pronouns (<code>myself</code>, <code>yourself</code>, <code>himself</code>, <code>herself</code>, <code>itself</code>, <code>ourselves</code>, <code>themselves</code>) only when the subject and the object of the verb refer to the exact same person or thing.</p><p><strong>What Goes Wrong Without It:</strong> Test-takers often substitute reflexive pronouns for object pronouns in standard object slots, or confuse reflexive forms with standard objective forms when the subject is the doer of the action.</p><h3>Worked Practice Problem #4</h3><p><em>Question Stem:</em> <code>He taught ______ to play the guitar when he was twelve.</code></p><p><em>Choices:</em> <code>his</code> | <code>he</code> | <code>himself</code> | <code>him</code></p><p><em>Correct Answer:</em> <code>himself</code></p><p><em>Step-by-Step Solution:</em> The subject <code>He</code> performs the action of teaching, and the recipient of that action is also <code>He</code>. Because the doer and receiver are identical, the reflexive pronoun <code>himself</code> is required. Using <code>him</code> would imply he taught a different male person. <code>His</code> is possessive, and <code>he</code> is a subject form.</p><h2>Checklist Item 5: Avoid False Apostrophes in Possessive Pronouns</h2><p><strong>The Rule:</strong> Possessive pronouns in English never take an apostrophe (<code>its</code>, <code>yours</code>, <code>hers</code>, <code>ours</code>, <code>theirs</code>). An apostrophe in <code>it's</code> indicates a contraction for <code>it is</code> or <code>it has</code>.</p><p><strong>What Goes Wrong Without It:</strong> Writers frequently insert apostrophes into possessive words like <code>its</code> or write non-existent words like <code>their's</code> due to confusion with possessive nouns (e.g., <code>the company's name</code>).</p><h3>Worked Practice Problem #6</h3><p><em>Question Stem:</em> <code>The company has changed ______ name twice.</code></p><p><em>Choices:</em> <code>its</code> | <code>it's</code> | <code>their's</code> | <code>it</code></p><p><em>Correct Answer:</em> <code>its</code></p><p><em>Step-by-Step Solution:</em> The singular noun <code>company</code> requires the singular possessive determiner <code>its</code> (without an apostrophe) to modify <code>name</code>. The form <code>it's</code> expands to <code>it is</code> or <code>it has</code>, which yields <code>The company has changed it is name</code>, which is incorrect. <code>Their's</code> is an invalid word in English grammar, and <code>it</code> is an object/subject pronoun rather than a possessive determiner.</p><h2>What is Pronoun in English Grammar with Examples</h2><p>A pronoun is a function word used in place of a noun or noun phrase to avoid repetitive language. For instance, in the sentence <code>Sarah completed the assignment because she studied carefully</code>, the word <code>she</code> is a personal pronoun replacing the proper noun <code>Sarah</code>. Understanding how pronouns function in different contexts helps test-takers score higher when facing tricky items on an upcoming <code>pronoun exam</code> or standardized test.</p><p>For broader study across core topics, review our <a href="/guides/english-grammar-rules-adults/">English Grammar Rules Adult Learners Get Wrong Most</a> or consult the <a href="/guides/english-pronouns-rules/">English Pronouns Rules and Examples Guide</a>. If you are preparing for academic standardized exams, explore the <a href="/guides/digital-sat-format/">Digital SAT Format and Timing Guide</a> to see how language skills are evaluated in timed sections.</p>
+The noun a pronoun stands for is called its antecedent. Before looking at any answer choice, point to it. Then ask two questions: is it singular or plural, and is it a person or a thing?
 
-<h2>Frequently asked questions</h2>
-<h3>What is in an english language exam like the TOEFL iBT?</h3>
-<p>The TOEFL iBT features four adaptively administered sections across about 2 hours: Reading (50 items, about 30 minutes), Listening (47 items, about 29 minutes), Writing (12 items, about 23 minutes), and Speaking (11 items, about 8 minutes).</p>
-<h3>How are English test scores reported on modern standardized exams?</h3>
-<p>Since January 21, 2026, TOEFL iBT score reports utilize a 1 to 6 scale in half-point steps (with an overall score calculated as the four-section average rounded to the nearest half band) while also providing a 0 to 120 overall score for two years.</p>
-<h3>How do CEFR levels map to English pronoun exam practice?</h3>
-<p>Pronoun practice covers proficiency across CEFR levels A1, A2, B1, B2, C1, and C2, moving from basic personal pronouns at A1 to complex possessive and reflexive structures at B2 and C1.</p>
+## Item 1: a phrase in the middle
 
-<p><em>TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS.</em></p>
+"The museum, along with two smaller galleries, has extended ___ opening hours."
+
+A) their B) its C) it's D) there
+
+**Answer: B.** The subject is "the museum". The phrase "along with two smaller galleries" is extra information and does not make it plural, as the singular verb "has" confirms. "It's" means "it is", and "there" points to a place.
+
+## Item 2: a group noun
+
+"The committee will publish ___ findings in May."
+
+A) its B) her C) them D) it
+
+**Answer: A.** American exam English usually treats a committee acting as one body as singular. British English also accepts "their" here, so a well-built test question will not ask you to choose between those two alone. The other options are not possessive forms that fit.
+
+## Item 3: two candidates
+
+"Priya told her sister that ___ had been offered the job." The speaker means Priya.
+
+A) she B) Priya C) her D) hers
+
+**Answer: B.** "She" could be either woman. When two nouns of the same kind come first, the only clear repair is to repeat the name, or to rewrite the sentence: "Priya said to her sister, 'I have been offered the job.'"
+
+## Item 4: a vague "this"
+
+"Sales fell and the manager cut staff hours. ___ upset the team."
+
+A) This B) It C) The reduction in hours D) Which
+
+**Answer: C.** "This" and "it" might point to the falling sales, the cut, or both. A noun phrase settles the matter. Adding a noun after "this", as in "this decision", is another good fix.
+
+## Item 5: which or who
+
+"We hired a designer ___ portfolio impressed everyone."
+
+A) who B) which C) whose D) who's
+
+**Answer: C.** The blank shows possession, so "whose" is needed. "Who's" is short for "who is". "Which" refers to things and cannot own the portfolio here.
+
+## Indefinite pronouns
+
+Words such as "each", "everyone", "nobody" and "neither" take singular verbs: "Each of the runners **has** a number." In everyday and much formal writing, singular "their" follows them: "Everyone should check their seat." Some older style guides object. If an exam offers a sentence that can be rewritten in the plural, "All runners should check their numbers", that version is safe everywhere.
+
+## Keep the person steady
+
+A paragraph that starts with "you" should not drift to "one" or "we" without reason. "When you revise, one should read aloud" is wrong; write "When you revise, you should read aloud."
+
+## A reading check
+
+Replace each pronoun with its antecedent and read the sentence again. If two different nouns both make sense, the reference is unclear. If the noun you need never appears, as in "In the leaflet they say the park is closed", name who "they" are or drop the pronoun: "The leaflet says the park is closed."
+
+## Errors that sound natural
+
+Speech forgives loose reference, so these pass the ear. "My brother works for a software company, and he says it is exciting" leaves "it" hanging between the company and the job. "Students who miss the bus often blame it" could mean the bus or the missing. Neither sentence contains a wrong form; both fail because the listener has to guess. In an editing task, prefer the choice that names the thing, even when it is slightly longer. A shorter option is better only if it is just as clear.
+
+Now try the [pronoun practice questions](/english/grammar-test/pronouns/), or the mixed [grammar test](/english/grammar-test/).
+
+## Three more to try
+
+**A.** "Neither of the two printers works, so ___ must both be repaired."
+The blank refers to the two printers taken together and is followed by "both", so "they" is correct.
+
+**B.** "The company told its drivers that ___ would receive new uniforms."
+"They" points most naturally to the drivers, the only plural noun. "Company" is singular, so no confusion arises.
+
+**C.** "If a student loses a library card, ___ should report it."
+"They" is the usual modern choice. "He or she" is also correct and more formal. "It" cannot refer to a person here.
+
+## Reflexives and reference
+
+A reflexive pronoun points back to the subject of its own clause. In "Lena said that Mark had hurt himself", the word "himself" can only mean Mark, because Mark is the subject of the clause it sits in. Change it to "her" and the sentence is about Lena. This is one place where the form of the pronoun settles a question of reference, and exam items use it: two names appear, and only one form matches the person intended.
+
+## When rewriting is the answer
+
+Some sentences cannot be rescued by swapping one pronoun. "The manual explains how to connect the speaker to the television before you charge it" leaves "it" open to both devices. Writing "before you charge the speaker" is clearer than any pronoun. If you are editing your own work, search for "it" and "this" at the start of sentences, and check that each has one obvious partner in the sentence before.
+
+## Sources
+
+Agreement and reference rules are explained in [Purdue OWL: Using Pronouns Clearly](https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html) and in [Cambridge Dictionary: pronouns](https://dictionary.cambridge.org/grammar/british-grammar/pronouns). The five items were written by us and are not taken from any examination.
+
+## Frequently asked questions
+
+### Can a pronoun come before its noun?
+
+Yes, as in "Before she spoke, Ana checked her notes." It is correct when the noun follows soon and no other candidate exists.
+
+### Is "it" allowed for a baby or an animal?
+
+It is grammatical. Writers often prefer "he", "she" or "they" when they want to sound personal.

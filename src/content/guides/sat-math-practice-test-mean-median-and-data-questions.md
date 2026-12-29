@@ -1,25 +1,110 @@
 ---
-title: "Mean, Median and Missing Values: SAT Data Questions Worked Through"
-description: "How to find a median from an unsorted list, solve for a missing value from a mean, and spot the traps behind the wrong answer choices."
+title: "Means From Frequency Tables and Combined Groups on the SAT"
+description: "Find a mean or median when data comes as a table of counts, and combine two groups of different sizes without averaging the averages."
 published: 2026-12-08
-updated: 2026-12-12
+updated: 2026-12-29
 tool: math
 draft: false
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> When solving data analysis questions on a practice test, the median requires placing values in order first, while the mean requires taking the total sum divided by the number of items. A standard strategy for finding a missing value is setting the target total equal to <code>n &times; mean</code> and subtracting the known sum.</p></div>
+<div class="key-takeaway"><p>A frequency table is a long list written short. Multiply each value by its count before adding, and divide by the total count, not by the number of rows.</p></div>
 
-<figure class="guide-figure"><img src="/images/guides/topic-one-variable-data-figure.png" alt="Steps for finding a missing value: five numbers have a mean of 12 so the total is 60; four known numbers sum to 48, so the fifth number is 12." width="1000" height="560" loading="lazy" decoding="async"><figcaption>Turn the mean into a total, subtract what you know, and what is left is the missing value.</figcaption></figure>
+The arithmetic of an average is easy. What makes SAT versions harder is the packaging: counts instead of raw values, or two groups of unequal size. This guide works through both.
 
-<h2>What the Data Questions Ask</h2><p>Solving data analysis items on a modern practice test requires precision with core statistical concepts like mean, median, and missing values. The digital SAT features 44 total math questions divided into two 35-minute modules. Within the Problem-Solving and Data Analysis domain, statistical measures appear frequently. Avoiding common calculation traps is key to earning a strong score in this section.</p><h2>The Unsorted-List Trap: Wrong Attempt vs. Correct Approach</h2><p>Many test takers make fast errors on median questions by selecting the middle term of the raw list without ordering it first.</p><p><strong>Wrong attempt:</strong></p><p>Consider the data set: <code>28, 18, 12, 3, 6, 23, 14</code>.</p><p>A student looks at the unsorted list <code>28, 18, 12, 3, 6, 23, 14</code>, picks the 4th number as it appears, and answers <code>3</code>.</p><p><strong>What is wrong with it:</strong> The median is defined as the middle value only after the data set has been arranged in ascending or descending numerical order. Picking the middle element from an unsorted list selects an arbitrary number rather than the true median.</p><p><strong>Correct version:</strong></p><p>Step 1: Sort the <code>7</code> values from least to greatest: <code>3, 6, 12, 14, 18, 23, 28</code>.</p><p>Step 2: Identify the middle position using <code>(n + 1) / 2</code>, which gives <code>(7 + 1) / 2 = 4</code>. The 4th number in the ordered list is <code>14</code>.</p><p>You can try more questions like this on our <a href="/sat/math/one-variable-data/">one-variable data practice page</a>.</p><h2>Mean and Missing-Value Problems Explained</h2><p>Another frequent item type asks you to find a missing number given the mean of a group. You can review overall test timing in our guide to the <a href="/guides/digital-sat-format/">Digital SAT Format</a>.</p><table><thead><tr><th>Statistical Measure</th><th>Formula / Definition</th><th>Common Trap</th></tr></thead><tbody><tr><td>Mean</td><td><code>Sum of values / Number of values</code></td><td>Dividing by the wrong total count or miscounting items</td></tr><tr><td>Median</td><td>Middle value of sorted data</td><td>Selecting the middle number from an unsorted list</td></tr><tr><td>Missing Value</td><td><code>Target Sum - Known Sum</code></td><td>Adding the mean directly to the known numbers</td></tr></tbody></table><h3>Practice Problem 1: Unsorted List Median</h3><p><strong>Question:</strong> What is the median of the data set <code>28, 18, 12, 3, 6, 23, 14</code>?</p><p><strong>Choices:</strong> <code>15</code> | <code>13</code> | <code>3</code> | <code>14</code></p><p><strong>Correct Answer:</strong> <code>14</code></p><p><strong>Wrong attempt:</strong></p><p>Selecting <code>3</code> because it sits in the middle position of <code>28, 18, 12, 3, 6, 23, 14</code>.</p><p><strong>What is wrong:</strong> The list was not sorted before finding the middle element.</p><p><strong>Correct solution:</strong> Rearrange the list to <code>3, 6, 12, 14, 18, 23, 28</code>. The middle value among <code>7</code> ordered numbers is the 4th item, which is <code>14</code>.</p><h3>Practice Problem 2: Calculating the Mean</h3><p><strong>Question:</strong> What is the mean of the data set <code>19, 12, 26, 30, 21, 30</code>?</p><p><strong>Choices:</strong> <code>21</code> | <code>18</code> | <code>138</code> | <code>23</code></p><p><strong>Correct Answer:</strong> <code>23</code></p><p><strong>Wrong attempt:</strong></p><p>Stopping after calculating the total sum of <code>19 + 12 + 26 + 30 + 21 + 30 = 138</code> and selecting <code>138</code>.</p><p><strong>What is wrong:</strong> <code>138</code> is the sum of the numbers, not the mean. The sum must be divided by the number of data points, <code>n = 6</code>.</p><p><strong>Correct solution:</strong> Calculate the sum: <code>19 + 12 + 26 + 30 + 21 + 30 = 138</code>. Divide the sum by <code>6</code>: <code>138 / 6 = 23</code>.</p><h3>Practice Problem 3: Finding a Missing Value</h3><p><strong>Question:</strong> The mean of <code>7</code> numbers is <code>18</code>. <code>6</code> of the numbers are <code>25, 23, 23, 5, 5, 30</code>. What is the remaining number?</p><p><strong>Choices:</strong> <code>15</code> | <code>18</code> | <code>&minus;3</code> | <code>126</code></p><p><strong>Correct Answer:</strong> <code>15</code></p><p><strong>Wrong attempt:</strong></p><p>Subtracting the sum of the <code>6</code> known numbers from the mean itself: <code>18 &minus; 111 = &minus;93</code> (or selecting <code>18</code> as an assumption).</p><p><strong>What is wrong:</strong> The mean is not the total sum of the <code>7</code> numbers. You must multiply the mean by <code>7</code> first to find the required total sum.</p><p><strong>Correct solution:</strong> Find the total sum needed for <code>7</code> numbers: <code>7 &times; 18 = 126</code>. Sum the <code>6</code> known values: <code>25 + 23 + 23 + 5 + 5 + 30 = 111</code>. Subtract the known sum from the target sum: <code>126 &minus; 111 = 15</code>.</p><h3>Practice Problem 4: Median with Repeated Values</h3><p><strong>Question:</strong> What is the median of the data set <code>4, 18, 3, 16, 14, 20, 18</code>?</p><p><strong>Choices:</strong> <code>18</code> | <code>17</code> | <code>16</code> | <code>15</code></p><p><strong>Correct Answer:</strong> <code>16</code></p><p><strong>Wrong attempt:</strong></p><p>Selecting <code>18</code> because it appears twice or sits in the second position of the unsorted list.</p><p><strong>What is wrong:</strong> Mode or unsorted order was used instead of sorting all <code>7</code> numbers in order.</p><p><strong>Correct solution:</strong> Sort all values including duplicates: <code>3, 4, 14, 16, 18, 18, 20</code>. The 4th number in this <code>7</code>-element list is <code>16</code>.</p><h2>The Math Section in Numbers</h2><p>You can access free practice modules directly online without a subscription. The Math section includes <code>44</code> total questions (<code>22</code> per module) answered across <code>70</code> minutes. Additional review resources are available in our guide for taking an <a href="/guides/sat-practice-test/">SAT Practice Test</a> at home.</p><p>Working through practice items with step-by-step explanations helps identify systematic calculation errors. Reviewing solutions ensures you understand domain concepts like <a href="/guides/sat-linear-equations-and-functions/">linear equations</a> and <a href="/guides/sat-probability-two-way-tables/">two-way tables</a> before test day.</p><p>Online prep tools match the digital test format by dividing Math into two adaptive modules. Each module contains <code>20</code> scored questions and <code>2</code> unscored pretest questions, for a section score ranging from <code>200</code> to <code>800</code>.</p><p>The built-in graphing calculator is available on all <code>44</code> Math questions in both modules. You can use it to graph functions, evaluate statistical data lists, or solve system of equations directly on screen.</p>
+## Reading the table
 
-<h2>Frequently asked questions</h2>
-<h3>Are there official practice tests with answer keys?</h3>
-<p>Published practice PDFs from College Board provide full tests formatted with complete answer keys. The Math portion comprises <code>44</code> total questions across two <code>35</code>-minute modules, scored between <code>200</code> and <code>800</code> points.</p>
-<h3>What is Practice Test 4 in Bluebook?</h3>
-<p>Practice Test 4 is one of the official full-length adaptive tests provided in the Bluebook app. It reflects the standard timing of <code>70</code> total minutes for Math across <code>44</code> questions.</p>
-<h3>Which practice test is the hardest?</h3>
-<p>Difficulty varies by student background, but hard questions often appear in Module 2 when adaptive routing places test takers in the higher-difficulty pathway after Module 1. Each Math module contains <code>22</code> questions answered in <code>35</code> minutes.</p>
+A teacher records how many books each student finished over a break.
 
-<h2>Sources</h2>
-<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — Problem-Solving and Data Analysis Domain</a>, College Board. Published Digital SAT Math specifications for one-variable distributions, mean and median.</li><li><a href="https://satsuite.collegeboard.org/sat/what-to-bring-do/calculator-policy" rel="noopener">College Board — Digital SAT Calculator Policy (Desmos)</a>, College Board. Rules for the built-in graphing calculator across both Math modules.</li></ul>
+<div class="table-wrap"><table>
+<thead><tr><th>Books finished</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead>
+<tbody><tr><td>Students</td><td>3</td><td>5</td><td>2</td><td>6</td><td>4</td></tr></tbody>
+</table></div>
+
+The top row holds values and the bottom row says how often each occurs. Written out in full, the list begins <code>1, 1, 1, 2, 2, 2, 2, 2</code> and so on. There are <code>3 + 5 + 2 + 6 + 4 = 20</code> students.
+
+## Worked question 1: the mean
+
+**What is the mean number of books?**
+
+Add the products: <code>(1×3) + (2×5) + (3×2) + (4×6) + (5×4) = 3 + 10 + 6 + 24 + 20 = 63</code>. Divide by the <code>20</code> students: <code>63 ÷ 20 = 3.15</code>.
+
+Two traps produce tidy wrong answers. Averaging the top row gives <code>3</code>, which ignores the counts. Dividing <code>63</code> by <code>5</code> gives <code>12.6</code>, which is larger than any value in the table and so cannot be a mean.
+
+## Worked question 2: the median
+
+**What is the median number of books?**
+
+With <code>20</code> values, the median is halfway between the 10th and 11th. Keep a running total of students: <code>3</code> after the first column, <code>8</code> after the second, <code>10</code> after the third, <code>16</code> after the fourth. The 10th value is the last <code>3</code>. The 11th is the first <code>4</code>. The median is <code>3.5</code>.
+
+This question is built so that stopping at the 10th value gives <code>3</code>. With an even count, always find two positions.
+
+## Worked question 3: two groups
+
+**A class of 18 students averages 72 on a quiz. A class of 12 averages 82. What is the average for all 30?**
+
+Rebuild the totals: <code>18 × 72 = 1296</code> and <code>12 × 82 = 984</code>. The sum is <code>2280</code>, and <code>2280 ÷ 30 = 76</code>.
+
+The tempting answer is <code>77</code>, halfway between the two averages. It would be right only for classes of equal size. Here the larger class scored lower, so the combined mean sits closer to <code>72</code>. That observation is a fast check: a combined mean always lies between the group means, nearer the bigger group.
+
+## Working backwards
+
+The same totals run in reverse. Suppose <code>25</code> values have a mean of <code>40</code>, and <code>10</code> of them have a mean of <code>34</code>. What is the mean of the remaining <code>15</code>?
+
+The whole set totals <code>25 × 40 = 1000</code>. The known part totals <code>10 × 34 = 340</code>. The rest must total <code>660</code>, so their mean is <code>660 ÷ 15 = 44</code>.
+
+## When the table uses intervals
+
+Some tables and histograms group values into ranges:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Minutes</th><th>0–9</th><th>10–19</th><th>20–29</th><th>30–39</th></tr></thead>
+<tbody><tr><td>People</td><td>7</td><td>15</td><td>12</td><td>6</td></tr></tbody>
+</table></div>
+
+You cannot know the exact median here, but you can locate it. There are <code>40</code> people, so look for the 20th and 21st. The running total is <code>7</code>, then <code>22</code>. Both positions fall in the second column, so the median is between <code>10</code> and <code>19</code> minutes. An answer such as <code>24</code> is impossible however the values are spread inside each range.
+
+## A four-line routine
+
+1. Say which row is the value and which is the count.
+2. Total the counts before doing anything else.
+3. For a mean, multiply across, add, then divide by that total.
+4. For a median, run a cumulative count to the middle position.
+
+Then compare your answer with the smallest and largest values. A mean or median outside them signals a slip.
+
+## Using the calculator sensibly
+
+The built-in graphing calculator can do the arithmetic for a frequency table in one line. Type the sum of products inside brackets and divide by the sum of the counts, for example <code>(1*3+2*5+3*2+4*6+5*4)/(3+5+2+6+4)</code>. The brackets matter: without them only the last count is used as the divisor. The calculator will not tell you which row holds the counts, so decide that yourself before typing. For a median, counting by hand is usually quicker than entering twenty separate values.
+
+Try the [one-variable data set](/sat/math/one-variable-data/) next, or see [how outliers move each measure](/guides/sat-math-practice-test-mean-and-median-questions/).
+
+## Three more to try
+
+Work each one before reading the answer.
+
+**A.** A die was rolled ten times. It showed <code>2</code> four times, <code>5</code> five times and <code>6</code> once. What was the average roll?
+The total is <code>8 + 25 + 6 = 39</code>, and <code>39 ÷ 10 = 3.9</code>. Using the three faces alone would give about <code>4.33</code>, because it pretends each appeared equally often.
+
+**B.** For the same ten rolls, which value sits in the middle?
+In order, positions 1 to 4 hold <code>2</code> and positions 5 to 9 hold <code>5</code>. The 5th and 6th rolls are both <code>5</code>, so the middle value is <code>5</code>. It is well above the average of <code>3.9</code>, since the four low rolls pull the average down without moving the middle.
+
+**C.** Workers in one office commute <code>20</code> minutes on average, and there are <code>30</code> of them. A second office of <code>10</code> people averages <code>40</code>. What is the figure for both offices together?
+The minutes total <code>600 + 400 = 1000</code> across <code>40</code> people, giving <code>25</code>. It lands three times closer to the first office, which has three times the staff.
+
+## A table with percentages
+
+Sometimes the bottom row gives percentages instead of counts: <code>50%</code> of items weigh <code>2</code> kilograms, <code>30%</code> weigh <code>3</code> and <code>20%</code> weigh <code>6</code>. Treat the percentages as counts out of one hundred. The sum of products is <code>100 + 90 + 120 = 310</code>, so the mean is <code>3.1</code> kilograms. You never need to know how many items there are, only the share each value takes.
+
+## Sources
+
+Frequency tables, histograms and measures of centre belong to the Problem-Solving and Data Analysis domain listed in [College Board: SAT content domains](https://satsuite.collegeboard.org/practice/content-domains). All questions here were written by us. SAT® is a College Board trademark; we are not affiliated.
+
+## Frequently asked questions
+
+### Why can't I average two averages?
+
+Each average stands for a different number of values. Only a total divided by a count treats every value equally.
+
+### What if one of the counts is unknown?
+
+Call it <code>n</code>, write the sum of products and the total count with <code>n</code> included, set the fraction equal to the given mean, and solve.

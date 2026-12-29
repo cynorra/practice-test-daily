@@ -83,7 +83,7 @@ A) 15<br>B) 324<br>C) 54<br>D) 36
 
 ### 8. Percent increase
 
-The price of an item changed from $180 to $198. By what percent did the price increase?
+A backpack went in price from $180 to $198. By what percent did the price increase?
 
 A) 9.1%<br>B) 18%<br>C) 20%<br>D) 10%
 
@@ -91,7 +91,7 @@ A) 9.1%<br>B) 18%<br>C) 20%<br>D) 10%
 
 ### 9. Probability from a two-way table
 
-A survey asked students in two grades whether they prefer art or music.
+Students from grades 9 and 10 each chose art or music in a poll.
 
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>Art</th><th>Music</th><th>Total</th></tr></thead>
@@ -102,7 +102,7 @@ A survey asked students in two grades whether they prefer art or music.
 </tbody>
 </table></div>
 
-If a student who prefers art is chosen at random, what is the probability that the student is in 9th grade?
+One of the students who chose art is picked at random. How likely is it that this student is a 9th grader?
 
 A) 14/19<br>B) 1/3<br>C) 14/33<br>D) 5/19
 
@@ -128,7 +128,7 @@ A) 12/13<br>B) 12/5<br>C) 5/12<br>D) 5/13
 
 ### 12. Scaling area
 
-A triangle has an area of 12 square centimeters. Each side of the triangle is multiplied by 2 to make a larger, similar triangle. What is the area of the larger triangle, in square centimeters?
+A triangle has an area of 12 square centimeters. A similar triangle is drawn with every side twice as long. What is its area, in square centimeters?
 
 A) 96<br>B) 24<br>C) 48<br>D) 14
 
@@ -146,12 +146,12 @@ Every skill on the [SAT Math practice page](/sat/math/) has a lesson, a worked e
 
 ## Sources
 
-The skills and question types in this guide come from College Board's own description of the test, last checked on November 17, 2026:
+The twelve problems are spread across the four Math domains that College Board names, last checked on November 17, 2026:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
 
-The explanations, examples and practice questions are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+Every one of the twelve problems and its solution is original. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

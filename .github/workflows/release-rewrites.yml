@@ -1,0 +1,44 @@
+# Sends hand-corrected guides from scripts/data/rewrite-queue.json to the live site,
+# at most 2 a day (scripts/push-rewrites.mjs enforces the limit). No article generation:
+# the auto-blog workflow stays disabled.
+name: Release queued rewrites
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 11 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: release-rewrites
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Release queued rewrites
+        run: node scripts/push-rewrites.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      - name: Record what was sent and redeploy
+        run: |
+          if git diff --quiet -- scripts/data/rewrite-queue.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "content: release queued rewrites" -- scripts/data/rewrite-queue.json
+          git pull --rebase --autostash origin main
+          git push origin main
+          gh workflow run deploy.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

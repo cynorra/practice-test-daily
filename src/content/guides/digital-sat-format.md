@@ -84,7 +84,7 @@ The format rewards two kinds of practice. Full-length, timed tests build pacing 
 
 ## Sources
 
-The test format, timing and domain details in this guide come from College Board's own descriptions, last checked on November 1, 2026:
+Format, timing and domain figures here follow what College Board publishes, last checked on November 1, 2026:
 
 - [College Board: the SAT](https://satsuite.collegeboard.org/sat)
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)

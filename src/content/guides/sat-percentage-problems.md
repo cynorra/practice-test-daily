@@ -42,7 +42,7 @@ A useful related form: **12 is what percent of 48?** Divide the part by the whol
 
 ## Type 2: Percent change
 
-**The price of an item changed from $180 to $198. By what percent did the price increase?**
+**A monthly pass rose from $180 to $198. By what percent did the price increase?**
 
 Percent change = (new − old) ÷ old × 100 = (198 − 180) ÷ 180 × 100 = 18 ÷ 180 × 100 = 10%.
 
@@ -50,7 +50,7 @@ The answer is 10%. The trap answer is about 9.1%, which comes from dividing by t
 
 ## Type 3: Back-to-back percent changes
 
-**A store raises the price of a jacket by 10%. Later, it lowers the new price by 25%. Compared with the original price, what is the overall change?**
+**A shop marks a bicycle up by 10% and later reduces the new price by 25%. Compared with the original price, what is the overall change?**
 
 Multiply the two multipliers: 1.10 × 0.75 = 0.825. A multiplier of 0.825 means the final price is 82.5% of the original, a **decrease of 17.5%**.
 
@@ -96,12 +96,12 @@ The [SAT percentages practice set](/sat/math/percentages/) generates new version
 
 ## Sources
 
-The skills and question types in this guide come from College Board's own description of the test, last checked on November 17, 2026:
+Percentages belong to Problem-Solving and Data Analysis in College Board's outline, last checked on November 17, 2026:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
 
-The explanations, examples and practice questions are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+The percentage scenarios and their solutions were made up for this page. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

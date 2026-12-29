@@ -1,23 +1,100 @@
 ---
-title: "SAT Math Practice Guide to Linear Inequalities and Sign Traps"
-description: "Use this targeted sat math practice guide to master linear inequalities, sign-flip rules, and test-day strategies for the digital test format."
+title: "Systems of Linear Inequalities: Test Points and Shaded Regions"
+description: "How to tell whether a point satisfies two inequalities, read a shaded region and handle the corner where boundary lines cross, with worked questions."
 published: 2026-12-28
+updated: 2026-12-29
 tool: math
 draft: false
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> Solving linear inequalities on the digital SAT requires applying standard algebraic operations while remembering to reverse the inequality symbol whenever you multiply or divide both sides by a negative number. Testing boundary values helps confirm whether an answer choice satisfies a strict inequality or merely equals the threshold value. Practicing these algebraic steps prevents common sign errors across both Math modules.</p></div>
+<div class="key-takeaway"><p>A point solves a system only if it makes <strong>every</strong> inequality true. Substituting the answer choices is often faster than drawing anything.</p></div>
 
-<figure class="guide-figure"><img src="/images/guides/topic-linear-inequalities-figure.png" alt="Four number lines showing x less than 1 (open circle, shade left), x less than or equal to 1 (closed circle, shade left), x greater than 1 (open circle, shade right), and x greater than or equal to 1 (closed circle, shade right)." width="1000" height="560" loading="lazy" decoding="async"><figcaption>Strict inequalities use an open circle; inequalities that include equality use a closed circle.</figcaption></figure>
+Two inequalities in two variables describe a region of the plane, not a single pair of numbers. SAT questions about them come in three forms: pick a point that works, match a graph, or find a limit inside a real situation. One example system carries most of the ideas:
 
-<h2>How to Practice SAT Math Questions on Linear Inequalities</h2><p>Linear inequalities appear frequently within the Algebra domain of the Digital SAT. Building consistent sat math practice habits with these problems requires recognizing how inequality symbols differ from standard equations. The Math section includes 44 questions divided into two modules of 35 minutes each. Across these 70 minutes, you will encounter linear equations, systems, and inequalities that test your ability to isolate variables accurately.</p><p>When solving an inequality, basic balancing rules apply: you can add or subtract the same quantity from both sides without changing the direction of the inequality sign. Similarly, multiplying or dividing both sides by a positive number leaves the sign unchanged. The crucial exception arises when multiplying or dividing by a negative number, which requires flipping the inequality symbol. Understanding these core rules allows you to work through practice questions efficiently without falling into common algebraic traps.</p><h2>How to Solve SAT Math Questions with Inequality Operations</h2><p>To establish a baseline, let us look at a standard linear inequality problem where the variable coefficient remains positive. In this scenario, isolating the variable follows the exact same sequence of steps as solving a standard linear equation.</p><h3>Worked Problem 1: Basic Linear Inequality</h3><p>Which of the following values of <code>x</code> satisfies the inequality <code>2x + 8 &gt; −6</code>?</p><ul><li>Choice A: <code>−10</code></li><li>Choice B: <code>−8</code></li><li>Choice C: <code>−7</code></li><li>Choice D: <code>−5</code></li></ul><p><strong>Step-by-step solution:</strong></p><ol><li>Start with the given inequality: <code>2x + 8 &gt; −6</code>.</li><li>Subtract <code>8</code> from both sides to isolate the variable term: <code>2x &gt; −6 − 8</code>, which simplifies to <code>2x &gt; −14</code>.</li><li>Divide both sides by the positive coefficient <code>2</code>: <code>x &gt; −14 / 2</code>, which yields <code>x &gt; −7</code>.</li><li>Evaluate the given choices against the solution set <code>x &gt; −7</code>:<ul><li>For <code>x = −10</code>: <code>−10</code> is not greater than <code>−7</code>.</li><li>For <code>x = −8</code>: <code>−8</code> is not greater than <code>−7</code>.</li><li>For <code>x = −7</code>: <code>−7</code> is equal to <code>−7</code>, but the strict inequality <code>&gt;</code> does not include equality.</li><li>For <code>x = −5</code>: <code>−5</code> is greater than <code>−7</code> (since <code>−5 &gt; −7</code> is true).</li></ul></li></ol><p><strong>Correct Answer:</strong> <code>−5</code></p><p><strong>Rule Used:</strong> Subtraction and positive division preserve the direction of the inequality sign. When dividing by a positive number such as <code>2</code>, the direction of <code>&gt;</code> remains unchanged.</p><p>Before moving to the next item, notice what changes: in the next problem, the coefficient attached to <code>x</code> becomes negative, requiring an extra procedural step during division.</p><h2>How to Answer SAT Math Questions Involving Negative Coefficients</h2><p>When the coefficient of the variable is negative, performing division or multiplication across the inequality alters the relative order of numbers on the number line. Consequently, you must invert the inequality direction—changing <code>&gt;</code> to <code>&lt;</code>, or <code>&lt;</code> to <code>&gt;</code>.</p><h3>Worked Problem 2: The Sign-Flip Trap</h3><p>Which of the following values of <code>x</code> satisfies the inequality <code>−5x + 8 &gt; 28</code>?</p><ul><li>Choice A: <code>−6</code></li><li>Choice B: <code>−1</code></li><li>Choice C: <code>−4</code></li><li>Choice D: <code>−3</code></li></ul><p><strong>Step-by-step solution:</strong></p><ol><li>Start with the inequality: <code>−5x + 8 &gt; 28</code>.</li><li>Subtract <code>8</code> from both sides: <code>−5x &gt; 28 − 8</code>, which yields <code>−5x &gt; 20</code>.</li><li>Divide both sides by <code>−5</code>. Because you are dividing by a negative number, flip the inequality symbol from <code>&gt;</code> to <code>&lt;</code>: <code>x &lt; 20 / (−5)</code>, which simplifies to <code>x &lt; −4</code>.</li><li>Check the answer choices against <code>x &lt; −4</code>:<ul><li>For <code>x = −6</code>: <code>−6</code> is less than <code>−4</code> (true).</li><li>For <code>x = −4</code>: <code>−4</code> equals <code>−4</code>, so it does not satisfy <code>x &lt; −4</code>.</li><li>For <code>x = −3</code>: <code>−3</code> is greater than <code>−4</code> (false).</li><li>For <code>x = −1</code>: <code>−1</code> is greater than <code>−4</code> (false).</li></ul></li></ol><p><strong>Correct Answer:</strong> <code>−6</code></p><p><strong>Rule Used:</strong> Dividing or multiplying an inequality by a negative number reverses the direction of the inequality symbol. Here, dividing by <code>−5</code> changed <code>&gt;</code> into <code>&lt;</code>.</p><p>In the next problem, we return to a positive coefficient but examine negative constants on both sides of the inequality to reinforce boundary testing.</p><h2>How to Do SAT Math Questions with Boundary Values</h2><p>A common mistake on test day is confusing the boundary value (the exact number where the two sides equal each other) with a valid solution. In strict inequalities using <code>&gt;</code> or <code>&lt;</code>, the boundary value itself makes the expression equal, not strictly greater or less.</p><h3>Worked Problem 3: Boundary Value Verification</h3><p>Which of the following values of <code>x</code> satisfies the inequality <code>6x − 4 &gt; −46</code>?</p><ul><li>Choice A: <code>−6</code></li><li>Choice B: <code>−8</code></li><li>Choice C: <code>−7</code></li><li>Choice D: <code>−11</code></li></ul><p><strong>Step-by-step solution:</strong></p><ol><li>Start with the given expression: <code>6x − 4 &gt; −46</code>.</li><li>Add <code>4</code> to both sides: <code>6x &gt; −46 + 4</code>, which gives <code>6x &gt; −42</code>.</li><li>Divide both sides by positive <code>6</code>: <code>x &gt; −42 / 6</code>, which simplifies to <code>x &gt; −7</code>.</li><li>Evaluate the candidate values:<ul><li><code>x = −7</code> gives <code>6(−7) − 4 = −46</code>, yielding <code>−46 &gt; −46</code> (false, boundary value).</li><li><code>x = −8</code> is less than <code>−7</code> (false).</li><li><code>x = −11</code> is less than <code>−7</code> (false).</li><li><code>x = −6</code> is greater than <code>−7</code> (true, because <code>−6 &gt; −7</code>).</li></ul></li></ol><p><strong>Correct Answer:</strong> <code>−6</code></p><p><strong>Rule Used:</strong> Strict inequalities (<code>&gt;</code> or <code>&lt;</code>) exclude the boundary point itself. Always verify that your selected value lies strictly inside the valid solution region.</p><h3>Comparing Inequality Problem Types</h3><table><thead><tr><th>Problem Type</th><th>Inequality Form</th><th>Key Step</th><th>Final Solution Set</th></tr></thead><tbody><tr><td>Positive Coefficient</td><td><code>2x + 8 &gt; −6</code></td><td>Subtract <code>8</code>, divide by <code>2</code></td><td><code>x &gt; −7</code></td></tr><tr><td>Negative Coefficient</td><td><code>−5x + 8 &gt; 28</code></td><td>Subtract <code>8</code>, divide by <code>−5</code> (flip sign)</td><td><code>x &lt; −4</code></td></tr><tr><td>Negative Target Constant</td><td><code>6x − 4 &gt; −46</code></td><td>Add <code>4</code>, divide by <code>6</code></td><td><code>x &gt; −7</code></td></tr></tbody></table><h2>Structuring Your Daily SAT Practice Routine</h2><p>Effective sat math practice involves more than just solving isolated equations. You should also understand how these questions fit into the overall exam structure. The Digital SAT features a total testing time of 134 minutes across two main sections:</p><ul><li><strong>Reading and Writing:</strong> 54 questions total across two 32-minute modules (64 minutes total). Each module contains 27 questions, including 2 unscored pretest questions.</li><li><strong>Math:</strong> 44 questions total across two 35-minute modules (70 minutes total). Each module contains 22 questions (20 scored and 2 unscored pretest questions).</li></ul><p>The total score range spans from 400 to 1600, with the Math section providing a section score between 200 and 800. In addition to multiple-choice items, the Math section includes student-produced response (grid-in) questions where you must type your numerical answer directly.</p><p>For structured practice sets on linear inequalities and sign rules, explore our dedicated drill module at <a href="/sat/math/linear-inequalities/">SAT Math Practice: Linear Inequalities</a>. To review linear functions, slope, and word problems, see our complete guide on <a href="/guides/sat-linear-equations-and-functions/">SAT Linear Equations and Functions</a>. You can also benchmark your overall progress by taking timed sets outlined in our <a href="/guides/sat-practice-test/">SAT Practice Test Guide</a>.</p>
+<code>y &gt; 2x − 1</code> and <code>y ≤ −x + 5</code>
 
-<h2>Frequently asked questions</h2>
-<h3>How to practice SAT math questions effectively?</h3>
-<p>Practice by completing timed modules of 22 questions in 35 minutes, reviewing every incorrect answer, and verifying algebraic steps like sign flips when dividing by negative numbers.</p>
-<h3>How to solve SAT math questions on linear inequalities?</h3>
-<p>Isolate the variable using standard addition or subtraction, then divide or multiply; if the divisor or multiplier is negative, reverse the inequality sign (for example, turning <code>−5x &gt; 20</code> into <code>x &lt; −4</code>).</p>
-<h3>How to answer SAT math questions involving strict inequalities versus boundary values?</h3>
-<p>For strict inequalities using <code>&gt;</code> or <code>&lt;</code>, test whether an answer choice equals the threshold (e.g., <code>x = −7</code> for <code>x &gt; −7</code>); if it produces an equality, eliminate it because strict inequalities do not include boundary points.</p>
-<h3>How many math questions are on the Digital SAT?</h3>
-<p>The Math section contains 44 total questions divided evenly into two 35-minute modules of 22 questions each, contributing to a section score between 200 and 800.</p>
+## Worked question 1: which point works?
+
+A) <code>(0, 0)</code> B) <code>(3, 3)</code> C) <code>(2, 3)</code> D) <code>(5, 0)</code>
+
+Test each point in both lines and stop at the first failure.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Point</th><th>y &gt; 2x − 1</th><th>y ≤ −x + 5</th></tr></thead>
+<tbody>
+<tr><td>(0, 0)</td><td>0 &gt; −1, true</td><td>0 ≤ 5, true</td></tr>
+<tr><td>(3, 3)</td><td>3 &gt; 5, false</td><td>not needed</td></tr>
+<tr><td>(2, 3)</td><td>3 &gt; 3, false</td><td>not needed</td></tr>
+<tr><td>(5, 0)</td><td>0 &gt; 9, false</td><td>not needed</td></tr>
+</tbody></table></div>
+
+**Answer: A.** The origin is the easiest point to check, so try it first whenever it is offered.
+
+## The corner trap
+
+Choice C is where the two boundary lines meet: setting <code>2x − 1 = −x + 5</code> gives <code>x = 2</code> and <code>y = 3</code>. It looks special, and it is often listed. But the first inequality is strict, so no point on that line belongs to the solution, the corner included. The corner is a solution only when both symbols allow equality.
+
+## Reading a graph
+
+Each inequality shades one side of a boundary line.
+
+- A strict symbol, <code>&gt;</code> or <code>&lt;</code>, draws a **dashed** line.
+- <code>≥</code> or <code>≤</code> draws a **solid** line.
+- With <code>y</code> alone on the left, "greater" shades above and "less" shades below.
+
+The solution is where the shadings overlap. Here that is above the dashed line <code>y = 2x − 1</code> and on or below the solid line <code>y = −x + 5</code>.
+
+"Above" and "below" apply only after <code>y</code> is isolated. From <code>3x − y ≥ 4</code> you get <code>−y ≥ −3x + 4</code>, and dividing by <code>−1</code> flips the symbol: <code>y ≤ 3x − 4</code>. The region is below the line, although the original symbol pointed the other way.
+
+## Worked question 2: the largest whole value
+
+For the same system, what is the greatest integer value that <code>x</code> can take?
+
+A value of <code>y</code> must fit between the two limits: <code>2x − 1 &lt; y ≤ −x + 5</code>. That is possible only if <code>2x − 1 &lt; −x + 5</code>, which gives <code>x &lt; 2</code>. The greatest integer is **1**. Check it: <code>x = 1</code> allows <code>1 &lt; y ≤ 4</code>.
+
+## Worked question 3: a real situation
+
+Noor tutors for <code>$20</code> an hour and walks dogs for <code>$12</code> an hour. She can work at most <code>15</code> hours a week and wants to earn at least <code>$240</code>. What is the fewest tutoring hours that meets both conditions?
+
+With <code>t</code> for tutoring and <code>d</code> for dog walking: <code>t + d ≤ 15</code> and <code>20t + 12d ≥ 240</code>. To keep tutoring small, use all the hours, so <code>d = 15 − t</code>. Then <code>20t + 12(15 − t) ≥ 240</code>, which simplifies to <code>8t ≥ 60</code> and <code>t ≥ 7.5</code>. If hours may be fractional, the answer is **7.5**. If she books only whole hours, it is <code>8</code>. Read which the question allows.
+
+Verify with <code>7.5</code> and <code>7.5</code>: pay is <code>150 + 90 = 240</code> dollars.
+
+## Hidden conditions
+
+Stories carry limits nobody states. Hours, tickets and objects cannot be negative, so <code>t ≥ 0</code> and <code>d ≥ 0</code> are part of the system. A graph question may show only the first quadrant for this reason.
+
+## Using the graphing calculator
+
+You can type both inequalities into the built-in calculator and it will shade them. Zoom to the crossing point, then check whether each line is drawn dashed or solid. Still substitute your chosen answer by hand when it sits on or near a line, because a screen cannot show clearly whether a boundary point is included.
+
+For single-variable practice, open the [linear inequalities questions](/sat/math/linear-inequalities/). To practise the translation step, see [turning words into inequalities](/guides/mastering-sat-math-practice-linear-inequalities/), and for equations instead, [systems of equations](/guides/sat-systems-of-equations/).
+
+## Three more to try
+
+**A.** Does <code>(−1, 4)</code> satisfy <code>y ≥ 3</code> and <code>x + y &lt; 4</code>?
+The first is true, since <code>4 ≥ 3</code>. The second asks whether <code>3 &lt; 4</code>, which is also true. The point is a solution.
+
+**B.** In which quadrant can there be no solutions to <code>y &gt; x</code> and <code>x &gt; 2</code>?
+Any solution has <code>x</code> greater than <code>2</code> and <code>y</code> greater still, so both coordinates are positive. All solutions lie in the first quadrant; the other three contain none.
+
+**C.** A system is <code>y ≤ 10</code> and <code>y ≥ 4x − 2</code>. What is the greatest possible value of <code>x</code>?
+There is room for <code>y</code> only when <code>4x − 2 ≤ 10</code>, so <code>x ≤ 3</code>. Both symbols include equality, so <code>3</code> itself works, at the point <code>(3, 10)</code>.
+
+## Choosing the system from a story
+
+When the choices are whole systems, check the two statements separately. A limit on the number of things adds the variables with no prices attached. A goal for money or points multiplies each variable by its value. If one choice puts prices into the counting line, discard it. Then check the direction of each symbol against the words "at most" and "at least". You rarely need to graph anything to answer these.
+
+## Sources
+
+Systems of linear inequalities are part of Algebra in [College Board: SAT content domains](https://satsuite.collegeboard.org/practice/content-domains). The example system and questions are ours. SAT® is a registered trademark of the College Board, and this site is independent of it.
+
+## Frequently asked questions
+
+### Can a system of linear inequalities have no solution?
+
+Yes. <code>y &gt; x + 2</code> and <code>y &lt; x − 1</code> ask a point to be above one parallel line and below a lower one, which is impossible.
+
+### Do I shade the same way if x stands alone?
+
+A condition such as <code>x &gt; 4</code> is a vertical boundary. Greater means to the right of it, and less means to the left.

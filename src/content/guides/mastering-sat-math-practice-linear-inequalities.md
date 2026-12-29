@@ -1,98 +1,98 @@
 ---
-title: "SAT Linear Inequalities: The Sign-Flip Rule and Four Worked Problems"
-description: "How to solve SAT linear inequalities: the sign-flip rule, how to treat boundary values, and four worked problems with every step shown."
+title: "Turning Words Into Inequalities: At Least, At Most and Rounding"
+description: "Translate SAT word problems into linear inequalities, choose the right symbol, and round in the direction the situation allows. Four worked questions."
 published: 2026-11-22
+updated: 2026-12-29
 tool: math
-updated: 2026-11-18
+draft: false
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> Solve a linear inequality like an equation, with one exception: when you multiply or divide both sides by a negative number, reverse the inequality sign. Then check the boundary value, because a strict inequality (&gt; or &lt;) does not include it.</p></div>
+On word problems, the algebra is usually the short part. Points are lost earlier, in choosing the symbol, and later, in rounding a decimal the wrong way. Both are reading skills.
 
-<p>Linear inequalities are part of the Algebra domain of the Digital SAT Math section. They look easy, which is why they cost points: the wrong answer choices are built from the two classic slips, forgetting to flip the sign and picking the boundary value itself. Below are the rule, four worked problems, and a check to run before you answer.</p>
+## The phrase list
 
-<h2>The rule in one table</h2>
-
-<div class="table-wrap">
-<table>
-<thead><tr><th>Operation on both sides</th><th>Effect on the sign</th><th>Example</th></tr></thead>
+<div class="table-wrap"><table>
+<thead><tr><th>Wording</th><th>Symbol</th><th>Boundary allowed?</th></tr></thead>
 <tbody>
-<tr><td>Add a number</td><td>No change</td><td><code>x − 3 &gt; 5</code> becomes <code>x &gt; 8</code></td></tr>
-<tr><td>Subtract a number</td><td>No change</td><td><code>x + 4 &lt; 1</code> becomes <code>x &lt; −3</code></td></tr>
-<tr><td>Multiply or divide by a positive number</td><td>No change</td><td><code>3x &gt; 9</code> becomes <code>x &gt; 3</code></td></tr>
-<tr><td>Multiply or divide by a negative number</td><td><strong>Flips</strong></td><td><code>−2x &gt; 4</code> becomes <code>x &lt; −2</code></td></tr>
-</tbody>
-</table>
-</div>
+<tr><td>at least, a minimum of, no less than</td><td>≥</td><td>Yes</td></tr>
+<tr><td>at most, a maximum of, no more than, cannot exceed</td><td>≤</td><td>Yes</td></tr>
+<tr><td>more than, over, exceeds</td><td>&gt;</td><td>No</td></tr>
+<tr><td>less than, under, fewer than, below</td><td>&lt;</td><td>No</td></tr>
+</tbody></table></div>
 
-<p>Why does the sign flip? Take <code>2 &lt; 5</code>, which is true. Multiply both sides by <code>−1</code> and you get <code>−2</code> and <code>−5</code>. On the number line <code>−2</code> is now to the right of <code>−5</code>, so the true statement is <code>−2 &gt; −5</code>. Multiplying by a negative reverses the order.</p>
+Watch "no more than" and "no less than". The word "no" reverses the phrase and lets the boundary in.
 
-<h2>Problem 1: add, subtract, divide by a positive</h2>
+## Worked question 1: a fundraising target
 
-<p>Which value of <code>x</code> satisfies <code>2x + 8 &gt; −6</code>?</p>
+A theatre club must take in at least <code>$1,800</code>. Adult tickets cost <code>$12</code> and student tickets <code>$8</code>. It has sold <code>90</code> student tickets. What is the smallest number of adult tickets that reaches the target?
 
-<p>A) −10  B) −8  C) −7  D) −5</p>
+Money in must be greater than or equal to the target: <code>12a + 8(90) ≥ 1800</code>. That gives <code>12a ≥ 1080</code>, so <code>a ≥ 90</code>. The smallest number is **90**, and because the symbol includes equality, exactly <code>$1,800</code> counts.
 
-<p><strong>Solution.</strong> Subtract <code>8</code>: <code>2x &gt; −14</code>. Divide by <code>2</code>, a positive number, so the sign stays: <code>x &gt; −7</code>. The answer must be greater than <code>−7</code>. Choice C is the boundary: <code>2(−7) + 8 = −6</code>, which is equal to <code>−6</code>, not greater. Only <strong>D, −5</strong>, works.</p>
+## Worked question 2: a weight limit
 
-<h2>Problem 2: the sign-flip trap</h2>
+A lift carries no more than <code>1,500</code> pounds. An operator weighing <code>180</code> pounds rides with boxes of <code>65</code> pounds each. How many boxes can go in one trip?
 
-<p>Which value of <code>x</code> satisfies <code>−5x + 8 &gt; 28</code>?</p>
+The load is <code>180 + 65b ≤ 1500</code>, so <code>65b ≤ 1320</code> and <code>b ≤ 20.3</code> (rounded). Boxes come whole, and <code>21</code> would break the limit, so the answer is **20**. A ceiling always rounds down.
 
-<p>A) −6  B) −4  C) −3  D) −1</p>
+## Worked question 3: word order
 
-<p><strong>Solution.</strong> Subtract <code>8</code>: <code>−5x &gt; 20</code>. Divide by <code>−5</code>, a negative number, so the sign flips: <code>x &lt; −4</code>. Choice B is the boundary: <code>−5(−4) + 8 = 28</code>, equal to <code>28</code>, so it fails. Choices C and D are greater than <code>−4</code>. Only <strong>A, −6</strong>, works. Students who forget the flip solve <code>x &gt; −4</code> and pick C or D, which is why those choices are there.</p>
+"Five less than twice a number is no more than 17." Which inequality matches?
 
-<h2>Problem 3: a boundary that is included</h2>
+A) <code>5 − 2n ≤ 17</code> B) <code>2n − 5 ≤ 17</code> C) <code>2n − 5 &lt; 17</code> D) <code>2(n − 5) ≤ 17</code>
 
-<p>Which value of <code>x</code> satisfies <code>4 − 3x ≥ 19</code>?</p>
+**Answer: B.** "Five less than twice a number" means start with <code>2n</code> and take <code>5</code> away. Choice A reverses the order. C drops the equality that "no more than" grants. D would be "twice the difference of a number and five". Solving B gives <code>n ≤ 11</code>.
 
-<p>A) −7  B) −4  C) 0  D) 5</p>
+Note that "less than" plays two roles in English. "Five less than" is subtraction. "Is less than" is a comparison. The verb tells them apart.
 
-<p><strong>Solution.</strong> Subtract <code>4</code>: <code>−3x ≥ 15</code>. Divide by <code>−3</code> and flip the sign: <code>x ≤ −5</code>. This time the sign includes equality, so <code>−5</code> itself would work, but it is not a choice. The values that are less than or equal to <code>−5</code>: only <strong>A, −7</strong>. Check: <code>4 − 3(−7) = 4 + 21 = 25</code>, and <code>25 ≥ 19</code>.</p>
+## Worked question 4: a range with two ends
 
-<h2>Problem 4: a word problem</h2>
+A fridge must be kept from <code>36</code> to <code>46</code> degrees Fahrenheit, inclusive. With <code>F = 1.8C + 32</code>, which whole-number Celsius settings are safe?
 
-<p>A streaming plan costs <code>$20</code> a month plus <code>$5</code> for each gigabyte of extra data. Maya wants to spend at most <code>$75</code> a month. What is the greatest whole number of gigabytes she can buy?</p>
+Write both limits at once: <code>36 ≤ 1.8C + 32 ≤ 46</code>. Subtract <code>32</code> from all three parts: <code>4 ≤ 1.8C ≤ 14</code>. Divide by <code>1.8</code>: about <code>2.22 ≤ C ≤ 7.78</code>. The whole numbers inside are **3, 4, 5, 6 and 7**. Here the lower end rounds up and the upper end rounds down, because both must stay inside the range.
 
-<p>A) 10  B) 11  C) 12  D) 15</p>
+## Rounding rules in one line each
 
-<p><strong>Solution.</strong> "At most" means less than or equal to, so write <code>20 + 5g ≤ 75</code>. Subtract <code>20</code>: <code>5g ≤ 55</code>. Divide by <code>5</code>: <code>g ≤ 11</code>. The greatest whole number is <strong>B, 11</strong>. Check: <code>20 + 5(11) = 75</code>, which is exactly her limit. Choice D (15) comes from dividing <code>75</code> by <code>5</code> and forgetting the fixed <code>$20</code>.</p>
+A minimum such as "needs at least 7.2 buses" rounds up to <code>8</code>. A maximum such as "can afford at most 7.8 shirts" rounds down to <code>7</code>. Ordinary rounding to the nearest whole number is the wrong tool for both.
 
-<h2>A check to run before you answer</h2>
+## Check the sentence, not only the algebra
 
-<ol>
-<li>Did you divide or multiply by a negative number? If so, did the sign flip?</li>
-<li>Is the sign strict (<code>&gt;</code>, <code>&lt;</code>) or does it include equality (<code>≥</code>, <code>≤</code>)? Strict signs exclude the boundary.</li>
-<li>Plug your answer back in. It takes ten seconds and catches both slips.</li>
-</ol>
+Put your answer back into the story. With <code>20</code> boxes the lift holds <code>1,480</code> pounds, which is allowed. With <code>21</code> it holds <code>1,545</code>, which is not. Testing your value and its neighbour confirms the symbol and the rounding together.
 
-<h2>Pacing</h2>
+## When the question asks only for the model
 
-<p>A Math module gives you <code>35</code> minutes for <code>22</code> questions, about <code>95</code> seconds each. A one-step or two-step inequality like Problems 1 to 3 should take under a minute. For more practice, try the <a href="/sat/math/linear-inequalities/">linear inequalities skill set</a>, then the mixed set of <a href="/guides/sat-math-practice-questions/">12 SAT math practice questions</a>. For the layout of the whole test, read the <a href="/guides/digital-sat-format/">Digital SAT format guide</a>.</p>
+Some items stop at the set-up and offer four inequalities. Do not solve them. Check three things in order: which quantity each variable counts, which fixed amount stands on its own, and which direction the symbol points. In the ticket example, a choice that writes <code>8a + 12(90)</code> has swapped the two prices, and a choice with <code>≤</code> treats a target as a ceiling. Each wrong option usually fails exactly one of these checks, so you can eliminate them quickly.
 
-<h2>Sources</h2>
+A useful habit is to name the units on both sides. Dollars must be compared with dollars and pounds with pounds. If one side of a choice counts tickets and the other counts money, it cannot describe the situation.
 
-<p>The skills and question types in this guide come from College Board's own description of the test, last checked on November 17, 2026:</p>
+If the sign flip itself is what trips you, drill the [linear inequalities skill set](/sat/math/linear-inequalities/). For two conditions on a graph, read [systems of linear inequalities](/guides/sat-math-practice-guide-to-linear-inequalities-and-sign-traps/).
 
-<ul><li><a href="https://satsuite.collegeboard.org/practice/content-domains">College Board: SAT content domains (Reading and Writing, Math)</a></li><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math">College Board: the SAT Math section</a></li></ul>
+## Three more to translate
 
-<p>The explanations, examples and practice questions are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.</p>
+Write the inequality first, then solve.
 
-<h2>Frequently asked questions</h2>
+**A.** A printer charges a <code>$35</code> set-up fee and <code>$0.40</code> a flyer. A club has a budget of <code>$150</code>. How many flyers can it order?
+<code>35 + 0.40f ≤ 150</code> gives <code>f ≤ 287.5</code>, so the club can order <code>287</code>.
 
-<h3>When do you flip the inequality sign?</h3>
+**B.** A student has test scores of <code>78</code>, <code>85</code> and <code>81</code>. What must the fourth score be for an average of at least <code>83</code>?
+<code>(78 + 85 + 81 + s) / 4 ≥ 83</code>. Multiply by <code>4</code>: <code>244 + s ≥ 332</code>, so <code>s ≥ 88</code>.
 
-<p>Only when you multiply or divide both sides by a negative number. Adding or subtracting any number, or multiplying or dividing by a positive number, leaves the sign unchanged.</p>
+**C.** A tank with <code>600</code> litres drains at <code>15</code> litres a minute. For how long does it still hold more than <code>150</code> litres?
+<code>600 − 15m &gt; 150</code> gives <code>−15m &gt; −450</code>, and dividing by a negative number turns the symbol round: <code>m &lt; 30</code>. The tank holds more than <code>150</code> litres for any time under half an hour.
 
-<h3>What is the difference between &gt; and ≥ on the number line?</h3>
+## Fixed amounts and repeated amounts
 
-<p>A strict inequality (&gt; or &lt;) uses an open circle because the boundary value is not a solution. An inequality with equality (≥ or ≤) uses a closed circle because the boundary is included.</p>
+Most stories contain two kinds of number. A fixed amount happens once: a fee, an operator's weight, money already saved. A repeated amount happens per item, per hour or per person, and it is the one that multiplies the variable. Underline the word "each" or "per" when you read, and the coefficient is usually the number beside it. Sorting the numbers this way before writing anything prevents the most common wrong model, in which the fee is multiplied and the price stands alone.
 
-<h3>Why is x &lt; −4 the answer to −5x + 8 &gt; 28?</h3>
+## Sources
 
-<p>Solving gives <code>−5x &gt; 20</code>. Dividing both sides by the negative number <code>−5</code> reverses the sign, so <code>x &lt; −4</code>. Testing <code>x = −6</code>: <code>−5(−6) + 8 = 38</code>, and <code>38 &gt; 28</code>.</p>
+Linear inequalities sit in the Algebra domain described by [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math). Our questions are original and unofficial. SAT® belongs to the College Board, which has no connection with this site.
 
-<h3>How many Math questions are on the Digital SAT?</h3>
+## Frequently asked questions
 
-<p>The Math section has <code>44</code> questions in two modules of <code>22</code>, with <code>35</code> minutes for each module.</p>
+### Does "between" include the end values?
 
+Not reliably in everyday English, which is why test questions add "inclusive" or "exclusive". Follow that word when it is there.
+
+### What if the answer must be a whole number but the boundary is already whole?
+
+Keep it for ≥ or ≤. For a strict symbol, move one step inside the range.

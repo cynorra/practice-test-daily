@@ -121,12 +121,12 @@ The [boundaries practice set](/sat/reading-writing/boundaries/) drills Rules 1 t
 
 ## Sources
 
-The skills and question types in this guide come from College Board's own description of the test, last checked on November 17, 2026:
+The grammar skills listed here match College Board's published outline of the SAT, last checked on November 17, 2026:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
 
-The explanations, examples and practice questions are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+We wrote each grammar example and explanation ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

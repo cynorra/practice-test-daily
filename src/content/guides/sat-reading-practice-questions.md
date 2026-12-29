@@ -92,12 +92,12 @@ The writing side of the section, meaning grammar, transitions, and synthesis, is
 
 ## Sources
 
-The skills and question types in this guide come from College Board's own description of the test, last checked on November 17, 2026:
+For SAT Reading Practice Questions, the scope follows what College Board says the test covers, last checked on November 17, 2026:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
 
-The explanations, examples and practice questions are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+We wrote the SAT Reading Practice Questions examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

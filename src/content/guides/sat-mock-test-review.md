@@ -88,7 +88,7 @@ Your error log is the best study guide you'll have, because it's built from your
 
 ## Sources
 
-The test format, timing and domain details in this guide come from College Board's own descriptions, last checked on November 1, 2026:
+For the timing and domains we relied on College Board's pages, last checked on November 1, 2026:
 
 - [College Board: the SAT](https://satsuite.collegeboard.org/sat)
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
