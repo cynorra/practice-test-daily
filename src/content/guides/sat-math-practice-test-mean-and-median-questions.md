@@ -15,6 +15,17 @@ The **mean** uses the size of every value, so a single extreme number pulls it. 
 
 Watch one list change. For <code>4, 7, 8, 10, 11</code> the mean is <code>8</code>, the median is <code>8</code> and the range is <code>7</code>. Now add <code>38</code>. The mean jumps to <code>13</code>, the range to <code>34</code>, and the median only moves to <code>9</code>.
 
+## How far can one new value push each measure?
+
+Keep the list <code>4, 7, 8, 10, 11</code> and add a sixth number <code>x</code> of any size. The new median is the average of the 3rd and 4th values, and one extra number can shift those positions by only one place. So the median must land between <code>7.5</code> and <code>9</code>, whether <code>x</code> is 12 or a billion.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Added value x</th><th>7 or less</th><th>7.5</th><th>8</th><th>9</th><th>10 or more</th></tr></thead>
+<tbody><tr><td>New median</td><td>7.5</td><td>7.75</td><td>8</td><td>8.5</td><td>9</td></tr></tbody>
+</table></div>
+
+The mean has no such limit: it equals <code>(40 + x) ÷ 6</code> and grows as far as <code>x</code> does. That gives a fast way to reject choices. If an option claims the median of this list could become 11 after adding one value, it is impossible without any calculation.
+
 ## Question 1: one value is changed
 
 A data set is <code>12, 15, 15, 18, 20</code>. The <code>20</code> was recorded wrongly and should be <code>50</code>. Which statement is true?

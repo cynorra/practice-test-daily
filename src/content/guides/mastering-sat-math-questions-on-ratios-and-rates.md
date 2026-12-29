@@ -60,6 +60,16 @@ Rates that act at the same time combine. The net gain is <code>4 − 1.5 = 2.5</
 
 Drive <code>60</code> miles at <code>30</code> miles an hour and <code>60</code> miles back at <code>60</code> miles an hour. The average speed is not <code>45</code>. The legs take <code>2</code> hours and <code>1</code> hour, so <code>120</code> miles take <code>3</code> hours: <code>40</code> miles an hour. Always divide total distance by total time.
 
+When the two legs cover the same distance at speeds <code>a</code> and <code>b</code>, the average is <code>2ab ÷ (a + b)</code>. The distance itself drops out. Watch how it leans towards the slower speed:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Out and back</th><th>40 and 60</th><th>30 and 60</th><th>20 and 60</th><th>10 and 60</th></tr></thead>
+<tbody><tr><td>Plain midpoint</td><td>50</td><td>45</td><td>40</td><td>35</td></tr>
+<tr><td>True average speed</td><td>48</td><td>40</td><td>30</td><td>about 17.1</td></tr></tbody>
+</table></div>
+
+The wider the gap between the speeds, the more wrong the midpoint becomes, because you spend far longer travelling slowly.
+
 ## Sense check
 
 Converting to a smaller unit must give a bigger number: more feet than yards, more seconds than minutes. If your result moves the wrong way, you divided where you should have multiplied.

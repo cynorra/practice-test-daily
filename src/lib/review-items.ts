@@ -24,7 +24,7 @@ export const reviewItems: Record<string, { question: string; solution: string; s
   },
   "sat-math-practice-exponential-functions-traps": {
     question: "A signal loses 36% of its strength every two meters. Assuming exponential decay, what percentage does it lose in one meter?",
-    solution: "After two meters the remaining fraction is 0.64. The signal retains the same fraction at each meter. Since 0.8 ? 0.8 = 0.64, it retains 80% per meter. That means a 20% loss. Halving 36% would give a multiplier of 0.82, whose square is 0.6724.",
+    solution: "After two meters the remaining fraction is 0.64. The signal retains the same fraction at each meter. Since 0.8 × 0.8 = 0.64, it retains 80% per meter. That means a 20% loss. Halving 36% would give a multiplier of 0.82, whose square is 0.6724.",
     source: math,
   },
   "sat-math-prep-exponent-rules-and-practice": {

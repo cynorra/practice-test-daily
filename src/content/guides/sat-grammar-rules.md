@@ -3,7 +3,7 @@ title: "SAT Grammar Rules: Punctuation, Agreement and Verb Tense With Examples"
 description: "The SAT grammar rules behind Standard English Conventions questions: commas, semicolons, colons, dashes, agreement, tense and modifiers, each with a worked example."
 published: 2026-11-01
 tool: reading-writing
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> SAT grammar questions test a short list of rules. Most punctuation questions come down to one test: is each side of the punctuation mark a complete sentence? Most grammar questions come down to matching: the verb with its real subject, the pronoun with its noun, the tense with the timeline, and the modifier with the word it describes.</p></div>
@@ -109,6 +109,25 @@ An introductory phrase describes whatever comes right after the comma.
 
 **Answer: B.** The students finished the experiment, so "the students" must come right after the comma. In choice A, the sentence says the results finished the experiment, which is a dangling modifier.
 
+## One pair of sentences, every join
+
+Rules are easier to hold when you see them all on the same words. Take "The tide went out" and "the boats sat on the mud".
+
+<div class="table-wrap"><table>
+<thead><tr><th>Written as</th><th>Verdict</th><th>Reason</th></tr></thead>
+<tbody>
+<tr><td>The tide went out. The boats sat on the mud.</td><td>Correct</td><td>two sentences</td></tr>
+<tr><td>The tide went out; the boats sat on the mud.</td><td>Correct</td><td>semicolon acts as a period</td></tr>
+<tr><td>The tide went out, and the boats sat on the mud.</td><td>Correct</td><td>comma with a conjunction</td></tr>
+<tr><td>The tide went out: the boats sat on the mud.</td><td>Correct</td><td>second part explains the result</td></tr>
+<tr><td>The tide went out, the boats sat on the mud.</td><td>Wrong</td><td>comma alone</td></tr>
+<tr><td>The tide went out the boats sat on the mud.</td><td>Wrong</td><td>nothing at all</td></tr>
+<tr><td>The tide went out, leaving the boats on the mud.</td><td>Correct</td><td>second part is no longer a sentence</td></tr>
+<tr><td>The tide went out; leaving the boats on the mud.</td><td>Wrong</td><td>a phrase after a semicolon</td></tr>
+</tbody></table></div>
+
+The last two rows change one word, "sat" into "leaving", and the correct punctuation flips. That is why you read the words after the blank before judging the mark.
+
 ## How to practice SAT grammar
 
 Learning the rules is the first step. Recognizing them quickly inside a real question is what earns points. A few habits help:
@@ -121,12 +140,12 @@ The [boundaries practice set](/sat/reading-writing/boundaries/) drills Rules 1 t
 
 ## Sources
 
-The grammar skills listed here match College Board's published outline of the SAT, last checked on November 17, 2026:
+Both skill names come from College Board's outline, read on November 17, 2026:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
 
-We wrote each grammar example and explanation ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+Example sentences are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

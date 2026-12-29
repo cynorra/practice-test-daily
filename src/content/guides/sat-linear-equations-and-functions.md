@@ -3,14 +3,14 @@ title: "SAT Linear Equations and Functions: Slope, Intercepts and Word Problems"
 description: "How to solve SAT linear equations and linear function questions: solving for x, slope from two points, reading slope and intercept in context, and special cases."
 published: 2026-11-06
 tool: math
-updated: 2026-11-22
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Most SAT linear questions use three tools: solve an equation by collecting x terms on one side, find a slope as change in output ÷ change in input, and read y = mx + b in context, where m is the rate and b is the starting value. Check every answer by plugging it back in.</p></div>
 
 Linear equations and linear functions are the core of the SAT's Algebra domain, and they appear inside many other questions too: systems, inequalities, and word problems about cost or distance. If these skills are automatic, you save time across the whole Math section.
 
-This guide covers the linear question types the SAT asks most, with worked examples whose answers were verified by code.
+This guide covers the linear question types the SAT asks most, with worked examples.
 
 ## Solving a linear equation in one variable
 
@@ -52,6 +52,14 @@ Here f(0) = 2 hands you the y-intercept directly. Slope: (2 − 4) ÷ (0 − (�
 
 Slope from a table works the same way: pick any two rows and divide the change in output by the change in input. If the slope isn't the same between every pair of rows, the relationship isn't linear.
 
+### A table that only looks non-linear
+
+<div class="table-wrap"><table>
+<thead><tr><th>x</th><th>1</th><th>3</th><th>7</th></tr></thead>
+<tbody><tr><td>y</td><td>5</td><td>11</td><td>23</td></tr></tbody></table></div>
+
+The y values rise by 6 and then by 12, so it is tempting to reject a linear model. But the x steps are 2 and then 4. Divide each rise by its own step: <code>6 ÷ 2 = 3</code> and <code>12 ÷ 4 = 3</code>. The slope is constant, and the line is <code>y = 3x + 2</code>. Compare differences only when the inputs are evenly spaced; otherwise compare ratios of rise to step.
+
 ## Reading slope and intercept in context
 
 Word problems give you a linear model and ask what one of its numbers means.
@@ -82,12 +90,12 @@ Two practice sets on this site cover these skills directly: [linear equations in
 
 ## Sources
 
-For SAT Linear Equations and Functions, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+These skills form much of the Algebra domain in College Board's outline (read November 17, 2026):
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
 
-We wrote the SAT Linear Equations and Functions examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+All six examples are ours. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

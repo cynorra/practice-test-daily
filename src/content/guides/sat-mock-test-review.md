@@ -2,6 +2,7 @@
 title: "SAT Mock Test Review: How to Learn From Every Wrong Answer"
 description: "How to review an SAT mock test: a four-column error log, the five reasons students miss questions, a worked review of real misses, and what to practice next."
 published: 2026-11-10
+updated: 2026-12-29
 tool: strategy
 ---
 
@@ -73,6 +74,22 @@ Here are two misses from a practice set and how they'd be logged.
 
 Both misses now point to specific practice: the [percentages set](/sat/math/percentages/) and the [form, structure, and sense set](/sat/reading-writing/form-structure-and-sense/). The full explanations of these traps are in the [SAT percentage problems guide](/guides/sat-percentage-problems/) and the [SAT grammar rules guide](/guides/sat-grammar-rules/).
 
+## Count the same misses twice
+
+Suppose an invented log holds 12 misses. Sorted by skill and by reason, it looks like this:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Skill</th><th>Content</th><th>Misread</th><th>Time</th><th>Total</th></tr></thead>
+<tbody>
+<tr><td>Punctuation</td><td>4</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>Percentages</td><td>0</td><td>2</td><td>1</td><td>3</td></tr>
+<tr><td>Circles</td><td>1</td><td>0</td><td>2</td><td>3</td></tr>
+<tr><td>Transitions</td><td>0</td><td>2</td><td>0</td><td>2</td></tr>
+<tr><td>Total</td><td>5</td><td>4</td><td>3</td><td>12</td></tr>
+</tbody></table></div>
+
+Counting by skill alone says to study punctuation, percentages and circles. The full grid says something sharper. Punctuation needs a lesson, because all four are content. Percentages need no lesson; the two misreadings will come back in any topic. And two of the circle misses happened at the end of a module, so the first job there is timing. One log, three different kinds of work.
+
 ## Turn the review into a plan
 
 After logging every miss, count:
@@ -88,7 +105,7 @@ Your error log is the best study guide you'll have, because it's built from your
 
 ## Sources
 
-For the timing and domains we relied on College Board's pages, last checked on November 1, 2026:
+Module timing comes from these pages, last checked on November 1, 2026:
 
 - [College Board: the SAT](https://satsuite.collegeboard.org/sat)
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)

@@ -2,6 +2,7 @@
 title: "CEFR Levels Explained: What A1 to C2 Mean in Practice"
 description: "What the six CEFR levels, A1 to C2, mean for reading, writing, listening and speaking, how exams map to them, and how to estimate your own English level."
 published: 2026-11-14
+updated: 2026-12-29
 tool: english
 ---
 
@@ -39,6 +40,23 @@ The six levels fall into three groups. ETS uses the same grouping in its TOEFL i
 **C1.** You can understand long, demanding texts, pick up implied meaning, speak fluently without searching for words and write well-structured texts. Mistakes are occasional.
 
 **C2.** You can summarize information from different sources, express yourself precisely and understand nearly everything you hear or read.
+
+## One complaint, six levels
+
+Here is the same problem, a late parcel, as a learner might write it at each level. These samples are our own illustrations, not official descriptors.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Level</th><th>Message</th><th>What is new</th></tr></thead>
+<tbody>
+<tr><td>A1</td><td>My box is not here.</td><td>one simple fact</td></tr>
+<tr><td>A2</td><td>I ordered shoes last week, but they didn't come.</td><td>past tense, linking with "but"</td></tr>
+<tr><td>B1</td><td>I've been waiting for ten days. Could you tell me where my order is?</td><td>duration and a polite question</td></tr>
+<tr><td>B2</td><td>Although delivery was promised within three days, nothing has arrived, and I would like an explanation.</td><td>concession, passive, formal request</td></tr>
+<tr><td>C1</td><td>I appreciate that delays happen, but ten days without any update is difficult to accept.</td><td>tone managed: fair, yet firm</td></tr>
+<tr><td>C2</td><td>A delay I could forgive; the silence that came with it is another matter.</td><td>word order used for emphasis</td></tr>
+</tbody></table></div>
+
+Every message gets the point across. What changes is the control over time, politeness and emphasis. Write your own complaint and see which row it most resembles.
 
 ## Skills are not always at the same level
 

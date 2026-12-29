@@ -2,6 +2,7 @@
 title: "How to Register for the SAT: Steps, Deadlines and Fees"
 description: "How to register for the SAT online with a College Board account: the steps, the 2026–27 test dates and deadlines, the fees, late registration and fee waivers."
 published: 2026-11-03
+updated: 2026-12-29
 tool: strategy
 ---
 
@@ -34,6 +35,12 @@ College Board says the process takes about 30 minutes, that you can start it and
 </tbody></table></div>
 
 College Board states that SAT Weekend deadlines expire at 11:59 p.m. ET and that Sunday testing is only for students who cannot test on Saturdays for religious reasons. It also lists in-school testing windows for the 2026–27 year, so ask your school whether it offers the SAT on a school day. Check the official dates and deadlines page for any update before you register.
+
+## The pattern behind the dates
+
+Every row in the table follows the same spacing: the regular deadline falls 15 days before the test, and the late deadline 4 days after that, which is 11 days before the test. That is our reading of the published dates, not a stated rule, so trust the official page if a date ever breaks it.
+
+As of December 29, 2026, the October, November and December 2026 dates in the table have passed, and the next one listed is March 6, 2027, with a regular deadline of February 19. Registering after that deadline, but by February 23, turns a $68 fee into $106.
 
 ## SAT test cost and fees (2026–27)
 

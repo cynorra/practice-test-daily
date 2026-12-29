@@ -3,7 +3,7 @@ title: "English Pronouns: Rules, Tables and Common Mistakes"
 description: "Learn English pronouns with clear rules: subject, object, possessive and reflexive forms, who vs whom, singular they and the mistakes learners make most often."
 published: 2026-11-16
 tool: english
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> English pronouns change form with their job in the sentence: subject (I, he), object (me, him), possessive determiner (my, his), possessive pronoun (mine, his) and reflexive (myself, himself). Use the subject form before a verb, the object form after a verb or preposition, and a reflexive only when the doer and the receiver are the same person.</p></div>
@@ -73,6 +73,18 @@ In everyday speech people use "who" for both subject and object, and in a relati
 ## Rule 7: Make the reference clear
 
 A pronoun should point clearly to one person or thing. "When Jo met Kim, she gave her the keys" leaves the reader guessing who "she" and "her" are. Fix it by repeating the names or rewriting: "When Jo met Kim, Jo gave Kim the keys."
+
+## Three questions that settle most cases
+
+<div class="table-wrap"><table>
+<thead><tr><th>Ask, in order</th><th>If yes</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Does a noun follow the blank and belong to someone?</td><td>my, your, his, her, our, their</td><td>___ keys are here: Her</td></tr>
+<tr><td>Is the pronoun the one doing the verb?</td><td>I, he, she, we, they</td><td>Ben and ___ cooked: I</td></tr>
+<tr><td>Is it the same person as the subject of this clause?</td><td>a -self form</td><td>He cut ___: himself</td></tr>
+</tbody></table></div>
+
+Three noes in a row usually leave the object form: "The chef thanked Ben and ___" takes "me".
 
 ## The five most common mistakes
 

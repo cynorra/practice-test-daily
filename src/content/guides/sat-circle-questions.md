@@ -2,6 +2,7 @@
 title: "SAT Circle Questions: Arc Length, Sector Area and Circle Equations"
 description: "How to solve SAT circle test questions: area and circumference, arc length and sector area, radians, inscribed angles, and circle equations, with worked examples."
 published: 2026-11-11
+updated: 2026-12-29
 tool: math
 ---
 
@@ -9,7 +10,7 @@ tool: math
 
 Circles are a regular part of the Geometry and Trigonometry domain on SAT Math. The test questions range from a one-step area problem to finding the center of a circle from an equation you have to rearrange first. The good news is that nearly all of them rely on a few relationships, and the reference sheet available during the test lists the basic formulas.
 
-This guide covers each type of SAT circle question with a worked example. Every answer was checked by code.
+This guide covers each type of SAT circle question with a worked example.
 
 ## The formulas you need
 
@@ -51,6 +52,12 @@ A sector is a "pizza slice" of the circle. Its share of the area matches its cen
 **Example 4.** A circle has a radius of 6. What is the area of a sector with a central angle of 60°?
 
 Full area: π(6)² = 36π. 60° is 60/360 = 1/6 of the circle. Sector area = (1/6) × 36π = **6π**.
+
+## The distance around a slice
+
+A sector's boundary is not just its arc. It also includes two radii, and questions about fencing, edging or ribbon around a wedge depend on that. With radius 6 and a 60° angle, the arc is <code>2π</code> but the whole boundary is <code>2π + 12</code>, about 18.3. The arc alone is about 6.3, roughly a third of the true distance.
+
+This also changes how scaling behaves. Doubling the radius doubles the arc and the full boundary, but multiplies the area by four: the slice goes from <code>6π</code> to <code>24π</code>. Doubling the angle instead doubles the arc and the area, while the boundary grows only from <code>2π + 12</code> to <code>4π + 12</code>, because the two straight sides stay the same length. Before computing, decide whether the question wants the curve, the outline or the inside.
 
 ## Angles in radians
 
@@ -102,7 +109,7 @@ The [circles practice set](/sat/math/circles/) generates new arc length, area, a
 
 ## Sources
 
-Circle topics and question styles here follow College Board's published outline of the SAT, last checked on November 17, 2026:
+Circles belong to Geometry and Trigonometry; see College Board's outline (read November 17, 2026):
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)

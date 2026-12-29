@@ -2,6 +2,7 @@
 title: "SAT Percentage Problems: Percent Change, Discounts and Reverse Percents"
 description: "How to solve every kind of SAT percentage question with multipliers: percent of, percent change, back-to-back changes and reverse percents, with worked examples."
 published: 2026-11-02
+updated: 2026-12-29
 tool: math
 ---
 
@@ -9,7 +10,7 @@ tool: math
 
 Percentage questions show up across the SAT Math test, in word problems about prices, populations, survey results, and data tables. They belong to the Problem-Solving and Data Analysis domain, and they're some of the most learnable points on the test, because nearly all of them yield to one idea: a percent is a multiplier.
 
-This guide works through the five kinds of SAT percentage problems, from the one-step "percent of" question to the reverse-percent problems that catch most students. Every number below was checked by code.
+This guide works through the five kinds of SAT percentage problems, from the one-step "percent of" question to the reverse-percent problems that catch most students.
 
 ## The multiplier idea
 
@@ -81,6 +82,23 @@ The trap is 2,400, which adds 10% of 2,000 twice. Growth by a percent compounds:
 ## Percent versus percentage points
 
 When a question compares two percents, read the wording. If a rate goes from 20% to 25%, it rose by **5 percentage points**, but by **25 percent** (because 5 ÷ 20 = 0.25). The SAT uses both phrases on purpose, and the answer choices usually include both numbers.
+
+## How wrong is adding the percents?
+
+It helps to know the size of the error, because it tells you which answer choice was built to catch you. For two changes <code>a%</code> and <code>b%</code>, the true result differs from the simple sum by exactly <code>a × b ÷ 100</code> points, keeping the signs.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Two changes</th><th>Sum (wrong)</th><th>True change</th><th>Gap: a × b ÷ 100</th></tr></thead>
+<tbody>
+<tr><td>+10 then −25</td><td>−15%</td><td>−17.5%</td><td>−2.5</td></tr>
+<tr><td>+20 then +20</td><td>+40%</td><td>+44%</td><td>+4</td></tr>
+<tr><td>−30 then −30</td><td>−60%</td><td>−51%</td><td>+9</td></tr>
+<tr><td>+50 then −50</td><td>0%</td><td>−25%</td><td>−25</td></tr>
+</tbody></table></div>
+
+Two consequences follow. Two cuts always leave you with more than the sum suggests, and a rise followed by an equal fall always ends below the start. The gap is small for small rates, so a question built on 2% and 3% will have choices very close together, and estimating will not separate them.
+
+Reversing a discount has its own pattern. To get back to the old price after taking <code>d%</code> off, the increase needed is <code>d ÷ (100 − d)</code>: after 10% off you need about 11.1%, after 20% off 25%, after 40% off about 66.7%, and after 50% off a full 100%.
 
 ## A checklist for any percent question
 

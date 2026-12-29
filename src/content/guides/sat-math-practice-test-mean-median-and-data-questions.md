@@ -46,6 +46,19 @@ Rebuild the totals: <code>18 × 72 = 1296</code> and <code>12 × 82 = 984</code>
 
 The tempting answer is <code>77</code>, halfway between the two averages. It would be right only for classes of equal size. Here the larger class scored lower, so the combined mean sits closer to <code>72</code>. That observation is a fast check: a combined mean always lies between the group means, nearer the bigger group.
 
+## The gap splits by group size
+
+There is a faster route than rebuilding totals. The two class averages are 10 points apart, and the class sizes 18 and 12 are in the ratio 3 to 2. Cut the 10 points into 3 + 2 = 5 equal parts of 2 points. The combined average sits 2 parts from the larger class and 3 parts from the smaller one: <code>72 + 4 = 76</code>.
+
+Notice the reversal: the distance from a group's average goes with the size of the other group. Changing only the sizes shows how far the answer can travel.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Students averaging 72</th><th>27</th><th>18</th><th>15</th><th>12</th></tr></thead>
+<tbody><tr><td>Students averaging 82</td><td>3</td><td>12</td><td>15</td><td>18</td></tr>
+<tr><td>Combined average</td><td>73</td><td>76</td><td>77</td><td>78</td></tr></tbody></table></div>
+
+This also answers reversed questions. If 30 students average 79, the distances to 72 and 82 are 7 and 3, so the groups are in the ratio 3 to 7: 9 students averaged 72 and 21 averaged 82.
+
 ## Working backwards
 
 The same totals run in reverse. Suppose <code>25</code> values have a mean of <code>40</code>, and <code>10</code> of them have a mean of <code>34</code>. What is the mean of the remaining <code>15</code>?

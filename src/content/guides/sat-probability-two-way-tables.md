@@ -2,14 +2,13 @@
 title: "SAT Probability Questions: Two-Way Tables and Conditional Probability"
 description: "How to answer SAT math questions on probability from two-way tables: picking the right denominator, conditional probability, 'or' questions and estimates."
 published: 2026-11-09
+updated: 2026-12-29
 tool: math
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Every SAT probability question from a two-way table is a fraction: the number of outcomes you want over the size of the group you're choosing from. The words after "chosen at random" name that group. "A 10th grader" means the 10th-grade row total; "a student who prefers art" means the Art column total; "a student in the survey" means the grand total.</p></div>
 
 Probability questions on the SAT almost always come with a two-way table: rows for one category, columns for another, and totals along the edges. The arithmetic is simple division. What these SAT math questions really test is whether you choose the right denominator. Once you can read the question for its group, they become some of the fastest points in the Problem-Solving and Data Analysis domain.
-
-The examples below use tables and answers that were checked by code.
 
 ## How to read any probability question
 
@@ -83,6 +82,20 @@ Count everyone who is in the 9th-grade row *or* the Music column, without counti
 
 You can also add the three cells directly: 20 + 27 + 12 = 59. Adding cells is often the safer way, because it's harder to double-count.
 
+## One cell, three different answers
+
+Stay with the third table and look only at the 27 ninth graders who prefer music. The same count belongs to three separate questions:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Wording</th><th>Group</th><th>Answer</th></tr></thead>
+<tbody>
+<tr><td>A student is chosen. Probability of a 9th grader who prefers music?</td><td>all 84</td><td>27/84 ≈ 0.32</td></tr>
+<tr><td>A 9th grader is chosen. Probability of preferring music?</td><td>47</td><td>27/47 ≈ 0.57</td></tr>
+<tr><td>A music fan is chosen. Probability of being in 9th grade?</td><td>39</td><td>27/39 ≈ 0.69</td></tr>
+</tbody></table></div>
+
+The results run from about a third to more than two thirds, although not one number in the table changed. All three usually appear among the choices, so matching the 27 tells you nothing. Cover the answers, say the group aloud, then look. A quick sense check: restricting the group can only shrink the denominator, so the last two fractions must be at least as large as the first.
+
 ## Example 5: using a sample to estimate
 
 Surveys on the SAT often lead to an estimate about a larger group.
@@ -106,12 +119,12 @@ The [probability practice set](/sat/math/probability/) generates new two-way tab
 
 ## Sources
 
-For SAT Probability Questions, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+Two-way tables fall under Problem-Solving and Data Analysis in College Board's outline (read November 17, 2026):
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
 
-We wrote the SAT Probability Questions examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+We made up the survey figures. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

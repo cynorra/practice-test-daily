@@ -83,6 +83,17 @@ Half a power is a square root: <code>4^(1/2) = 2</code>, so the value is <code>1
 
 Compare <code>1,000 + 200t</code> with <code>1,000(1.15)^t</code>. After one period the straight line is ahead, <code>1,200</code> against <code>1,150</code>. After five it is still close, <code>2,000</code> against about <code>2,011</code>. After ten the exponential model gives about <code>4,046</code> while the line gives <code>3,000</code>. A question that asks which is greater depends entirely on the time named, so substitute rather than guess from the shape.
 
+## How long until it doubles?
+
+For growth by a fixed percent, the doubling time depends only on the rate, never on the starting amount. These values come from solving <code>(1 + r)^n = 2</code>:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Growth per period</th><th>2%</th><th>5%</th><th>7%</th><th>10%</th><th>25%</th></tr></thead>
+<tbody><tr><td>Periods to double</td><td>35.0</td><td>14.2</td><td>10.2</td><td>7.3</td><td>3.1</td></tr></tbody>
+</table></div>
+
+Simple addition would predict 10 periods at 10%, but compounding gets there in a little over 7. Use this to screen answers. If money grows 7% a year and a choice says it doubles in about 14 years, that is the time to double at 5%, not at 7%. And since two doublings make four times as much, a quantity at 7% is near four times its start after about 20 years.
+
 ## Percent of, percent more
 
 "Triples" and "increases by 300%" are not the same. A quantity that triples becomes <code>300%</code> of its old value, which is an increase of <code>200%</code>, so its factor is <code>3</code>. A quantity that increases by <code>300%</code> becomes four times as large, with a factor of <code>4</code>. Likewise a fall to <code>30%</code> of a value has factor <code>0.3</code>, while a fall of <code>30%</code> has factor <code>0.7</code>. Circle the small words "to" and "by" before writing the model, and test one period with a starting value of <code>100</code> to confirm it.

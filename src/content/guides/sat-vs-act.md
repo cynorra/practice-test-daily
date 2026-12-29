@@ -3,7 +3,7 @@ title: "SAT vs ACT: Format, Timing, Scoring and Which to Take"
 description: "Compare the digital SAT and the ACT: sections, timing, number of questions, score scales and the optional ACT sections, plus how to decide which test to take."
 published: 2026-11-12
 tool: strategy
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> The digital SAT has two sections (Reading and Writing, and Math), 98 questions and about 2 hours 14 minutes of testing, and it is scored from 400 to 1600. The ACT has English, Math and Reading as required tests, with Science and Writing as optional add-ons, and its composite score is reported on a 1 to 36 scale. Colleges that accept both treat them as equal, so the better choice is the test on which you score higher in practice.</p></div>
@@ -36,6 +36,22 @@ ACT says on that page that the Science and Writing sections are optional add-ons
 **Science.** The ACT's Science test is optional, according to ACT. The SAT has no separate science section, though some Math and Reading questions use charts and tables.
 
 **Calculators.** According to ACT's overview, a calculator is for the math test only. Our [SAT practice test guide](/guides/sat-practice-test/) explains what is allowed on the digital SAT.
+
+## Pace, section by section
+
+The overall averages hide large differences. Dividing each section's time by its questions gives:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Section</th><th>Seconds per question</th></tr></thead>
+<tbody>
+<tr><td>ACT English</td><td>42</td></tr>
+<tr><td>ACT Math</td><td>about 67</td></tr>
+<tr><td>ACT Reading</td><td>about 67</td></tr>
+<tr><td>SAT Reading and Writing</td><td>about 71</td></tr>
+<tr><td>SAT Math</td><td>about 95</td></tr>
+</tbody></table></div>
+
+The biggest gap is in math, where the SAT allows nearly half a minute more on each item. Reading paces are close. So "the ACT is rushed" is mainly a statement about English and Math, and a slow but accurate math student has the clearest reason to try the SAT.
 
 ## How to choose
 

@@ -2,6 +2,7 @@
 title: "English Verb Tenses Chart: All 12 Tenses With Examples"
 description: "A chart of all 12 English verb tenses with forms, examples and when to use each, plus the most common irregular verbs and the tense mistakes learners make."
 published: 2026-11-17
+updated: 2026-12-29
 tool: english
 ---
 
@@ -37,6 +38,23 @@ Learners often study tenses as a long list of forms and forget what they are for
 <tr><td>Future perfect</td><td>An action completed by a future point</td><td>By June they will have lived here for ten years.</td></tr>
 <tr><td>Future perfect continuous</td><td>The length of an activity up to a future point</td><td>By June I will have been teaching for five years.</td></tr>
 </tbody></table></div>
+
+## One evening, six tenses
+
+A single story shows why more than one past exists. Maya got home at seven.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Sentence</th><th>Where it sits in time</th></tr></thead>
+<tbody>
+<tr><td>Maya <strong>got</strong> home at seven.</td><td>the reference point</td></tr>
+<tr><td>Her brother <strong>was frying</strong> onions.</td><td>in progress at seven</td></tr>
+<tr><td>He <strong>had burnt</strong> the first batch.</td><td>finished before seven</td></tr>
+<tr><td>He <strong>had been cooking</strong> for an hour.</td><td>continuing up to seven</td></tr>
+<tr><td>"I <strong>have made</strong> dinner," he says now.</td><td>past action, result in the present</td></tr>
+<tr><td>By eight they <strong>will have eaten</strong> it.</td><td>finished before a future point</td></tr>
+</tbody></table></div>
+
+Change "had burnt" to "burnt" and a listener may think the onions burned after Maya arrived. The tense is what puts the accident before the door opened.
 
 ## Choosing between similar tenses
 
@@ -96,7 +114,7 @@ The verb agrees with the subject, not with the noun closest to it. In "The list 
 
 ## Sources
 
-The twelve-tense structure and the rules above are standard English grammar, described in common grammar references and last checked on November 17, 2026. The explanations and examples are our own.
+The twelve-tense model is a standard teaching frame; see these references (read November 17, 2026). Examples are ours.
 
 - [Cambridge Dictionary: Verbs](https://dictionary.cambridge.org/grammar/british-grammar/verbs), English Grammar Today
 - [Cambridge Dictionary: Verbs and tenses](https://dictionary.cambridge.org/grammar/british-grammar/about-verbs-tenses), English Grammar Today

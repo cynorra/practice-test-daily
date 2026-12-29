@@ -3,7 +3,7 @@ title: "SAT Reading Practice Questions: How to Answer Each Question Type"
 description: "SAT reading practice for every question type: words in context, structure, evidence, inferences and central ideas, with an original example and solution for each."
 published: 2026-11-01
 tool: reading-writing
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> On the Digital SAT, every reading question comes with its own short passage, so SAT reading is less about stamina and more about precision. Read the question first, find the exact sentence it depends on, predict an answer in your own words, and only then compare the choices.</p></div>
@@ -80,6 +80,24 @@ Inference questions end with a blank and ask for the choice that most logically 
 
 **Answer: B.** The researchers predicted a difference, and there wasn't one, so the birds didn't change their pitch. Choice A is far too broad ("any bird species"), choice C brings in how often birds sing, which the text never measured, and choice D contradicts the passage.
 
+## Four ways a wrong choice is built
+
+One short text is enough to see them all. "After a library stopped charging late fees, the number of books returned rose during the following year, although many of them arrived weeks after their due dates."
+
+Which statement does the text support?
+
+<div class="table-wrap"><table>
+<thead><tr><th>Choice</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>A) Ending fees made borrowers punctual.</td><td>Reversed: many books were late.</td></tr>
+<tr><td>B) All libraries should end late fees.</td><td>Too wide: one library, no recommendation.</td></tr>
+<tr><td>C) The library bought more books that year.</td><td>Outside: purchases never appear.</td></tr>
+<tr><td>D) The fee was the main cause of unreturned books.</td><td>Too strong: the timing suggests a link but does not rank causes.</td></tr>
+<tr><td>E) More books came back after the change, though often late.</td><td>Supported in both halves.</td></tr>
+</tbody></table></div>
+
+A real question offers four choices; the fifth is here to show each fault once. When two options both look right, name the fault in one of them. If you cannot, you have not yet found the difference, so reread the sentence word by word.
+
 ## How to practice SAT reading
 
 Because each question is self-contained, you can practice one type at a time. That's much more efficient than reading long passages and answering a mix of everything. A good order:
@@ -92,12 +110,12 @@ The writing side of the section, meaning grammar, transitions, and synthesis, is
 
 ## Sources
 
-For SAT Reading Practice Questions, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+Question types follow College Board's outline, read on November 17, 2026:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
 
-We wrote the SAT Reading Practice Questions examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+Every passage here was written by us. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

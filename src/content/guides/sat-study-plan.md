@@ -2,6 +2,7 @@
 title: "SAT Study Plan: A 6-Week Schedule for SAT Prep at Home"
 description: "A 6-week SAT study plan you can follow at home with free resources: what to do each week, how long each session should be, and how to adjust as your scores change."
 published: 2026-11-05
+updated: 2026-12-29
 tool: strategy
 ---
 
@@ -78,6 +79,12 @@ Switch from single-skill sets to mixed, timed practice. On the real test you get
 
 There's no single right number. It depends on your starting point, your goal, and how much time you have. What matters more than total hours is how the hours are used: focused practice on weak skills, with every miss reviewed, beats long sessions of random questions. If you can only manage three sessions a week, keep the same order and stretch the plan to eight or nine weeks.
 
+## What the six weeks add up to
+
+Five sessions of 45 to 60 minutes is 3.75 to 5 hours a week, so 22.5 to 30 hours over six weeks. The three full tests described above add about 6.7 hours of testing time, at 2 hours 14 minutes each. If your calendar cannot hold that, cut in this order: shorten mixed practice before single-skill work, and single-skill work before test review. A test you never review is the most expensive thing in the plan, more than two hours spent for one number.
+
+If you have only three hours a week, the six-week content needs roughly eight to ten weeks. Count backwards from your test date before choosing which length to follow.
+
 ## Mistakes that waste SAT study time
 
 - **Only taking full tests.** They measure; they don't teach. Most of your time should go to skill practice.
@@ -88,7 +95,7 @@ There's no single right number. It depends on your starting point, your goal, an
 
 ## Sources
 
-The weekly schedule is built around the section timing that College Board publishes, last checked on November 1, 2026:
+Section timing used in this schedule was last checked on November 1, 2026:
 
 - [College Board: the SAT](https://satsuite.collegeboard.org/sat)
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)

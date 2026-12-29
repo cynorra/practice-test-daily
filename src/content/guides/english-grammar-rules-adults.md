@@ -4,7 +4,7 @@ description: "The English grammar rules adult learners get wrong most often: art
 published: 2026-12-06
 tool: english
 draft: false
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Adult learners most often go wrong on articles (a, an, the), prepositions, countable and uncountable nouns (much and many, fewer and less), since and for, verb patterns (enjoy doing, suggest doing) and word order in reported questions. Each of these has a short rule, and most mistakes disappear once you learn the rule and check your own writing against it.</p></div>
@@ -99,6 +99,25 @@ Use an adjective to describe a noun and an adverb to describe a verb: "He drives
 ## 10. Comparatives and superlatives
 
 Short adjectives take -er and -est (taller, tallest). Long adjectives take "more" and "most" (more interesting, most generous). Do not combine both: "more taller" is wrong.
+
+## Find the six errors
+
+This invented email breaks six of the rules above. Mark them before reading the table.
+
+"I am interested on the job. I have worked in shops since five years, and last week I have finished a course. My teacher gave me an advice: apply early. I look forward to hear from you. Could you tell me when does the work start?"
+
+<div class="table-wrap"><table>
+<thead><tr><th>Written</th><th>Better</th><th>Rule</th></tr></thead>
+<tbody>
+<tr><td>interested on</td><td>interested in</td><td>preposition</td></tr>
+<tr><td>since five years</td><td>for five years</td><td>since and for</td></tr>
+<tr><td>last week I have finished</td><td>last week I finished</td><td>tense with a finished time</td></tr>
+<tr><td>an advice</td><td>some advice</td><td>uncountable noun</td></tr>
+<tr><td>to hear</td><td>to hearing</td><td>verb pattern</td></tr>
+<tr><td>when does the work start</td><td>when the work starts</td><td>embedded question</td></tr>
+</tbody></table></div>
+
+The email was understandable all along, which is why such mistakes survive. Run the same six searches on the next message you write.
 
 ## How to use this list
 

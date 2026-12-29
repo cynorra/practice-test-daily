@@ -2,6 +2,7 @@
 title: "SAT Practice Test: How to Take a Full Practice Test at Home"
 description: "How to take a full SAT practice test at home under real Digital SAT timing, what to do in each module, and how to turn the results into a study plan."
 published: 2026-11-01
+updated: 2026-12-29
 tool: strategy
 ---
 
@@ -65,6 +66,12 @@ If you're behind at the checkpoint, stop rereading passages and start trusting y
 **Don't try to read the adaptive module.** If the second module feels harder, that's usually a good sign, not a reason to panic. Keep working each question on its own terms.
 
 **Use Desmos for what it's good at.** Graphing both sides of an equation, finding where two lines cross, or checking a quadratic's roots can be faster on the calculator. Simple arithmetic usually isn't.
+
+## What one slow question costs
+
+The averages leave less slack than they seem. In a Math module, 35 minutes for 22 questions is about 95 seconds each. Spend 5 minutes on one hard item and you have used the time of more than three questions. In Reading and Writing, the same 5 minutes is more than four questions.
+
+A two-pass order protects against this. On the first pass, answer what you can at normal speed and give up on any item after roughly the average time: choose a provisional answer, flag it, move on. On the second pass, spend what is left on the flags. Note in your log how many minutes remained when the first pass ended. That number, tracked across tests, shows whether speed or knowledge is the thing to work on.
 
 ## Grade the test the useful way
 

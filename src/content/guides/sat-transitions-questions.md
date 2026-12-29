@@ -3,7 +3,7 @@ title: "SAT Transitions Questions: Transition Words and How to Choose Them"
 description: "How to answer SAT transitions questions: the relationship test, a table of transition words grouped by meaning, worked examples, and the traps the test uses most."
 published: 2026-11-07
 tool: reading-writing
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Ignore the answer choices at first. Read the sentence before the blank and the sentence after it, then name their relationship in one word: contrast, addition, cause and effect, example, sequence, or clarification. Pick the transition from that group. Choices from the same group can't both be right, so the answer is the one whose meaning is different from the others.</p></div>
@@ -73,6 +73,21 @@ The order matters. Students who read the choices first often pick the one that "
 
 **Answer: B.** Both sentences describe benefits of the route, so the second adds to the first. "However" would require the second sentence to work against the first.
 
+## Same opening, different answer
+
+Keep the first sentence fixed, "The orchard lost half its blossom to a late frost", and change only what follows.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Second sentence</th><th>Transition</th></tr></thead>
+<tbody>
+<tr><td>______, the autumn harvest was unusually small.</td><td>As a result</td></tr>
+<tr><td>______, the autumn harvest matched the previous year's.</td><td>Nevertheless</td></tr>
+<tr><td>______, a hailstorm in June damaged the remaining fruit.</td><td>Moreover</td></tr>
+<tr><td>______, the pear trees near the wall bloomed normally.</td><td>By contrast</td></tr>
+</tbody></table></div>
+
+The first half never changes, so it cannot settle the question alone. The second sentence decides. The last two rows are the close pair: the hail adds more bad news, while the pear trees point the opposite way from the loss.
+
 ## The traps the SAT uses most
 
 **Same-meaning choices.** If two choices mean the same thing, such as "therefore" and "consequently," neither can be the only correct answer. Eliminate both and choose from what's left. This trick alone solves many questions.
@@ -89,12 +104,12 @@ Start with the [transitions practice set](/sat/reading-writing/transitions/): ea
 
 ## Sources
 
-For SAT Transitions Questions, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+Transitions sit in Expression of Ideas in College Board's outline (read November 17, 2026):
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
 
-We wrote the SAT Transitions Questions examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+The passages are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

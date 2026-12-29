@@ -9,6 +9,10 @@
 
 ## Change Log
 
+### 2026-12-29 — Guide quality pass
+- 30 guides updated: 3 rewritten (area/volume scaling, right-triangle trig, rhetorical synthesis), the rest got a topic-specific section. Queued in `scripts/data/rewrite-queue.json` (34 entries, 2/day, last around 2027-01-15). No new URLs.
+- Keep added sections different in form from guide to guide; do not turn them into a repeated template.
+
 ### 2026-12-29 — AdSense rejection (low value content)
 - Search Console: 15 indexed, 53 crawled-not-indexed; impressions fell to near zero around 19–22 Nov; no external links. Do not request a new review until indexing recovers.
 - Auto-blog workflow DISABLED on GitHub (`gh workflow enable auto-blog.yml` to restore). Do not re-enable without the owner's say.

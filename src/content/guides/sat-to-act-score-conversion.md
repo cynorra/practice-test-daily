@@ -3,7 +3,7 @@ title: "SAT to ACT Score Conversion: The Concordance Table Explained"
 description: "Convert SAT and ACT scores with the official 2018 concordance table: ACT composite to SAT total, what a 1300 SAT is on the ACT, and what the table cannot tell you."
 published: 2026-11-13
 tool: strategy
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> ACT publishes an official concordance that maps ACT composite scores to SAT total scores. In that table, an ACT composite of 28 corresponds to an SAT total of about 1310 (range 1300–1320), so a 1300 SAT falls in the ACT 28 band. The latest version of the tables dates from 2018, and they compare scores but do not predict how you would do on the other test.</p></div>
@@ -52,7 +52,7 @@ To go from SAT to ACT, find your SAT total in the SAT range column and read the 
 - **1400 SAT to ACT:** The range 1390–1410 belongs to ACT 31, meaning an SAT 1400 converts to an ACT composite of 31.
 - **1200 SAT to ACT:** The range 1200–1220 belongs to ACT 25.
 - **1100 SAT to ACT:** The range 1100–1120 belongs to ACT 22.
-- **1600 SAT to ACT:** The top SAT total of 1600 maps directly to the maximum ACT composite of 36 (range 1570–1600).
+- **1600 SAT to ACT:** The top total of 1600 belongs to ACT 36 (range 1570–1600).
 
 ACT also publishes the same mapping in the other direction (Table A1, SAT total to ACT composite), and it is the table to use when you want the exact entry for a specific SAT score. The ranges above are taken from Table A2, so they are a close guide, but check A1 for the official value of a particular score.
 
@@ -75,6 +75,12 @@ Three practical consequences follow:
 1. **Use ranges, not single numbers.** A score of 1305 and a score of 1315 both map to ACT 28, and the reverse conversion is also a range.
 2. **Do not treat the conversion as a promise.** If you convert your SAT 1300 to an ACT 28, you have not shown that you would score a 28 on the ACT.
 3. **Compare tests on the same day of practice.** The best way to know which test suits you is to take a timed practice test of each and compare them using this table.
+
+## How wide is one ACT point?
+
+The bands are not all the same size. SAT totals move in steps of 10, and in the rows shown above most ACT composites cover three of them. Five cover four: 36, 35, 27, 24 and 21. From ACT 20 to ACT 36 the single SAT value climbs from 1040 to 1590, which averages about 34 SAT points for each ACT point. The largest single jump is at the very top, 50 points between 35 and 36.
+
+That matters when you set a goal. Raising an SAT total by 30 points will usually move the converted figure by about one ACT point, while a 10-point change may not move it at all.
 
 ## Section scores
 
@@ -102,7 +108,7 @@ An SAT total of 1400 falls into the 1390–1410 score band on Table A2, which ma
 
 ### What does a 1600 SAT score equal on the ACT?
 
-A 1600 SAT total sits at the pinnacle of the ACT 36 composite range, which spans from 1570 to 1600.
+It falls in the ACT 36 band, which covers SAT totals from 1570 to 1600.
 
 ### What is a 30 ACT to SAT conversion?
 

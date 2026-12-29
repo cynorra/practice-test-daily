@@ -74,7 +74,7 @@ const fmtDate = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", mo
             <p>{review.solution}</p>
           </details>
           {!guide.body?.includes(review.source[1]) && (
-            <p class="text-sm">Further reading ? <a href={review.source[1]}>{review.source[0]}</a></p>
+            <p class="text-sm">Further reading: <a href={review.source[1]}>{review.source[0]}</a></p>
           )}
         </section>
       )}

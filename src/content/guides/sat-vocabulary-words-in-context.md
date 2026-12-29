@@ -2,6 +2,7 @@
 title: "SAT Vocabulary: 30 Words in Context and How the Test Uses Them"
 description: "How SAT vocabulary is tested on the Digital SAT, a list of 30 high-value SAT words with example sentences, and a short vocab quiz with explained answers."
 published: 2026-11-03
+updated: 2026-12-29
 tool: reading-writing
 ---
 
@@ -82,6 +83,22 @@ Many vocabulary questions put two near-synonyms side by side. Knowing the differ
 - **cursory vs. concise:** *cursory* is careless and quick; *concise* is brief but complete.
 - **novel vs. obscure:** *novel* means new; *obscure* means little known, which may be old.
 
+## How strong is the claim?
+
+Many blanks in science passages turn on how sure the writer is. These verbs run from weakest to strongest:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Verb</th><th>The evidence…</th><th>Fits a passage saying</th></tr></thead>
+<tbody>
+<tr><td>speculate</td><td>is barely there</td><td>"one possibility, not yet tested"</td></tr>
+<tr><td>suggest</td><td>points that way</td><td>"a small or early study"</td></tr>
+<tr><td>indicate</td><td>points clearly</td><td>"the pattern held across samples"</td></tr>
+<tr><td>demonstrate</td><td>shows it</td><td>"a controlled test produced the effect"</td></tr>
+<tr><td>prove</td><td>leaves no doubt</td><td>rare outside mathematics</td></tr>
+</tbody></table></div>
+
+Read the passage for its own caution. Words such as "may", "preliminary" or "only twelve participants" rule out the bottom of the ladder, even when the stronger verb sounds more impressive.
+
 ## A short SAT vocab quiz
 
 Choose the most precise word for each blank. Answers follow.
@@ -105,12 +122,12 @@ For the other reading question types, see the [SAT reading practice questions gu
 
 ## Sources
 
-For SAT Vocabulary, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+Words in context is listed under Craft and Structure in College Board's outline (read November 17, 2026):
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Reading and Writing section](https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing)
 
-We wrote the SAT Vocabulary examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+Sentences and quiz items are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

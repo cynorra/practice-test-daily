@@ -2,6 +2,7 @@
 title: "SAT Systems of Equations: Elimination, Substitution and Special Cases"
 description: "How to solve SAT systems of equations questions fast: elimination, substitution, word problems, and no-solution or infinite-solution cases, with worked examples."
 published: 2026-11-04
+updated: 2026-12-29
 tool: math
 ---
 
@@ -9,7 +10,7 @@ tool: math
 
 Systems of linear equations are one of the most dependable question types on SAT Math. They show up as plain equation pairs, as word problems about tickets or mixtures, and as "for what value of k" questions about how many solutions a system has. All of them are in the Algebra domain, and all of them reward the same few moves.
 
-These SAT practice questions on systems of equations walk through each type. Every answer was checked by code.
+These SAT practice questions on systems of equations walk through each type.
 
 ## Method 1: Elimination
 
@@ -55,6 +56,17 @@ The usual slip is forgetting to distribute the 2 to the −3, which gives 5x + 4
 ## Method 3: Let the calculator do it
 
 On the Digital SAT, the built-in Desmos graphing calculator is available for every Math question. Type both equations in and click the point where the lines cross; that point is the solution. It's a fast way to solve messy systems and a good way to check an algebraic answer. Still learn elimination and substitution: some questions ask for an expression like x + y or 2x − y, and many are quicker by hand than by graphing.
+
+## A shortcut when the coefficients are swapped
+
+Look at this pair before doing any elimination:
+
+3x + 5y = 41<br>
+5x + 3y = 39
+
+The 3 and the 5 trade places. Adding the equations gives <code>8x + 8y = 80</code>, so <code>x + y = 10</code>. Subtracting the first from the second gives <code>2x − 2y = −2</code>, so <code>x − y = −1</code>. A question asking for <code>x + y</code> is finished after one line. If it asks for <code>x</code>, average the two results: <code>x = (10 + (−1)) ÷ 2 = 4.5</code>, and then <code>y = 5.5</code>. Neither value is a whole number, which makes guessing and checking the answer choices slow, while adding takes seconds.
+
+The same habit works more widely. Before solving, check whether adding or subtracting the equations, or doubling one first, produces the exact expression the question names.
 
 ## Systems in word problems
 
@@ -111,12 +123,12 @@ The [systems of linear equations practice set](/sat/math/systems-of-linear-equat
 
 ## Sources
 
-For SAT Systems of Equations, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+Linear systems sit in the Algebra domain of College Board's outline (read November 17, 2026):
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
 
-We wrote the SAT Systems of Equations examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+These problems are our own. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 

@@ -1,25 +1,99 @@
 ---
 title: "Right Triangle Trigonometry on the Digital SAT, Step by Step"
-description: "A short decision procedure for right-triangle questions on the SAT, three worked problems, and a summary of sine, cosine and tangent ratios."
+description: "Get every ratio from one given ratio, use the complementary angle rule, and recognise special right triangles, with worked questions and checks."
 published: 2026-12-10
 tool: math
 draft: false
-updated: 2026-11-18
+updated: 2026-12-29
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> When solving right triangle trigonometry SAT questions, run through a structured 4-step decision procedure: identify the right angle, label the opposite and adjacent sides relative to the target angle, recognize the hypotenuse, and apply the correct ratio or Pythagorean theorem formula. The digital SAT math section contains 44 questions across two modules, testing geometry and trigonometry alongside algebra and advanced math.</p></div>
+<div class="key-takeaway"><p>Draw the triangle, mark the angle named in the question, and label the three sides from that angle. One known ratio is enough to sketch a triangle and read off all the others.</p></div>
 
 <figure class="guide-figure"><img src="/images/guides/topic-right-triangles-and-trigonometry-figure.png" alt="The same 3-4-5 triangle with angles A and B, showing that the sine of one acute angle equals the cosine of the other, both 3/5." width="1000" height="560" loading="lazy" decoding="async"><figcaption>The two acute angles add to 90°, so the side opposite one is adjacent to the other.</figcaption></figure>
 
-<h2>Introduction to SAT Trigonometry and Geometry</h2><p>Preparing for SAT questions in the geometry and trigonometry domain requires a systematic approach. On test day, you will encounter problems involving right triangles, angle measures, and side lengths. By following a strict decision procedure, you can eliminate careless errors and work through each problem efficiently.</p><p>The digital SAT math section consists of 44 questions divided into two modules of 22 questions each, giving you 35 minutes per module. Within these modules, you will face algebra, advanced math, problem-solving and data analysis, and geometry and trigonometry. Knowing how to methodically evaluate right triangles is essential for securing points in the math domain.</p><h2>The Test-Day Decision Procedure for Right Triangles</h2><p>When you see a triangle diagram or a text description of a triangle on your screen, execute this exact 4-step sequence to determine your next move.</p><ol><li><strong>Is the triangle explicitly stated or proven to be a right triangle?</strong> If yes, proceed to step 2. If no, look for perpendicular lines or coordinate geometry clues to establish a right angle.</li><li><strong>Which angle are you asked to evaluate?</strong> Locate the target acute angle and designate it as your reference angle, such as angle <code>A</code>.</li><li><strong>Which sides are given, and which side is unknown?</strong> Label the hypotenuse <code>c</code> as the side opposite the right angle. Then label the opposite side and the adjacent side relative to your reference angle <code>A</code>.</li><li><strong>Should you use trigonometric ratios or the Pythagorean theorem?</strong> If side lengths and an angle relationship are involved, apply trigonometric definitions. If only side lengths are involved, apply the Pythagorean theorem <code>a^2 + b^2 = c^2</code>.</li></ol><h2>Applying the Procedure: Practice Problem 1</h2><p>Let us apply our decision procedure to our first official practice item from the <a href="/sat/math/right-triangles-and-trigonometry/">right triangles and trigonometry</a> problem bank.</p><p><strong>Problem:</strong> In right triangle ABC, angle C is the right angle, BC = 7, AC = 24 and AB = 25. What is the value of <code>tan(A)</code>?</p><p><strong>Choices:</strong> <code>7/25</code> | <code>24/7</code> | <code>24/25</code> | <code>7/24</code></p><p><strong>Step-by-Step Solution:</strong> Following our procedure, we verify that angle C is the right angle, making side <code>AB = 25</code> the hypotenuse. For reference angle <code>A</code>, the side opposite is <code>BC = 7</code> and the adjacent side is <code>AC = 24</code>. The tangent ratio is defined as opposite over adjacent. Therefore, <code>tan(A) = 7/24</code>. The correct choice is <code>7/24</code>.</p><h2>Applying the Procedure: Practice Problem 2</h2><p>Let us test our procedure on a second problem from our <a href="/sat/math/right-triangles-and-trigonometry/">right triangles and trigonometry</a> collection.</p><p><strong>Problem:</strong> In right triangle ABC, angle C is the right angle, BC = 3, AC = 4 and AB = 5. What is the value of <code>tan(A)</code>?</p><p><strong>Choices:</strong> <code>3/5</code> | <code>4/3</code> | <code>4/5</code> | <code>3/4</code></p><p><strong>Step-by-Step Solution:</strong> Angle C is the right angle, so <code>AB = 5</code> is the hypotenuse. For angle <code>A</code>, the opposite side is <code>BC = 3</code> and the adjacent side is <code>AC = 4</code>. Applying the tangent ratio <code>opposite/adjacent</code> gives us <code>3/4</code>. The correct choice is <code>3/4</code>.</p><h2>Applying the Procedure: Practice Problem 3</h2><p>Let us examine a third scenario involving missing side lengths rather than trigonometric ratios, found in our <a href="/sat/math/right-triangles-and-trigonometry/">right triangles and trigonometry</a> practice set.</p><p><strong>Problem:</strong> A right triangle has a hypotenuse of length 29 and one leg of length 20. What is the length of the other leg?</p><p><strong>Choices:</strong> <code>49</code> | <code>20</code> | <code>21</code> | <code>9</code></p><p><strong>Step-by-Step Solution:</strong> Following our decision procedure, we see that we are given the hypotenuse <code>c = 29</code> and one leg <code>a = 20</code>, and we need to find the other leg <code>b</code>. We use the Pythagorean theorem: <code>a^2 + b^2 = c^2</code>. Substituting our values gives <code>20^2 + b^2 = 29^2</code>, which simplifies to <code>400 + b^2 = 841</code>. Subtracting <code>400</code> from both sides yields <code>b^2 = 441</code>. Taking the square root gives <code>b = 21</code>. The correct choice is <code>21</code>.</p><h2>Summary of Trigonometric Ratios</h2><p>To ensure you handle any related SAT questions with confidence, review the fundamental definitions in the table below.</p><table><thead><tr><th>Ratio</th><th>Abbreviation</th><th>Definition</th></tr></thead><tbody><tr><td>Sine</td><td>sin</td><td><code>opposite / hypotenuse</code></td></tr><tr><td>Cosine</td><td>cos</td><td><code>adjacent / hypotenuse</code></td></tr><tr><td>Tangent</td><td>tan</td><td><code>opposite / adjacent</code></td></tr></tbody></table><p>For more practice across all sections, review the <a href="/guides/digital-sat-format/">Digital SAT Format: Sections, Modules, Timing and Question Counts</a> guide, or explore general practice strategies at <a href="/guides/sat-practice-daily-skill-prep-for-math-reading-writing/">SAT Practice: Daily Skill Prep for Math, Reading and Writing</a>.</p>
+## The three ratios
 
-<h2>Frequently asked questions</h2>
-<h3>How many SAT questions are there in total across the entire exam?</h3>
-<p>The digital SAT contains a total of 98 scored and unscored questions across two sections. Reading and Writing has 54 questions across two modules, while Math has 44 questions across two modules, resulting in a total testing time of 134 minutes.</p>
-<h3>How should I practice sat math questions for geometry and trigonometry?</h3>
-<p>You should practice by working through specific problem types and mastering core formulas like the Pythagorean theorem <code>a^2 + b^2 = c^2</code> and trigonometric ratios across the 22 questions in each Math module.</p>
-<h3>What is the scoring scale for the digital SAT?</h3>
-<p>The total score ranges from 400 to 1600. Each of the two main sections, Reading and Writing and Math, is scored separately on a scale from 200 to 800.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Ratio</th><th>Sides, seen from the marked angle</th></tr></thead>
+<tbody>
+<tr><td>sine</td><td>opposite ÷ hypotenuse</td></tr>
+<tr><td>cosine</td><td>adjacent ÷ hypotenuse</td></tr>
+<tr><td>tangent</td><td>opposite ÷ adjacent</td></tr>
+</tbody></table></div>
 
-<h2>Sources</h2>
-<ul><li><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types" rel="noopener">College Board — SAT Geometry and Trigonometry Domain</a>, College Board. Published test blueprint for right-triangle ratios, special triangles and complementary angles.</li></ul>
+The hypotenuse faces the right angle and never changes. "Opposite" and "adjacent" swap when you move to the other acute angle, which is why the label has to start from the angle.
+
+## Question 1: one ratio gives the rest
+
+In a right triangle, <code>sin(A) = 8/17</code>. What is <code>tan(A)</code>?
+
+Sketch a triangle with opposite side <code>8</code> and hypotenuse <code>17</code>. The third side is <code>√(289 − 64) = √225 = 15</code>. So <code>tan(A) = 8/15</code>.
+
+The real triangle might be twice or ten times this size. Its ratios would not change, because similar triangles share them. That is why you may choose the easiest lengths.
+
+## Question 2: sine and cosine of complements
+
+If <code>sin(x°) = cos((3x + 10)°)</code> and both angles are acute, what is <code>x</code>?
+
+A sine equals a cosine when the two angles add to <code>90</code>. So <code>x + 3x + 10 = 90</code>, which gives <code>x = 20</code>. Check: the angles are <code>20°</code> and <code>70°</code>.
+
+No calculator value is needed. Setting <code>x = 3x + 10</code> is the tempting wrong start and produces a negative angle.
+
+## Question 3: find a side from a ratio
+
+In a right triangle, <code>cos(B) = 0.6</code> and the hypotenuse is <code>35</code>. How long is the side opposite <code>B</code>?
+
+The adjacent side is <code>0.6 × 35 = 21</code>. The question asks for the opposite one: <code>√(35² − 21²) = √784 = 28</code>. Stopping at <code>21</code> answers a different question.
+
+## Triples and special triangles
+
+Whole-number right triangles save the square root. Recognise <code>3-4-5</code>, <code>5-12-13</code>, <code>8-15-17</code> and <code>7-24-25</code>, along with their multiples: question 3 was <code>3-4-5</code> multiplied by <code>7</code>.
+
+Two shapes have fixed side patterns, both printed on the reference sheet:
+
+- 45-45-90: the sides are <code>s, s, s√2</code>.
+- 30-60-90: the sides are <code>s, s√3, 2s</code>, with <code>s</code> facing the 30° angle.
+
+A square with side <code>6</code> therefore has a diagonal of <code>6√2</code>. An equilateral triangle with side <code>10</code> has a height of <code>5√3</code>, because the height cuts it into two 30-60-90 halves.
+
+## Question 4: a ramp in words
+
+A ramp meets level ground at an angle whose sine is <code>0.28</code>. The ramp surface is <code>25</code> feet long. How far does it reach along the ground?
+
+The surface is the hypotenuse, so the rise is <code>25 × 0.28 = 7</code> feet. The horizontal reach is the other leg: <code>√(625 − 49) = √576 = 24</code> feet. Draw the right angle at the foot of the rise before labelling. Most errors in story problems come from treating the sloping length as a leg.
+
+## Question 5: a height inside a triangle
+
+An isosceles triangle has two sides of length <code>13</code> and a base of <code>10</code>. What is its area, and what is the cosine of a base angle?
+
+The height from the top splits the base into two parts of <code>5</code>, making two <code>5-12-13</code> right triangles. The height is <code>12</code> and the area is <code>½ × 10 × 12 = 60</code>. The cosine of a base angle is adjacent over hypotenuse, <code>5/13</code>. No formula for isosceles triangles is needed, only the habit of creating a right angle where the problem has none.
+
+## Question 6: similar triangles share ratios
+
+Triangle <code>PQR</code> has a right angle at <code>R</code>, with <code>tan(P) = 3/4</code>. Triangle <code>STU</code> is similar to it, <code>U</code> matching <code>R</code>, and its hypotenuse is <code>40</code>. What is its shorter leg?
+
+Similar triangles have equal angles, so the ratio carries over. A <code>3-4-5</code> shape with hypotenuse <code>40</code> is scaled by <code>8</code>, and the shorter leg is <code>24</code>. The size of triangle <code>PQR</code> was never given, and never needed.
+
+## From coordinates
+
+On a graph, a segment from <code>(1, 2)</code> to <code>(9, 8)</code> is the hypotenuse of a right triangle with legs along the grid. The legs are <code>9 − 1 = 8</code> and <code>8 − 2 = 6</code>, so the length is <code>10</code>. The tangent of the angle the segment makes with a horizontal line is <code>6/8 = 0.75</code>, which is also the slope of the line. Whenever a question gives a slope and asks for a tangent, you already have it.
+
+## Two checks before you choose
+
+A sine or cosine of an acute angle lies between <code>0</code> and <code>1</code>, since no leg is longer than the hypotenuse. A tangent can be any positive number. And the larger acute angle faces the longer leg: if <code>tan(A)</code> is above <code>1</code>, then <code>A</code> is above <code>45°</code>.
+
+Drill with [right triangle and trigonometry questions](/sat/math/right-triangles-and-trigonometry/). Arcs and radians are covered in [SAT circle questions](/guides/sat-circle-questions/).
+
+## Sources
+
+Right-triangle ratios sit in the Geometry and Trigonometry domain of [College Board: SAT content domains](https://satsuite.collegeboard.org/practice/content-domains). We wrote these questions; they are not from any College Board test. SAT® is a registered College Board trademark, used without affiliation.
+
+## Frequently asked questions
+
+### Can the calculator find a missing angle for me?
+
+It can, using inverse functions, but check the degree or radian setting first. Many questions are built so a ratio or the 90° sum answers them without it.
+
+### Is tangent ever larger than 1?
+
+Yes. Whenever the opposite leg is longer than the adjacent leg, for example 12 ÷ 5 = 2.4.

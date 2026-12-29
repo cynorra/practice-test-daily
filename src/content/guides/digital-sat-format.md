@@ -2,6 +2,7 @@
 title: "Digital SAT Format: Sections, Modules, Timing and Question Counts"
 description: "How the Digital SAT test is built: two sections, four modules, how many questions and minutes each has, how adaptive modules work, and what every domain covers."
 published: 2026-11-01
+updated: 2026-12-29
 tool: strategy
 ---
 
@@ -42,6 +43,8 @@ Three practical points follow from that:
 ## Unscored questions
 
 Each module includes 2 pretest questions that don't count toward your score. They look exactly like the others and aren't marked, so you can't tell which ones they are. That leaves 25 scored questions in each Reading and Writing module and 20 in each Math module. The practical lesson: never skip a question because it seems strange. It might count.
+
+Put together, that is 8 unscored questions among the 98, and 90 that count: 50 in Reading and Writing and 40 in Math.
 
 ## What the Reading and Writing section covers
 

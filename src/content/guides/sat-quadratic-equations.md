@@ -3,14 +3,12 @@ title: "SAT Quadratic Equations: Factoring, Shortcuts and the Discriminant"
 description: "How to solve SAT quadratic equations fast: factoring, the sum and product of roots, the quadratic formula, the discriminant, and vertex form, with worked examples."
 published: 2026-11-08
 tool: math
-updated: 2026-11-20
+updated: 2026-12-29
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Try factoring first: find two numbers that multiply to c and add to b. If the question asks for the sum of the solutions of x² + bx + c = 0, the answer is −b, and the product is c, with no solving needed. Use the quadratic formula when factoring fails, and the discriminant b² − 4ac when the question asks how many solutions there are.</p></div>
 
 Quadratic equations are the most common question type in the SAT's Advanced Math domain. Some ask you to solve, some ask for the sum of the solutions, some ask how many solutions there are, and some ask what a graph's vertex or intercepts mean. A few shortcuts handle most of them in under a minute, and those shortcuts are the focus of this SAT math prep guide.
-
-All answers below were checked by code.
 
 ## Method 1: Factoring
 
@@ -91,18 +89,29 @@ x² − 49 = 0 factors as (x − 7)(x + 7) = 0, so x = 7 or x = −7. Recognizin
 3. **Asked how many solutions?** Use the discriminant.
 4. **Nothing factors?** Use the quadratic formula, or graph it in Desmos and read the x-intercepts.
 
+## When a question asks which values of k allow factoring
+
+Take <code>x² + kx + 36</code>. It factors with whole numbers only when <code>k</code> is the sum of a pair that multiplies to 36, so you can list every possibility instead of guessing:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Factor pair of 36</th><td>1, 36</td><td>2, 18</td><td>3, 12</td><td>4, 9</td><td>6, 6</td></tr></thead>
+<tbody><tr><th>k (or its negative)</th><td>37</td><td>20</td><td>15</td><td>13</td><td>12</td></tr></tbody>
+</table></div>
+
+The table answers two further questions for free. The smallest positive <code>k</code> here is 12, the pair with equal factors, and that is also where the discriminant <code>k² − 144</code> is zero, so there is a single repeated root. Between −12 and 12 the discriminant is negative and there are no real solutions at all. A value such as <code>k = 14</code> has two real solutions but does not factor, because <code>14² − 144 = 52</code> is not a perfect square.
+
 ## Practice next
 
 The [quadratic equations practice set](/sat/math/quadratic-equations/) generates new quadratics every set, with the factoring and the sum-of-roots shortcut shown in each explanation. Quadratics connect to [nonlinear functions](/sat/math/nonlinear-functions/) and to the [exponent rules](/sat/math/exponents-and-equivalent-expressions/) used in equivalent-expression questions. For the linear skills underneath all of this, see the [SAT linear equations and functions guide](/guides/sat-linear-equations-and-functions/).
 
 ## Sources
 
-For SAT Quadratic Equations, the scope follows what College Board says the test covers, last checked on November 17, 2026:
+College Board's outline, read on November 17, 2026, places quadratics in Advanced Math:
 
 - [College Board: SAT content domains (Reading and Writing, Math)](https://satsuite.collegeboard.org/practice/content-domains)
 - [College Board: the SAT Math section](https://satsuite.collegeboard.org/sat/whats-on-the-test/math)
 
-We wrote the SAT Quadratic Equations examples and their explanations ourselves. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
+The examples are ours. This site is independent and not affiliated with College Board. SAT® is a trademark registered by the College Board.
 
 ## Frequently asked questions
 
