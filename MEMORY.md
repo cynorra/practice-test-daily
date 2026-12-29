@@ -9,6 +9,11 @@
 
 ## Change Log
 
+### 2026-12-29 — AdSense rejection (low value content)
+- Search Console: 15 indexed, 53 crawled-not-indexed; impressions fell to near zero around 19–22 Nov; no external links. Do not request a new review until indexing recovers.
+- Auto-blog workflow DISABLED on GitHub (`gh workflow enable auto-blog.yml` to restore). Do not re-enable without the owner's say.
+- Own cookie banner removed; EEA/UK/CH consent is Google's Privacy & messaging message, shown by the AdSense script. Never add a second banner.
+
 ### 2026-12-16 — Deduplication & External Primary Sources
 1. **Removed exact live duplicate:** Deleted `src/content/guides/sat-math-practice-test-mean-and-median-questions.md` (which duplicated the exact same 4 worked problems and figure as the already-published `sat-math-practice-test-mean-median-and-data-questions.md` and had a 27-vs-22 Math module typo). Fixed minor typo (`an practice test` → `a practice test`) in the kept guide.
 2. **Added official external primary sources to all 8 published guides that lacked them (0 / 32 remaining without external sources):**

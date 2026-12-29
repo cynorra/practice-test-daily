@@ -12,14 +12,14 @@ import { SITE } from "../site.config.js";
 
   <h2>Your answers and scores</h2>
   <p>Practice questions, timers, calculators and level tests run on your own device. We do not receive your answers, scores or the numbers you type into a calculator, and the site does not keep them: reload the page and they are gone. If you want to track progress, write your results down yourself.</p>
-  <p>Only two settings are remembered, in your browser's local storage: your light or dark theme and your answer to the cookie message.</p>
+  <p>Only two settings are remembered, in your browser's local storage: your light or dark theme. Google's consent message stores your advertising choice.</p>
 
   <h2>For students, parents and teachers</h2>
-  <p>This site is not directed at children under 13, and we do not knowingly collect their personal information. Students under 13 should use it with a parent or teacher. Nobody needs to give a name, school or email address to practise, so a class can use the questions without registering anyone. On a shared computer, the next person will see the same theme and cookie choice but not your answers.</p>
+  <p>This site is not directed at children under 13, and we do not knowingly collect their personal information. Students under 13 should use it with a parent or teacher. Nobody needs to give a name, school or email address to practise, so a class can use the questions without registering anyone. On a shared computer, the next person will see the same theme and advertising choice but not your answers.</p>
 
   <h2 id="cookies">Advertising</h2>
-  <p>We intend to show Google AdSense ads to keep the practice free. The ad script loads only after someone presses Accept on the cookie message; after Reject, or with no choice, it is not requested and this site sets no advertising cookies. <button type="button" id="reopen-consent" class="underline text-brand cursor-pointer">Change your choice</button> (a withdrawal takes effect once you reload).</p>
-  <p>With consent, third-party vendors including Google may set cookies such as the DoubleClick cookie and use your visits to this and other websites to select and measure ads and to prevent fraud. Personalised advertising can be switched off in <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a> and, for many other companies, at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>. Google explains <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>. Parents may prefer to press Reject on a student's device.</p>
+  <p>We intend to show Google AdSense ads to keep the practice free. Visitors in the European Economic Area, the United Kingdom and Switzerland are asked by Google's consent message before advertising cookies are used. <button type="button" id="reopen-consent" class="underline text-brand cursor-pointer">Change your choice</button> (available where that message is shown).</p>
+  <p>Third-party vendors including Google may set cookies such as the DoubleClick cookie and use your visits to this and other websites to select and measure ads and to prevent fraud. Personalised advertising can be switched off in <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a> and, for many other companies, at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>. Google explains <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>. Parents may prefer to refuse consent or switch personalised advertising off on a student's device.</p>
 
   <h2>Page statistics and hosting</h2>
   <p>Cloudflare Web Analytics tells us which lessons and question sets are opened and how quickly they load. It runs independently of the advertising choice, and Cloudflare states that it uses no cookies or local storage. As our host, Cloudflare also handles request data, including IP address and browser type, to serve and protect the site.</p>
@@ -40,8 +40,9 @@ import { SITE } from "../site.config.js";
       var b = document.getElementById("reopen-consent");
       if (!b) return;
       b.addEventListener("click", function () {
-        try { localStorage.removeItem("practicetestsdaily_consent_accepted"); } catch (e) {}
-        window.dispatchEvent(new CustomEvent("practicetestsdaily:reopen-consent"));
+        window.googlefc = window.googlefc || {};
+        window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+        window.googlefc.callbackQueue.push(function () { window.googlefc.showRevocationMessage(); });
       });
     })();
   </script>

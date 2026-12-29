@@ -12,7 +12,7 @@ export const PAGE_DATES = Object.fromEntries(paths.map((p) => [p, { published: D
 export const ENGLISH_PATHS = ["/english/", "/english/english-level-test/", "/english/vocabulary-test/", "/english/grammar-test/", "/english/grammar-test/pronouns/", "/english/grammar-test/verbs/", "/toefl/"];
 for (const p of ENGLISH_PATHS) PAGE_DATES[p] = { published: "2026-11-02" };
 
-PAGE_DATES["/privacy/"] = { ...PAGE_DATES["/privacy/"], updated: "2026-12-01" };
+PAGE_DATES["/privacy/"] = { ...PAGE_DATES["/privacy/"], updated: "2026-12-29" };
 PAGE_DATES["/author/eren-simsir/"] = { ...PAGE_DATES["/author/eren-simsir/"], updated: "2026-12-12" }; // bio: M.Sc. completed
 
 export function pageDates(path) {
