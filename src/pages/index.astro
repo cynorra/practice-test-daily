@@ -1,4 +1,5 @@
 ---
+import SkillCheck from "../components/SkillCheck.astro";
 import Base from "../layouts/Base.astro";
 import { getCollection } from "astro:content";
 import { SITE, AUTHOR } from "../site.config.js";
@@ -18,7 +19,7 @@ const fmtDate = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", mo
       <p class="text-brand text-sm font-semibold tracking-wider uppercase">Free digital SAT prep</p>
       <h1 class="mt-3 max-w-[20ch] text-4xl leading-[1.05] font-extrabold md:text-6xl">Learn the SAT one skill at a time.</h1>
       <p class="text-muted-foreground mt-5 max-w-[62ch] text-lg">
-        {SITE.name} is a free study site for the digital SAT, with free English tests as well. We publish step-by-step guides that explain how the test works and how to solve each question type, and we pair them with free practice questions for every Math and Reading and Writing skill, each with an explanation for every answer choice.
+        Try three practice questions and see why each answer works or falls short. Studying English? You can also <a href="/english/">check your English level</a>.
       </p>
       <div class="mt-7 flex flex-wrap gap-3">
         <a href="/guides/" class="bg-brand text-brand-foreground rounded-lg px-5 py-2.5 font-semibold no-underline">Read the guides</a>
@@ -27,34 +28,13 @@ const fmtDate = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", mo
     </div>
   </section>
 
-  <section class="border-b" aria-labelledby="what-h">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <h2 id="what-h" class="text-2xl font-extrabold md:text-3xl">What you will find here</h2>
-      <ul class="mt-6 grid gap-4 md:grid-cols-3">
-        <li class="bg-card rounded-xl border p-5">
-          <h3 class="font-display text-lg font-bold">Study guides</h3>
-          <p class="text-muted-foreground mt-2 text-sm">Long-form articles on the test format, pacing, study plans, and the math and grammar rules the SAT tests most. Each one has worked examples and an original illustration.</p>
-          <a href="/guides/" class="mt-3 inline-block text-sm font-medium">Read the guides →</a>
-        </li>
-        <li class="bg-card rounded-xl border p-5">
-          <h3 class="font-display text-lg font-bold">Practice by skill</h3>
-          <p class="text-muted-foreground mt-2 text-sm">{math.length} Math skills and {rw.length} Reading and Writing skills, each with its own practice page. Pick the skill you are weakest at instead of working through a random mix.</p>
-          <a href="/sat/" class="mt-3 inline-block text-sm font-medium">See all skills →</a>
-        </li>
-        <li class="bg-card rounded-xl border p-5">
-          <h3 class="font-display text-lg font-bold">Explanations for every choice</h3>
-          <p class="text-muted-foreground mt-2 text-sm">Each answer explains why the right choice is right and which mistake leads to each wrong one, so you learn the pattern, not just the answer.</p>
-          <a href="/how-we-write-questions/" class="mt-3 inline-block text-sm font-medium">How we write questions →</a>
-        </li>
-      </ul>
-    </div>
-  </section>
+  <SkillCheck />
 
   {guides.length > 0 && (
     <section aria-labelledby="guides-h" class="border-b">
       <div class="mx-auto max-w-6xl px-4 py-12">
         <div class="flex items-baseline justify-between gap-4">
-          <h2 id="guides-h" class="text-2xl font-extrabold md:text-3xl">Latest SAT guides</h2>
+          <h2 id="guides-h" class="text-2xl font-extrabold md:text-3xl">Latest study guides</h2>
           <a href="/guides/" class="text-sm font-medium">All guides →</a>
         </div>
         <ul class="mt-6 grid gap-5 md:grid-cols-3">
@@ -400,6 +380,6 @@ const fmtDate = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", mo
       ))}
     </div>
     <p class="mx-auto max-w-6xl px-4 pb-4 text-sm text-muted-foreground">Built and written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>. Read our <a href="/about/">about page</a> and <a href="/editorial-policy/">editorial policy</a>.</p>
-    <p class="mx-auto max-w-6xl px-4 pb-14 text-sm text-muted-foreground">{SITE.name} is independent and not affiliated with College Board. TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS. SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
+    <p class="mx-auto max-w-6xl px-4 pb-14 text-sm text-muted-foreground">TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS. SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
   </section>
 </Base>
