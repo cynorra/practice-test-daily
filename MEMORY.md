@@ -12,6 +12,7 @@
 ### 2026-12-29 — AdSense rejection (low value content)
 - Search Console: 15 indexed, 53 crawled-not-indexed; impressions fell to near zero around 19–22 Nov; no external links. Do not request a new review until indexing recovers.
 - Auto-blog workflow DISABLED on GitHub (`gh workflow enable auto-blog.yml` to restore). Do not re-enable without the owner's say.
+- Overlapping guides were rewritten with distinct angles (no URL removed, count unchanged). Corrected guides release 2/day from `scripts/data/rewrite-queue.json` via `release-rewrites.yml`. Firestore had been stale: editing a .md does not publish it.
 - Own cookie banner removed; EEA/UK/CH consent is Google's Privacy & messaging message, shown by the AdSense script. Never add a second banner.
 
 ### 2026-12-16 — Deduplication & External Primary Sources
