@@ -14,7 +14,7 @@ const hasPhoto = existsSync(`${process.cwd()}/public${AUTHOR.photo}`);
     : <div class="shrink-0 w-14 h-14 rounded-full bg-brand-soft text-brand grid place-items-center font-display font-bold text-lg" aria-hidden="true">{initials}</div>}
   <div class="min-w-0">
     <p class="font-semibold">
-      Written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>
+      Published by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>
     </p>
     <p class="text-sm text-muted-foreground mt-1">{AUTHOR.shortBio}</p>
     {(published || updated) && (

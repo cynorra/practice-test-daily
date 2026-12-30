@@ -8,17 +8,17 @@ export const GET: APIRoute = async () => {
   const guides = (await getCollection("guides", (g) => !g.data.draft)).sort((a, b) => a.data.title.localeCompare(b.data.title));
   const body = `# ${SITE.name}
 
-> ${SITE.description} Written by ${AUTHOR.name}. Independent; not affiliated with College Board or ETS. Questions are original practice, not official questions.
+> ${SITE.description} Published by ${AUTHOR.name}. Independent; not affiliated with College Board or ETS. Questions are original practice, not official questions.
 
 ## SAT Math practice (new numbers each set, answers double-checked)
 
 ${mathSkills().map((s) => `- [${s.name}](${u(s.href)}): ${s.domain}`).join("\n")}
 
-## SAT Reading and Writing practice (hand-written questions)
+## SAT Reading and Writing practice (original questions)
 
 ${rwSkills().map((s) => `- [${s.name}](${u(s.href)}): ${s.domain}, ${s.count} questions`).join("\n")}
 
-## English tests (hand-written questions)
+## English tests (original questions)
 
 - [English tests](${u("/english/")}): level, vocabulary and grammar practice
 - [English level test](${u("/english/english-level-test/")}): 30 questions, CEFR A1–C2 estimate

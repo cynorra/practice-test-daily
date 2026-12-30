@@ -7,7 +7,7 @@ export const SITE = {
   url: "https://practicetestsdaily.com",
   tagline: "Free SAT practice and English tests with explanations",
   description:
-    "Free SAT practice for Math and Reading and Writing, plus English level, vocabulary, grammar and TOEFL practice, with an explanation for every answer choice. Unlimited math sets and hand-written verbal questions.",
+    "Free SAT practice for Math and Reading and Writing, plus English level, vocabulary, grammar and TOEFL practice, with an explanation for every answer choice. Unlimited math sets and original verbal questions.",
   language: "en-US",
   locale: "en_US",
   foundingYear: 2026,
@@ -42,7 +42,7 @@ export const AUTHOR = {
   linkedin: "https://www.linkedin.com/in/ernsmsr/",
   github: "https://github.com/cynorra",
   shortBio:
-    "Computer engineer (M.Sc. Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering. Writes the question generators on this site and the explanations behind every answer; each math question is checked by code before it is published.",
+    "Computer engineer (M.Sc. Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering. Builds and runs this site and its question generators; each math practice question is checked by code.",
 };
 
 export const NAV = [

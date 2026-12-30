@@ -11,26 +11,26 @@ const rwCount = r.reduce((n, s) => n + s.count, 0);
   topic="strategy"
   title="How We Write and Check Our SAT Practice Questions"
   h1="How we write and check our questions"
-  description="How Practice Tests Daily's SAT practice questions are made: hand-written question designs, answers verified by code, wrong choices built from real mistakes, and no copied official questions."
-  lead={`Every question on this site is original. ${m} math skills use a question design I wrote by hand, with new numbers in each set and every answer checked a second way; ${rwCount} Reading and Writing questions are written and reviewed by hand. None are copied from official tests or other prep sites.`}
+  description="How Practice Tests Daily's SAT practice questions are made: fixed question designs, answers verified by code, wrong choices built from real mistakes, and no copied official questions."
+  lead={`Every question on this site is original. ${m} math skills use a fixed question design, with new numbers in each set and every answer checked a second way; ${rwCount} Reading and Writing questions are a fixed set written for this site with help from AI tools. None are copied from official tests or other prep sites.`}
   published={d.published}
   updated={d.updated}
   checked={CHECKED}
 >
-  <h2>Math: hand-built question designs, checked twice</h2>
-  <p>Each math skill has a question design I wrote by hand: the shape of the question, how its numbers are chosen, how the explanation is worded and which mistakes the wrong choices represent. Numbers are chosen so the answer comes out exact, without awkward decimals.</p>
+  <h2>Math: fixed question designs, checked twice</h2>
+  <p>Each math skill has its own question design: the shape of the question, how its numbers are chosen, how the explanation is worded and which mistakes the wrong choices represent. Numbers are chosen so the answer comes out exact, without awkward decimals.</p>
   <p>Every design also has an independent check, written to solve the problem a different way. For an equation, the check substitutes the answer back into both sides; for a probability, it recounts from the table; for an equivalent expression, it evaluates both expressions at a test value. Our test suite generates hundreds of questions for every skill and fails if any check disagrees with the key, if two choices are the same, or if any text is malformed. A template that fails never ships.</p>
 
   <h2>Wrong answers that teach</h2>
   <p>Random wrong answers teach nothing. Ours come from specific errors: a sign flipped while moving a term, a percent change divided by the new value instead of the old one, a median taken from an unsorted list. When you pick a wrong choice, the explanation tells you which mistake leads there.</p>
 
-  <h2>Reading and Writing: written by hand</h2>
-  <p>Reading and Writing questions are written one at a time, in the formats the SAT uses: short passages with a blank or a question, student notes with a goal, or a pair of sentences that need a transition. Each has one correct answer by standard English rules, and an explanation for all four choices.</p>
+  <h2>Reading and Writing: a fixed set</h2>
+  <p>Reading and Writing questions are individual items, not generated on the fly, in the formats the SAT uses: short passages with a blank or a question, student notes with a goal, or a pair of sentences that need a transition. Each has one correct answer by standard English rules, and an explanation for all four choices.</p>
   <p>Passages are written to be accurate: they use well-established facts or general statements, never invented studies or statistics. If you find an error, <a href="/contact/">tell us</a> and we'll fix it.</p>
 
   <h2>English and TOEFL questions</h2>
-  <p>The English tests and the TOEFL-style practice are written by hand by the site's author, one question at a time. Each has four choices, one correct answer, and an explanation for every choice. Wrong choices are mistakes that learners really make, such as "much" for "many" or "since" for "for".</p>
-  <p>The CEFR levels (A1 to C2) given to the level-test items, and the bands of the vocabulary test, are our own judgment, guided by the general description of each CEFR level. We did not check them item by item against the Council of Europe's text, a dictionary, a word-frequency list or an official item bank. That is why the level test gives an estimate and says it is not a certified level.</p>
+  <p>The English tests and the TOEFL-style practice are fixed sets of questions written for this site with help from AI tools. Each has four choices, one correct answer, and an explanation for every choice. Wrong choices are mistakes that learners really make, such as "much" for "many" or "since" for "for".</p>
+  <p>The CEFR levels (A1 to C2) given to the level-test items, and the bands of the vocabulary test, are this site's own estimate, guided by the general description of each CEFR level. We did not check them item by item against the Council of Europe's text, a dictionary, a word-frequency list or an official item bank. That is why the level test gives an estimate and says it is not a certified level.</p>
   <p>For TOEFL, the format, task names, item counts, timing and score scale come from ETS's own pages, with the date we read them shown on the page. Our TOEFL practice questions are multiple-choice practice of the same skills; they are not ETS items, they do not reproduce ETS sample questions, and they do not look like the real on-screen tasks. TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS.</p>
 
   <h2>What we don't do</h2>
@@ -41,5 +41,5 @@ const rwCount = r.reduce((n, s) => n + s.count, 0);
   </ul>
 
   <h2>Guides and articles</h2>
-  <p>Our strategy guides are reviewed and published by the author. Facts about the test itself, like timing and question counts, are checked against published sources and dated. See the <a href="/editorial-policy/">editorial policy</a>.</p>
+  <p>Our strategy guides are drafted and revised with help from AI tools. Facts about the test itself, like timing and question counts, are checked against published sources and dated. See the <a href="/editorial-policy/">editorial policy</a>.</p>
 </HubLayout>
