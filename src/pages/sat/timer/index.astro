@@ -33,8 +33,8 @@ const faqs = [
   }
 ];
 
-const title = "Digital SAT Section Timer: Official Module Pacing & Practice Clock";
-const description = "Free online timer for Digital SAT practice tests. Features official module lengths (32m RW, 35m Math, 10m break), real-time question pacing tracker, hide-clock toggle, and 5-minute warnings.";
+const title = "Digital SAT Section Timer: Module Pacing and Practice Clock";
+const description = "Free online timer for Digital SAT practice tests. Features the real module lengths (32m RW, 35m Math, 10m break), real-time question pacing tracker, hide-clock toggle, and 5-minute warnings.";
 ---
 
 <Base
@@ -44,7 +44,7 @@ const description = "Free online timer for Digital SAT practice tests. Features 
     breadcrumbSchema(crumbs),
     webAppSchema({
       name: "Digital SAT Section Timer",
-      description: "Interactive practice timer for Digital SAT sections with question pacing tracker and official module countdowns.",
+      description: "Interactive practice timer for Digital SAT sections with question pacing tracker and module countdowns.",
       path,
     }),
     faqSchema(faqs),
@@ -61,7 +61,7 @@ const description = "Free online timer for Digital SAT practice tests. Features 
         Digital SAT Section Timer
       </h1>
       <p class="text-muted-foreground mt-3 max-w-2xl text-base md:text-lg">
-        Practice real Digital SAT pacing with authentic module countdowns, dynamic question pacing indicators, and official 5-minute warnings.
+        Practice real Digital SAT pacing with module countdowns, question pacing indicators and 5-minute warnings.
       </p>
     </div>
   </div>
@@ -245,7 +245,7 @@ const description = "Free online timer for Digital SAT practice tests. Features 
   const MODULES = [
     { name: "Reading & Writing • Module 1", title: "27 Questions • 32 Minutes", seconds: 32 * 60, questions: 27, link: "/sat/reading-writing/", linkText: "Go to Reading & Writing Practice →" },
     { name: "Reading & Writing • Module 2", title: "27 Questions • 32 Minutes", seconds: 32 * 60, questions: 27, link: "/sat/reading-writing/", linkText: "Go to Reading & Writing Practice →" },
-    { name: "Scheduled Break", title: "10-Minute Official Break", seconds: 10 * 60, questions: 0, link: "/sat/", linkText: "Explore SAT Skills Hub →" },
+    { name: "Scheduled Break", title: "10-Minute Break", seconds: 10 * 60, questions: 0, link: "/sat/", linkText: "Explore SAT Skills Hub →" },
     { name: "Math • Module 1", title: "22 Questions • 35 Minutes", seconds: 35 * 60, questions: 22, link: "/sat/math/", linkText: "Go to SAT Math Practice →" },
     { name: "Math • Module 2", title: "22 Questions • 35 Minutes", seconds: 35 * 60, questions: 22, link: "/sat/math/", linkText: "Go to SAT Math Practice →" }
   ];

@@ -14,7 +14,7 @@ for (const p of ENGLISH_PATHS) PAGE_DATES[p] = { published: "2026-11-02" };
 
 PAGE_DATES["/privacy/"] = { ...PAGE_DATES["/privacy/"], updated: "2026-12-29" };
 PAGE_DATES["/author/eren-simsir/"] = { ...PAGE_DATES["/author/eren-simsir/"], updated: "2026-12-12" }; // bio: M.Sc. completed
-for (const p of ["/sat/math/", "/sat/reading-writing/"]) PAGE_DATES[p] = { ...PAGE_DATES[p], updated: "2026-12-30" };
+for (const p of ["/", "/sat/", "/sat/math/", "/sat/reading-writing/", "/sat/score-calculator/", "/sat/sat-to-act-converter/", "/sat/timer/", "/sat/math-formulas/", "/english/", "/toefl/", "/privacy/"]) PAGE_DATES[p] = { ...PAGE_DATES[p], updated: "2026-12-30" };
 
 export function pageDates(path) {
   const d = PAGE_DATES[path];

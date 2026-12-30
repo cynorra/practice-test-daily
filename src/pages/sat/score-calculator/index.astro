@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     q: "What is an SAT Superscore?",
-    a: "An SAT superscore is the combination of your highest Reading & Writing section score and your highest Math section score across multiple test administrations. Most US colleges and universities evaluate superscores rather than a single test sitting score."
+    a: "An SAT superscore is the combination of your highest Reading & Writing section score and your highest Math section score across multiple test administrations. Colleges set their own rules on whether they use it, so check the admissions page of each school."
   },
   {
-    q: "How many questions can you miss to get a 1500 on the SAT?",
-    a: "To achieve a 1500+ composite score, you typically cannot miss more than 3 to 5 total scored questions across the entire test (roughly 1 to 2 in Math and 2 to 3 in Reading and Writing), and you must qualify for the harder second module in both sections."
+    q: "How accurate is the raw score estimate?",
+    a: "It is a rough guide. The digital SAT is adaptive and weighs questions by difficulty, so the same number of correct answers can lead to different scores. Our curve is our own simple approximation, not College Board data."
   },
   {
     q: "What are the College and Career Readiness Benchmarks?",
@@ -37,8 +37,8 @@ const faqs = [
   }
 ];
 
-const title = "SAT Score Calculator: Raw to Scaled Score & Superscore Tool (2026)";
-const description = "Calculate your Digital SAT score from raw practice test results and compute your highest SAT superscore across multiple test dates. Free interactive calculator with percentile estimates.";
+const title = "SAT Score Calculator: Rough Raw Score Estimate and Superscore";
+const description = "Get a rough estimate of a Digital SAT score from practice test results, and add up your superscore across test dates. Not an official scoring tool.";
 ---
 
 <Base
@@ -48,7 +48,7 @@ const description = "Calculate your Digital SAT score from raw practice test res
     breadcrumbSchema(crumbs),
     webAppSchema({
       name: "SAT Score Calculator & Superscore Tool",
-      description: "Interactive Digital SAT score calculator estimating scaled section scores (400-1600) and calculating superscores across test dates.",
+      description: "A rough Digital SAT score estimator and a superscore calculator.",
       path,
     }),
     faqSchema(faqs),
@@ -65,7 +65,7 @@ const description = "Calculate your Digital SAT score from raw practice test res
         SAT Score Calculator
       </h1>
       <p class="text-muted-foreground mt-3 max-w-2xl text-base md:text-lg">
-        Estimate your Digital SAT scaled score (400–1600) from raw practice test answers or calculate your official SAT superscore across multiple test sittings.
+        Estimate your Digital SAT scaled score (400–1600) from raw practice test answers, or add up your superscore across several test dates.
       </p>
     </div>
   </div>
@@ -139,7 +139,7 @@ const description = "Calculate your Digital SAT score from raw practice test res
 
           <!-- Explanatory note -->
           <div class="rounded-xl bg-muted/50 p-4 border border-border text-xs text-muted-foreground leading-relaxed">
-            <p><strong>Adaptive Scoring Note:</strong> On the Digital SAT, missing questions in Module 1 has a larger score impact because it determines routing to the easier or harder Module 2. This estimator assumes typical routing performance based on official College Board practice test concordance curves.</p>
+            <p><strong>Adaptive Scoring Note:</strong> On the Digital SAT, missing questions in Module 1 has a larger score impact because it determines routing to the easier or harder Module 2. The estimate below uses a simple curve of our own. It is not College Board data, and your real score may differ by a wide margin. For a score on College Board's scale, take a full practice test in the Bluebook app.</p>
           </div>
         </div>
 
@@ -162,10 +162,6 @@ const description = "Calculate your Digital SAT score from raw practice test res
               <div class="flex justify-between text-xs">
                 <span class="text-muted-foreground">Math Score:</span>
                 <span id="math-score" class="font-bold text-foreground">710 / 800</span>
-              </div>
-              <div class="flex justify-between text-xs">
-                <span class="text-muted-foreground">National Percentile:</span>
-                <span id="raw-percentile" class="font-bold text-brand">~93rd Percentile</span>
               </div>
               <div class="flex justify-between text-xs">
                 <span class="text-muted-foreground">College Readiness Benchmark:</span>
@@ -277,14 +273,10 @@ const description = "Calculate your Digital SAT score from raw practice test res
                   <span class="text-muted-foreground">Highest Single Sitting:</span>
                   <span id="super-best-single" class="font-bold text-foreground">1380 (Sitting #2)</span>
                 </div>
-                <div class="flex justify-between text-xs">
-                  <span class="text-muted-foreground">Superscore Percentile:</span>
-                  <span id="super-percentile" class="font-bold text-brand">~95th Percentile</span>
-                </div>
               </div>
 
               <div class="mt-6 pt-4 border-t border-border text-xs text-muted-foreground leading-relaxed">
-                <p>Over 80% of top US colleges (including Harvard, Stanford, MIT, Columbia, and UC Berkeley) accept superscores and use your highest composite score when evaluating admissions and merit scholarships.</p>
+                <p>Superscoring rules differ from college to college, and some ask to see every test date. Check each school's admissions page before relying on a superscore.</p>
               </div>
             </div>
           </div>
@@ -292,46 +284,9 @@ const description = "Calculate your Digital SAT score from raw practice test res
       </div>
     </div>
 
-    <!-- Scaled Score Conversion Table Reference -->
     <div class="mt-12">
-      <h2 class="text-2xl font-extrabold text-foreground">Digital SAT Approximate Raw-to-Scaled Score Chart</h2>
-      <p class="text-muted-foreground text-sm mt-1">
-        Representative score conversion ranges for the Digital SAT across standard adaptive test administrations.
-      </p>
-
-      <div class="mt-6 overflow-x-auto rounded-xl border border-border bg-card">
-        <table class="w-full text-left text-sm">
-          <thead class="bg-muted text-xs uppercase font-semibold text-muted-foreground border-b border-border">
-            <tr>
-              <th class="px-5 py-3.5">Raw Correct (RW / 54)</th>
-              <th class="px-5 py-3.5">RW Scaled (200–800)</th>
-              <th class="px-5 py-3.5">Raw Correct (Math / 44)</th>
-              <th class="px-5 py-3.5">Math Scaled (200–800)</th>
-              <th class="px-5 py-3.5">Approx. Composite</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-border">
-            {[
-              ["52–54", "770–800", "43–44", "780–800", "1550–1600"],
-              ["49–51", "730–760", "40–42", "730–770", "1460–1530"],
-              ["45–48", "670–720", "36–39", "670–720", "1340–1440"],
-              ["40–44", "620–660", "31–35", "610–660", "1230–1320"],
-              ["34–39", "560–610", "25–30", "550–600", "1110–1210"],
-              ["28–33", "500–550", "20–24", "490–540", "990–1090"],
-              ["20–27", "430–490", "14–19", "420–480", "850–970"],
-              ["10–19", "340–420", "8–13", "340–410", "680–830"],
-            ].map(([rwRaw, rwScaled, mathRaw, mathScaled, comp]) => (
-              <tr class="hover:bg-muted/40 transition-colors">
-                <td class="px-5 py-3 font-medium text-foreground">{rwRaw}</td>
-                <td class="px-5 py-3 font-semibold text-brand">{rwScaled}</td>
-                <td class="px-5 py-3 font-medium text-foreground">{mathRaw}</td>
-                <td class="px-5 py-3 font-semibold text-brand">{mathScaled}</td>
-                <td class="px-5 py-3 font-bold text-foreground">{comp}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <h2 class="text-2xl font-extrabold text-foreground">Why there is no score chart here</h2>
+      <p class="text-muted-foreground text-sm mt-1">On the digital SAT the second module depends on how you did in the first, and questions do not all count equally. A fixed table from correct answers to scaled scores would suggest a precision that does not exist, so we give one rough estimate and no chart.</p>
     </div>
 
     <!-- Practice Skills Section -->
@@ -369,35 +324,6 @@ const description = "Calculate your Digital SAT score from raw practice test res
 </Base>
 
 <script is:inline>
-  // Percentile Lookup Table (Composite -> Percentile)
-  const PERCENTILES = [
-    { score: 1550, pct: "99th+" },
-    { score: 1500, pct: "98th" },
-    { score: 1450, pct: "96th" },
-    { score: 1400, pct: "93rd" },
-    { score: 1350, pct: "90th" },
-    { score: 1300, pct: "86th" },
-    { score: 1250, pct: "81st" },
-    { score: 1200, pct: "75th" },
-    { score: 1150, pct: "68th" },
-    { score: 1100, pct: "60th" },
-    { score: 1050, pct: "52nd" },
-    { score: 1000, pct: "43rd" },
-    { score: 950, pct: "34th" },
-    { score: 900, pct: "26th" },
-    { score: 850, pct: "18th" },
-    { score: 800, pct: "12th" },
-    { score: 700, pct: "4th" },
-    { score: 600, pct: "1st" },
-  ];
-
-  function getPercentile(comp) {
-    for (const p of PERCENTILES) {
-      if (comp >= p.score) return p.pct;
-    }
-    return "1st";
-  }
-
   // --- RAW SCORE CONVERSION LOGIC ---
   // Model Digital SAT score curve
   function rawToScaledRw(raw) {
@@ -434,7 +360,6 @@ const description = "Calculate your Digital SAT score from raw practice test res
   const totalScoreEl = document.getElementById("total-score");
   const rwScoreEl = document.getElementById("rw-score");
   const mathScoreEl = document.getElementById("math-score");
-  const rawPercentileEl = document.getElementById("raw-percentile");
   const benchmarkStatusEl = document.getElementById("benchmark-status");
 
   function updateRawCalculation() {
@@ -451,7 +376,6 @@ const description = "Calculate your Digital SAT score from raw practice test res
     totalScoreEl.textContent = total;
     rwScoreEl.textContent = `${rwScaled} / 800`;
     mathScoreEl.textContent = `${mathScaled} / 800`;
-    rawPercentileEl.textContent = `~${getPercentile(total)} Percentile`;
 
     // Benchmarks: 480 RW, 530 Math
     if (rwScaled >= 480 && mathScaled >= 530) {
@@ -504,7 +428,6 @@ const description = "Calculate your Digital SAT score from raw practice test res
   const superHighestRwEl = document.getElementById("super-highest-rw");
   const superHighestMathEl = document.getElementById("super-highest-math");
   const superBestSingleEl = document.getElementById("super-best-single");
-  const superPercentileEl = document.getElementById("super-percentile");
 
   function parseScore(el) {
     const v = parseInt(el.value, 10);
@@ -569,7 +492,6 @@ const description = "Calculate your Digital SAT score from raw practice test res
     superHighestRwEl.textContent = `${bestRw} (Sitting #${bestRwSitting})`;
     superHighestMathEl.textContent = `${bestMath} (Sitting #${bestMathSitting})`;
     superBestSingleEl.textContent = `${bestSingle} (Sitting #${bestSingleSitting})`;
-    superPercentileEl.textContent = `~${getPercentile(superscore)} Percentile`;
 
     if (boost > 0) {
       superBoostEl.textContent = `+${boost} pts higher than best single test!`;
@@ -606,7 +528,7 @@ const description = "Calculate your Digital SAT score from raw practice test res
     panelSuperscore.classList.remove("hidden");
     panelRaw.classList.add("hidden");
     calcHeading.textContent = "SAT Superscore Calculator";
-    calcSubheading.textContent = "Combine your highest section scores from multiple test dates into an official superscore.";
+    calcSubheading.textContent = "Combine your highest section scores from multiple test dates into a superscore.";
   });
 
   // Init

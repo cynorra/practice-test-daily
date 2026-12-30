@@ -10,13 +10,15 @@ interface Props {
   /** Extra JSON-LD objects for this page (Article, BreadcrumbList, ...). */
   schema?: object[];
   noindex?: boolean;
+  /** Pages without real content (404) must not load ads. */
+  noAds?: boolean;
   ogType?: "website" | "article";
   ogImage?: string;
   published?: Date;
   updated?: Date;
 }
 
-const { title, description, schema = [], noindex = false, ogType = "website", ogImage = "/og.png", published, updated } = Astro.props;
+const { title, description, schema = [], noindex = false, noAds = false, ogType = "website", ogImage = "/og.png", published, updated } = Astro.props;
 const ogImageUrl = new URL(ogImage, SITE.url).href;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const isHome = Astro.url.pathname === "/";
@@ -106,7 +108,7 @@ const allSchema = [...siteSchema, ...schema];
     {SITE.adsensePublisherId && <meta name="google-adsense-account" content={SITE.adsensePublisherId} />}
     {/* Consent in the EEA, the UK and Switzerland is asked by Google's own message (AdSense, Privacy & messaging),
         which this script shows. Do not add a second banner. */}
-    {SITE.adsensePublisherId && (
+    {SITE.adsensePublisherId && !noAds && (
       <script is:inline async crossorigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsensePublisherId}`}></script>
     )}
   </head>
