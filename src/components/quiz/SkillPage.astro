@@ -48,6 +48,8 @@ const sameDomain = siblings.filter((s) => s.domain === skill.domain && s.key !==
   <h2>The rules that solve most questions</h2>
   <ul>{L.rules.map((r: string) => <li>{r}</li>)}</ul>
 
+  {section === "math" && <p><a href="/sat/math-formulas/">SAT Math formula sheet</a></p>}
+
   <h2>Traps the wrong answers are built on</h2>
   <ul>{L.traps.map((r: string) => <li>{r}</li>)}</ul>
 
