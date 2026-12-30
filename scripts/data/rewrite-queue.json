@@ -1,7 +1,5 @@
 {
   "queue": [
-    "sat-exam-questions-mastering-area-volume-and-scaling-traps",
-    "sat-test-questions-right-triangle-trigonometry",
     "sat-writing-practice-rhetorical-synthesis-notes",
     "sat-math-practice-test-mean-median-and-data-questions",
     "mastering-sat-math-practice-linear-inequalities",
@@ -36,6 +34,6 @@
     "sat-vs-act",
     "sat-math-practice-guide-to-linear-inequalities-and-sign-traps"
   ],
-  "lastPushed": "2026-12-29",
+  "lastPushed": "2026-12-30",
   "pushedToday": 2
 }
