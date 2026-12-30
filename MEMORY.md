@@ -10,6 +10,8 @@
 ## Change Log
 
 ### 2026-12-30 — Accuracy and trust pass
+- Later the same day: a worked-problem section on all 16 skill pages (`src/lib/quiz/deeper.js`); IndexNow sent all 79 URLs.
+- Google indexing quota hit after 11 requests (also /sat/math-formulas/, two new guides, /sat/math/circles/). Next: the other 15 skill pages, starting with /sat/math/percentages/.
 - Removed unsupported claims: score percentiles, raw-to-scaled chart, "80% of top colleges", CEFR/TOEFL/IELTS/SAT alignment table. TOEFL 1–6 table now matches ETS. Do not add numbers without a source.
 - Site text must not say "hand-written" or "reviewed by the author"; the editorial policy states that AI tools help draft content.
 - SAT pages use American spelling. No ad script on the 404 page.
