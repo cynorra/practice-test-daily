@@ -9,6 +9,13 @@
 
 ## Change Log
 
+### 2026-12-30 — Accuracy and trust pass
+- Removed unsupported claims: score percentiles, raw-to-scaled chart, "80% of top colleges", CEFR/TOEFL/IELTS/SAT alignment table. TOEFL 1–6 table now matches ETS. Do not add numbers without a source.
+- Site text must not say "hand-written" or "reviewed by the author"; the editorial policy states that AI tools help draft content.
+- SAT pages use American spelling. No ad script on the 404 page.
+- Search Console: 15 indexed / 57 not (report dated 12-25). Sitemap resubmitted; indexing requested for /sat/, /sat/math/, /sat/reading-writing/, /sat/score-calculator/, /sat/sat-to-act-converter/, /toefl/, /english/.
+- Still open: indexing recovery and external links. Do not request an AdSense review before indexing improves.
+
 ### 2026-12-29 — Guide quality pass
 - 30 guides updated: 3 rewritten (area/volume scaling, right-triangle trig, rhetorical synthesis), the rest got a topic-specific section. Queued in `scripts/data/rewrite-queue.json` (34 entries, 2/day, last around 2027-01-15). No new URLs.
 - Keep added sections different in form from guide to guide; do not turn them into a repeated template.
