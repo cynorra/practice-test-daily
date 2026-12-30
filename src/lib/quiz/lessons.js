@@ -1,6 +1,6 @@
 // The short lesson above each practice set: what the skill covers on the SAT,
 // the rules that solve most questions, and the traps the wrong answers are
-// built on. Written by hand; examples on the pages come from the generators.
+// built on. Examples on the pages come from the generators.
 
 export const LESSONS = {
   // ---------------------------------------------------------------- Math: Algebra

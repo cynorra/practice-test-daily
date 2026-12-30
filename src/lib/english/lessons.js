@@ -1,4 +1,4 @@
-// Page copy for the English tests, written by hand for each page. A block is
+// Page copy for the English tests for each page. A block is
 // { h2, p: [...], ul: [...], table: { head, rows } }. `pre` renders above the
 // practice set, `post` below it. Nothing here is shared between pages.
 

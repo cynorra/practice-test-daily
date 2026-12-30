@@ -1,4 +1,4 @@
-// Reading and Writing: Standard English Conventions. Written by hand. Each
+// Reading and Writing: Standard English Conventions. Each
 // item has one blank (______), four choices, one key, and an explanation that
 // says why the key is right and what is wrong with each other choice.
 // Passages use only well-established facts or plainly general statements.

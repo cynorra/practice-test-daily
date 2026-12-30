@@ -1,5 +1,5 @@
 // Reading and Writing: Expression of Ideas, Craft and Structure, Information
-// and Ideas. Written by hand; the key is always choices[0] here and the order
+// and Ideas. The key is always choices[0] here and the order
 // is shuffled when a set is built. Passages use well-established facts only.
 
 export const TRANSITIONS = [
