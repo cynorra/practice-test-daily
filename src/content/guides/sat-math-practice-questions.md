@@ -2,13 +2,13 @@
 title: "SAT Math Practice Questions: 12 Problems Across All Four Domains"
 description: "12 SAT math practice questions covering Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry, each solved step by step with the trap explained."
 published: 2026-11-01
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> SAT math questions come from four domains: Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry. The 12 practice questions below cover all four. Try each one before reading the solution, then practice your weakest skill with a full set.</p></div>
 
-The fastest way to see where you stand in SAT Math is to try a few questions from every domain and notice which ones slow you down. These 12 SAT Math questions are written in the style of the Digital SAT,. Each solution shows the steps and names the wrong answer that the question is designed to catch, because on the SAT the wrong choices are rarely random.
+The fastest way to see where you stand in SAT Math is to try a few questions from every domain and notice which ones slow you down. These 12 SAT Math questions are written in the style of the Digital SAT. Each solution shows the steps and names the wrong answer that the question is designed to catch, because on the SAT the wrong choices are rarely random.
 
 Work each question on paper first. Cover the solution, pick an answer, then check.
 

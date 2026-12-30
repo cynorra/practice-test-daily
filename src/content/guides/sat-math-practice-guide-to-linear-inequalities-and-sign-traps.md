@@ -2,7 +2,7 @@
 title: "Systems of Linear Inequalities: Test Points and Shaded Regions"
 description: "How to tell whether a point satisfies two inequalities, read a shaded region and handle the corner where boundary lines cross, with worked questions."
 published: 2026-12-28
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 draft: false
 ---
@@ -75,7 +75,7 @@ For single-variable practice, open the [linear inequalities questions](/sat/math
 **A.** Does <code>(−1, 4)</code> satisfy <code>y ≥ 3</code> and <code>x + y &lt; 4</code>?
 The first is true, since <code>4 ≥ 3</code>. The second asks whether <code>3 &lt; 4</code>, which is also true. The point is a solution.
 
-**B.** In which quadrant can there be no solutions to <code>y &gt; x</code> and <code>x &gt; 2</code>?
+**B.** In which quadrant or quadrants do the solutions to <code>y &gt; x</code> and <code>x &gt; 2</code> lie?
 Any solution has <code>x</code> greater than <code>2</code> and <code>y</code> greater still, so both coordinates are positive. All solutions lie in the first quadrant; the other three contain none.
 
 **C.** A system is <code>y ≤ 10</code> and <code>y ≥ 4x − 2</code>. What is the greatest possible value of <code>x</code>?

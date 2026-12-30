@@ -2,7 +2,7 @@
 title: "Rhetorical Synthesis on the SAT: Answering From the Student's Notes"
 description: "Read the goal first, then test each choice against it. One set of notes is asked four different ways so you can see the correct answer change."
 published: 2026-12-11
-updated: 2026-12-29
+updated: 2026-12-30
 tool: reading-writing
 draft: false
 ---
@@ -77,7 +77,7 @@ Science-style notes usually hold an aim, a method and a result. These are invent
 
 **Goal 3: summarize the finding.** "After a year, moss in shaded patches had regrown to 60 percent cover, compared with 35 percent in unshaded ones." Both figures are needed. "Shaded moss reached 60 percent" leaves the reader with nothing to compare it to.
 
-**Goal 4: present the study and its finding together.** "In an experiment on 30 boulders, Varga found that shaded moss regrew faster than unshaded moss." This one is the shortest, and it may drop the exact figures, because the goal asks for the study and its conclusion, not the data.
+**Goal 4: present the study and its finding together.** "In an experiment on 30 boulders, Varga found that shaded moss regrew faster than unshaded moss." This one carries no percentages, and it may drop the exact figures, because the goal asks for the study and its conclusion, not the data.
 
 ## Words that shift the job
 

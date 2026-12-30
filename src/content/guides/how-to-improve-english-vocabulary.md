@@ -3,7 +3,7 @@ title: "How to Improve Your English Vocabulary: A 30-Day Plan"
 description: "A 30-day plan to build English vocabulary: how many words to learn per day, how to review them, how to use new words in sentences and how to test your progress."
 published: 2026-11-15
 tool: english
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Learn a small number of words each day (five to ten), meet each one in a sentence, use it in a sentence of your own, and review it after one day, one week and one month. Take a vocabulary test at the start and end of the 30 days to see what changed. Depth matters more than volume: a word you can use is worth more than ten you only recognize.</p></div>
@@ -52,7 +52,7 @@ Adjust the numbers to your life. If five words a day feels like too much, use th
 
 ## Know your review load before you start
 
-At five new words a day, the plan introduces 150 words. The reviews pile up in steps. From day 2 you revisit yesterday's five. From day 8 you also revisit the five from a week ago, so ten reviews a day. The first one-month review arrives on day 31, after the plan has ended, and from then on batches keep coming back until day 60.
+Suppose you collect five new words on each of the 30 days, which makes 150 words. The reviews pile up in steps. From day 2 you revisit yesterday's five. From day 8 you also revisit the five from a week ago, so ten reviews a day. The first one-month review arrives on day 31, after the plan has ended, and from then on batches keep coming back until day 60.
 
 So do not stop on day 30. Keep a few minutes a day for the following month, or the words from the last weeks never get their third look. At ten new words a day, double every figure here and check that you still have the time.
 

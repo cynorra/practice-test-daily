@@ -2,7 +2,7 @@
 title: "SAT Mock Test Review: How to Learn From Every Wrong Answer"
 description: "How to review an SAT mock test: a four-column error log, the five reasons students miss questions, a worked review of real misses, and what to practice next."
 published: 2026-11-10
-updated: 2026-12-29
+updated: 2026-12-30
 tool: strategy
 ---
 
@@ -88,7 +88,7 @@ Suppose an invented log holds 12 misses. Sorted by skill and by reason, it looks
 <tr><td>Total</td><td>5</td><td>4</td><td>3</td><td>12</td></tr>
 </tbody></table></div>
 
-Counting by skill alone says to study punctuation, percentages and circles. The full grid says something sharper. Punctuation needs a lesson, because all four are content. Percentages need no lesson; the two misreadings will come back in any topic. And two of the circle misses happened at the end of a module, so the first job there is timing. One log, three different kinds of work.
+Counting by skill alone says to study punctuation, percentages and circles. The full grid says something sharper. Punctuation needs a lesson, because all four are content. Percentages need no lesson; the two misreadings will come back in any topic. And two of the circle misses were put down to time, so the first job there is pacing. One log, three different kinds of work.
 
 ## Turn the review into a plan
 
