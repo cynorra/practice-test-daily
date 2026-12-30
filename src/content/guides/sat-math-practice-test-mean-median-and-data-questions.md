@@ -87,7 +87,7 @@ Then compare your answer with the smallest and largest values. A mean or median 
 
 ## Using the calculator sensibly
 
-The built-in graphing calculator can do the arithmetic for a frequency table in one line. Type the sum of products inside brackets and divide by the sum of the counts, for example <code>(1*3+2*5+3*2+4*6+5*4)/(3+5+2+6+4)</code>. The brackets matter: without the second pair, only the first count is used as the divisor. The calculator will not tell you which row holds the counts, so decide that yourself before typing. For a median, counting by hand is usually quicker than entering twenty separate values.
+The built-in graphing calculator can do the arithmetic for a frequency table in one line. Type the sum of products inside parentheses and divide by the sum of the counts, for example <code>(1*3+2*5+3*2+4*6+5*4)/(3+5+2+6+4)</code>. The parentheses matter: without the second pair, only the first count is used as the divisor. The calculator will not tell you which row holds the counts, so decide that yourself before typing. For a median, counting by hand is usually quicker than entering twenty separate values.
 
 Try the [one-variable data set](/sat/math/one-variable-data/) next, or see [how outliers move each measure](/guides/sat-math-practice-test-mean-and-median-questions/).
 
@@ -110,7 +110,7 @@ Sometimes the bottom row gives percentages instead of counts: <code>50%</code> o
 
 ## Sources
 
-Frequency tables, histograms and measures of centre belong to the Problem-Solving and Data Analysis domain listed in [College Board: SAT content domains](https://satsuite.collegeboard.org/practice/content-domains). All questions here were written by us. SAT® is a College Board trademark; we are not affiliated.
+Frequency tables, histograms and measures of center belong to the Problem-Solving and Data Analysis domain listed in [College Board: SAT content domains](https://satsuite.collegeboard.org/practice/content-domains). All questions here were written by us. SAT® is a College Board trademark; we are not affiliated.
 
 ## Frequently asked questions
 

@@ -2,7 +2,7 @@
 title: "SAT Practice in 20 Minutes a Day: An Eight-Day Skill Rotation"
 description: "A short daily routine that visits all eight SAT domains in turn, with a method for reviewing mistakes and three sample items from the rotation."
 published: 2026-11-06
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 draft: false
 ---
@@ -16,7 +16,7 @@ It differs from a [six-week study plan](/guides/sat-study-plan/), which schedule
 The test has four domains in Reading and Writing and four in Math. Alternate between the sections so that neither goes cold.
 
 <div class="table-wrap"><table>
-<thead><tr><th>Day</th><th>Domain</th><th>A place to practise</th></tr></thead>
+<thead><tr><th>Day</th><th>Domain</th><th>A place to practice</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>Algebra</td><td><a href="/sat/math/linear-functions/">linear functions</a></td></tr>
 <tr><td>2</td><td>Information and Ideas</td><td><a href="/sat/reading-writing/central-ideas-and-details/">central ideas</a></td></tr>
@@ -106,6 +106,6 @@ The eight domain names follow [College Board: SAT content domains](https://satsu
 
 It builds individual skills well. It does not build stamina, which is why the occasional full test still matters.
 
-### Should I practise my weak areas every day?
+### Should I practice my weak areas every day?
 
 Give them extra turns, but keep the rotation. Skills you already have fade when they are never used.

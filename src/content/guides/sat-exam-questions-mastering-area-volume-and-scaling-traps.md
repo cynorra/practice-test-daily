@@ -4,7 +4,7 @@ description: "Scale factors in both directions: from lengths to area and volume,
 published: 2026-12-07
 tool: math
 draft: false
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 <div class="key-takeaway"><p>If every length of a figure is multiplied by <code>k</code>, area is multiplied by <code>k²</code> and volume by <code>k³</code>. The rule needs <strong>every</strong> length to change. If only some do, go back to the formula.</p></div>
@@ -26,7 +26,7 @@ The first column is worth a second look. A 10% enlargement adds 21% to the area 
 
 ## Question 1: forwards
 
-A triangle has an area of <code>19</code> square centimetres. A similar triangle has sides <code>4</code> times as long. What is its area?
+A triangle has an area of <code>19</code> square centimeters. A similar triangle has sides <code>4</code> times as long. What is its area?
 
 The area factor is <code>4² = 16</code>, so the area is <code>19 × 16 = 304</code>. A choice of <code>76</code> is what you get by applying the length factor straight to the area.
 
@@ -50,9 +50,9 @@ A box measures <code>4 × 11 × 3</code>. Each edge is made <code>1</code> unit 
 
 ## Question 5: a model and the real thing
 
-A museum model of a water tank is built at 1 : 20. The model holds <code>1.5</code> litres. What does the real tank hold?
+A museum model of a water tank is built at 1 : 20. The model holds <code>1.5</code> liters. What does the real tank hold?
 
-Lengths differ by a factor of <code>20</code>, so volume differs by <code>20³ = 8,000</code>. The real tank holds <code>1.5 × 8,000 = 12,000</code> litres. Paint is a different matter, because it covers area: if the model needs <code>30</code> millilitres, the full tank needs <code>30 × 400 = 12,000</code> millilitres, or <code>12</code> litres. The same object, scaled once, gives two multipliers 20 times apart.
+Lengths differ by a factor of <code>20</code>, so volume differs by <code>20³ = 8,000</code>. The real tank holds <code>1.5 × 8,000 = 12,000</code> liters. Paint is a different matter, because it covers area: if the model needs <code>30</code> milliliters, the full tank needs <code>30 × 400 = 12,000</code> milliliters, or <code>12</code> liters. The same object, scaled once, gives two multipliers 20 times apart.
 
 ## Question 6: percent wording
 
@@ -70,10 +70,10 @@ A cylinder of radius <code>3</code> and height <code>8</code> is melted and reca
 
 - "Similar", "enlarged by a scale factor" or a model and the real object: use <code>k</code>, <code>k²</code>, <code>k³</code>.
 - "The radius is doubled" with the height unchanged: substitute into the formula.
-- "Each side is increased by 3 metres": compute both sizes and compare.
+- "Each side is increased by 3 meters": compute both sizes and compare.
 - Two areas or two volumes given: take a square or cube root to reach <code>k</code>.
 
-Practise on [area and volume questions](/sat/math/area-and-volume/). Unit changes use the same squaring and cubing, covered in [unit conversion](/guides/mastering-sat-math-questions-on-ratios-and-rates/).
+Practice on [area and volume questions](/sat/math/area-and-volume/). Unit changes use the same squaring and cubing, covered in [unit conversion](/guides/mastering-sat-math-questions-on-ratios-and-rates/).
 
 ## Sources
 

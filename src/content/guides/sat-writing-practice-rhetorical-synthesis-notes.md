@@ -18,7 +18,7 @@ While researching, a student has taken these notes:
 - The Halden footbridge opened in 1911 and was built of iron.
 - The Orrin footbridge opened in 1974 and is built of steel.
 - Both cross the same river.
-- The Halden bridge is 62 metres long; the Orrin bridge is 140 metres long.
+- The Halden bridge is 62 meters long; the Orrin bridge is 140 meters long.
 - The Halden bridge was closed for repairs in 2009.
 
 The bridges are invented, so you have nothing to rely on except the notes, which is how the question should be answered anyway.
@@ -28,7 +28,7 @@ The bridges are invented, so you have nothing to rely on except the notes, which
 Here are four sentences, every one accurate:
 
 - **A)** The Halden and Orrin footbridges both cross the same river.
-- **B)** At 140 metres, the Orrin footbridge is more than twice as long as the 62-metre Halden footbridge.
+- **B)** At 140 meters, the Orrin footbridge is more than twice as long as the 62-meter Halden footbridge.
 - **C)** The Halden footbridge, an iron structure, opened 63 years before the steel Orrin footbridge.
 - **D)** Opened in 1911, the Halden footbridge was closed for repairs almost a century later.
 

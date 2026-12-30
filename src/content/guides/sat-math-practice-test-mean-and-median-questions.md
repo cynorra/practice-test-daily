@@ -2,7 +2,7 @@
 title: "Which Measure Moves? Outliers and Spread on SAT Data Questions"
 description: "What happens to the mean, median, range and standard deviation when a value is added, removed or changed, shown with four worked SAT-style questions."
 published: 2026-12-16
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 draft: false
 ---
@@ -40,13 +40,13 @@ Nine numbers have a mean of <code>14</code>. One of them, <code>30</code>, is re
 
 Turn the mean into a total first: <code>9 × 14 = 126</code>. Take away the removed value: <code>126 − 30 = 96</code>. Divide by the new count: <code>96 ÷ 8 = 12</code>. **The new mean is 12.** A common wrong answer divides <code>96</code> by <code>9</code>, forgetting that the list is shorter.
 
-## Question 3: same centre, different spread
+## Question 3: same center, different spread
 
 Set P is <code>10, 10, 11, 11, 11, 12, 12</code>. Set Q is <code>5, 7, 9, 11, 13, 15, 17</code>. Which comparison is correct?
 
 A) Q has the greater mean. B) P has the greater standard deviation. C) Q has the greater standard deviation. D) The standard deviations are equal.
 
-**Answer: C.** Both sets have a mean and median of <code>11</code>. The values in P stay within <code>1</code> of the centre, while those in Q reach <code>6</code> away. No formula is needed: the set that is more spread out has the larger standard deviation.
+**Answer: C.** Both sets have a mean and median of <code>11</code>. The values in P stay within <code>1</code> of the center, while those in Q reach <code>6</code> away. No formula is needed: the set that is more spread out has the larger standard deviation.
 
 ## Question 4: every value changes together
 
@@ -68,7 +68,7 @@ Removing an outlier works in reverse. Taking away an unusually high value lowers
 
 ## When the added value equals the mean
 
-One special case appears often enough to remember. Adding a new value that is exactly equal to the current mean leaves the mean unchanged, because the total grows by one "average share". It does pull the standard deviation down slightly, since you have added a value with no distance from the centre. Adding a value above the mean raises the mean, and adding one below lowers it, however large or small the rest of the list is.
+One special case appears often enough to remember. Adding a new value that is exactly equal to the current mean leaves the mean unchanged, because the total grows by one "average share". It does pull the standard deviation down slightly, since you have added a value with no distance from the center. Adding a value above the mean raises the mean, and adding one below lowers it, however large or small the rest of the list is.
 
 ## What to check before answering
 
@@ -88,4 +88,4 @@ Yes. Increasing the largest value raises the total, and with it the mean, withou
 
 ### Do I ever need to calculate standard deviation on the SAT?
 
-Questions of this kind ask you to compare spread. Judging how tightly the values cluster around the centre is enough.
+Questions of this kind ask you to compare spread. Judging how tightly the values cluster around the center is enough.

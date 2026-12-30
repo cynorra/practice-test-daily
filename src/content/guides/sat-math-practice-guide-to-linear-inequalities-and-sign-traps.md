@@ -68,7 +68,7 @@ Stories carry limits nobody states. Hours, tickets and objects cannot be negativ
 
 You can type both inequalities into the built-in calculator and it will shade them. Zoom to the crossing point, then check whether each line is drawn dashed or solid. Still substitute your chosen answer by hand when it sits on or near a line, because a screen cannot show clearly whether a boundary point is included.
 
-For single-variable practice, open the [linear inequalities questions](/sat/math/linear-inequalities/). To practise the translation step, see [turning words into inequalities](/guides/mastering-sat-math-practice-linear-inequalities/), and for equations instead, [systems of equations](/guides/sat-systems-of-equations/).
+For single-variable practice, open the [linear inequalities questions](/sat/math/linear-inequalities/). To practice the translation step, see [turning words into inequalities](/guides/mastering-sat-math-practice-linear-inequalities/), and for equations instead, [systems of equations](/guides/sat-systems-of-equations/).
 
 ## Three more to try
 

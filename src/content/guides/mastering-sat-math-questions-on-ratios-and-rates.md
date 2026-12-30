@@ -2,7 +2,7 @@
 title: "Unit Conversion on the SAT: Rates, Square Units and Cubic Units"
 description: "Set up conversion chains so units cancel, avoid the square and cubic unit mistake, and solve multi-step rate questions with four worked examples."
 published: 2026-11-20
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 draft: false
 ---
@@ -15,11 +15,11 @@ A conversion factor is a fraction equal to one, such as <code>1000 m / 1 km</cod
 
 ## Worked question 1: speed
 
-A cyclist rides at <code>72</code> kilometres per hour. What is that in metres per second?
+A cyclist rides at <code>72</code> kilometers per hour. What is that in meters per second?
 
 <code>72 km/h × (1000 m / 1 km) × (1 h / 3600 s) = 20 m/s</code>
 
-Kilometres cancel, hours cancel, and metres per second remain. If you had flipped the second factor, the units would read "metre-seconds per hour squared", a clear sign that something is upside down.
+Kilometers cancel, hours cancel, and meters per second remain. If you had flipped the second factor, the units would read "meter-seconds per hour squared", a clear sign that something is upside down.
 
 ## Square and cubic units
 
@@ -68,7 +68,7 @@ When the two legs cover the same distance at speeds <code>a</code> and <code>b</
 <tr><td>True average speed</td><td>48</td><td>40</td><td>30</td><td>about 17.1</td></tr></tbody>
 </table></div>
 
-The wider the gap between the speeds, the more wrong the midpoint becomes, because you spend far longer travelling slowly.
+The wider the gap between the speeds, the more wrong the midpoint becomes, because you spend far longer traveling slowly.
 
 ## Sense check
 
@@ -76,16 +76,16 @@ Converting to a smaller unit must give a bigger number: more feet than yards, mo
 
 ## Density and other "per" quantities
 
-The same chain works for anything written with "per": people per square mile, grams per cubic centimetre, pages per minute. A block with a volume of <code>2,000</code> cubic centimetres and a density of <code>2.7</code> grams per cubic centimetre has a mass of <code>2,000 × 2.7 = 5,400</code> grams, or <code>5.4</code> kilograms. Multiply when the unit under "per" cancels with what you hold, and divide when you already have the unit on top and want the one underneath.
+The same chain works for anything written with "per": people per square mile, grams per cubic centimeter, pages per minute. A block with a volume of <code>2,000</code> cubic centimeters and a density of <code>2.7</code> grams per cubic centimeter has a mass of <code>2,000 × 2.7 = 5,400</code> grams, or <code>5.4</code> kilograms. Multiply when the unit under "per" cancels with what you hold, and divide when you already have the unit on top and want the one underneath.
 
-Practise with [ratios, rates and units questions](/sat/math/ratios-rates-and-units/), then try [percentage problems](/guides/sat-percentage-problems/), where the same care over the base quantity applies.
+Practice with [ratios, rates and units questions](/sat/math/ratios-rates-and-units/), then try [percentage problems](/guides/sat-percentage-problems/), where the same care over the base quantity applies.
 
 ## Three more to try
 
 **A.** A recipe uses flour and sugar in the ratio <code>5 : 2</code>. How much sugar goes with <code>17.5</code> cups of flour?
 Each "part" is <code>17.5 ÷ 5 = 3.5</code> cups, so sugar is <code>7</code> cups.
 
-**B.** A map scale is <code>1</code> centimetre to <code>4</code> kilometres. A park covers <code>3</code> square centimetres on the map. What is its real area?
+**B.** A map scale is <code>1</code> centimeter to <code>4</code> kilometers. A park covers <code>3</code> square centimeters on the map. What is its real area?
 An area needs the scale twice: <code>1 cm²</code> stands for <code>16 km²</code>, so the park is <code>48 km²</code>. The answer <code>12</code> applies the scale only once.
 
 **C.** A machine fills <code>45</code> bottles in <code>90</code> seconds. How many does it fill in two hours?

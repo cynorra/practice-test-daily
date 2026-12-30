@@ -2,7 +2,7 @@
 title: "Turning Words Into Inequalities: At Least, At Most and Rounding"
 description: "Translate SAT word problems into linear inequalities, choose the right symbol, and round in the direction the situation allows. Four worked questions."
 published: 2026-11-22
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 draft: false
 ---
@@ -24,13 +24,13 @@ Watch "no more than" and "no less than". The word "no" reverses the phrase and l
 
 ## Worked question 1: a fundraising target
 
-A theatre club must take in at least <code>$1,800</code>. Adult tickets cost <code>$12</code> and student tickets <code>$8</code>. It has sold <code>90</code> student tickets. What is the smallest number of adult tickets that reaches the target?
+A theater club must take in at least <code>$1,800</code>. Adult tickets cost <code>$12</code> and student tickets <code>$8</code>. It has sold <code>90</code> student tickets. What is the smallest number of adult tickets that reaches the target?
 
 Money in must be greater than or equal to the target: <code>12a + 8(90) ≥ 1800</code>. That gives <code>12a ≥ 1080</code>, so <code>a ≥ 90</code>. The smallest number is **90**, and because the symbol includes equality, exactly <code>$1,800</code> counts.
 
 ## Worked question 2: a weight limit
 
-A lift carries no more than <code>1,500</code> pounds. An operator weighing <code>180</code> pounds rides with boxes of <code>65</code> pounds each. How many boxes can go in one trip?
+An elevator carries no more than <code>1,500</code> pounds. An operator weighing <code>180</code> pounds rides with boxes of <code>65</code> pounds each. How many boxes can go in one trip?
 
 The load is <code>180 + 65b ≤ 1500</code>, so <code>65b ≤ 1320</code> and <code>b ≤ 20.3</code> (rounded). Boxes come whole, and <code>21</code> would break the limit, so the answer is **20**. A ceiling always rounds down.
 
@@ -56,7 +56,7 @@ A minimum such as "needs at least 7.2 buses" rounds up to <code>8</code>. A maxi
 
 ## Check the sentence, not only the algebra
 
-Put your answer back into the story. With <code>20</code> boxes the lift holds <code>1,480</code> pounds, which is allowed. With <code>21</code> it holds <code>1,545</code>, which is not. Testing your value and its neighbour confirms the symbol and the rounding together.
+Put your answer back into the story. With <code>20</code> boxes the elevator holds <code>1,480</code> pounds, which is allowed. With <code>21</code> it holds <code>1,545</code>, which is not. Testing your value and its neighbor confirms the symbol and the rounding together.
 
 ## When the question asks only for the model
 
@@ -76,8 +76,8 @@ Write the inequality first, then solve.
 **B.** A student has test scores of <code>78</code>, <code>85</code> and <code>81</code>. What must the fourth score be for an average of at least <code>83</code>?
 <code>(78 + 85 + 81 + s) / 4 ≥ 83</code>. Multiply by <code>4</code>: <code>244 + s ≥ 332</code>, so <code>s ≥ 88</code>.
 
-**C.** A tank with <code>600</code> litres drains at <code>15</code> litres a minute. For how long does it still hold more than <code>150</code> litres?
-<code>600 − 15m &gt; 150</code> gives <code>−15m &gt; −450</code>, and dividing by a negative number turns the symbol round: <code>m &lt; 30</code>. The tank holds more than <code>150</code> litres for any time under half an hour.
+**C.** A tank with <code>600</code> liters drains at <code>15</code> liters a minute. For how long does it still hold more than <code>150</code> liters?
+<code>600 − 15m &gt; 150</code> gives <code>−15m &gt; −450</code>, and dividing by a negative number flips the symbol: <code>m &lt; 30</code>. The tank holds more than <code>150</code> liters for any time under half an hour.
 
 ## Fixed amounts and repeated amounts
 

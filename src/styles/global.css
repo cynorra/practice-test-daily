@@ -186,7 +186,13 @@
   /* Data tables: always inside .table-wrap so wide tables scroll on phones */
   .table-wrap { overflow-x: auto; margin: 1.25rem 0 1.5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
   .table-wrap table, .prose-site table { width: 100%; border-collapse: collapse; font-size: 0.94rem; font-variant-numeric: tabular-nums; }
-  .table-wrap th, .table-wrap td { text-align: left; padding: 0.6rem 0.85rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .table-wrap th, .table-wrap td { text-align: left; padding: 0.6rem 0.85rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  /* Sentences wrap; short formulas stay on one line */
+  .table-wrap th, .table-wrap td code { white-space: nowrap; }
+  @media (max-width: 640px) {
+    .table-wrap th, .table-wrap td code { white-space: normal; }
+    .table-wrap th, .table-wrap td { padding: 0.5rem 0.5rem; }
+  }
   .table-wrap th { font-family: var(--font-display); font-weight: 700; font-size: 0.74rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted-foreground); background: var(--muted); }
   .table-wrap tbody tr:hover { background: color-mix(in oklch, var(--muted) 60%, transparent); }
   .table-wrap tr:last-child td { border-bottom: 0; }

@@ -1,10 +1,10 @@
 ---
 title: "Right Triangle Trigonometry on the Digital SAT, Step by Step"
-description: "Get every ratio from one given ratio, use the complementary angle rule, and recognise special right triangles, with worked questions and checks."
+description: "Get every ratio from one given ratio, use the complementary angle rule, and recognize special right triangles, with worked questions and checks."
 published: 2026-12-10
 tool: math
 draft: false
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 <div class="key-takeaway"><p>Draw the triangle, mark the angle named in the question, and label the three sides from that angle. One known ratio is enough to sketch a triangle and read off all the others.</p></div>
@@ -47,7 +47,7 @@ The adjacent side is <code>0.6 × 35 = 21</code>. The question asks for the oppo
 
 ## Triples and special triangles
 
-Whole-number right triangles save the square root. Recognise <code>3-4-5</code>, <code>5-12-13</code>, <code>8-15-17</code> and <code>7-24-25</code>, along with their multiples: question 3 was <code>3-4-5</code> multiplied by <code>7</code>.
+Whole-number right triangles save the square root. Recognize <code>3-4-5</code>, <code>5-12-13</code>, <code>8-15-17</code> and <code>7-24-25</code>, along with their multiples: question 3 was <code>3-4-5</code> multiplied by <code>7</code>.
 
 Two shapes have fixed side patterns, both printed on the reference sheet:
 

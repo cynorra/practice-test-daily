@@ -2,7 +2,7 @@
 title: "Reading Exponential Models: Growth Factors and Time Units"
 description: "Interpret the starting value, growth factor and time unit in an exponential model, tell it apart from linear change, and avoid four common traps."
 published: 2026-12-12
-updated: 2026-12-29
+updated: 2026-12-30
 tool: math
 draft: false
 ---
@@ -64,9 +64,9 @@ A quantity is <code>40</code> at the start and <code>90</code> two years later, 
 
 ## Reading a graph
 
-An exponential graph flattens towards a horizontal line on one side and steepens on the other. For <code>a · b^t + c</code>, that flat line is <code>y = c</code>, and the starting value becomes <code>a + c</code>. A cooling drink modelled by <code>70(0.9)^t + 20</code> starts at <code>90</code> degrees and approaches <code>20</code>, the room temperature.
+An exponential graph flattens towards a horizontal line on one side and steepens on the other. For <code>a · b^t + c</code>, that flat line is <code>y = c</code>, and the starting value becomes <code>a + c</code>. A cooling drink modeled by <code>70(0.9)^t + 20</code> starts at <code>90</code> degrees and approaches <code>20</code>, the room temperature.
 
-Practise with [nonlinear function questions](/sat/math/nonlinear-functions/). If fractional exponents slow you down, review [radicals and rational exponents](/guides/sat-math-prep-exponent-rules-and-practice/).
+Practice with [nonlinear function questions](/sat/math/nonlinear-functions/). If fractional exponents slow you down, review [radicals and rational exponents](/guides/sat-math-prep-exponent-rules-and-practice/).
 
 ## Three more to try
 
