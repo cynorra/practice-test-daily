@@ -16,6 +16,9 @@ PAGE_DATES["/privacy/"] = { ...PAGE_DATES["/privacy/"], updated: "2026-12-29" };
 PAGE_DATES["/author/eren-simsir/"] = { ...PAGE_DATES["/author/eren-simsir/"], updated: "2026-12-12" }; // bio: M.Sc. completed
 for (const p of ["/", "/sat/", "/sat/math/", "/sat/reading-writing/", "/sat/score-calculator/", "/sat/sat-to-act-converter/", "/sat/timer/", "/sat/math-formulas/", "/english/", "/toefl/", "/privacy/", "/about/", "/editorial-policy/", "/how-we-write-questions/", "/author/eren-simsir/"]) PAGE_DATES[p] = { ...PAGE_DATES[p], updated: "2026-12-30" };
 
+// Skill pages: worked-problem section added.
+for (const s of [...mathSkills(), ...rwSkills()]) PAGE_DATES[s.href] = { ...PAGE_DATES[s.href], updated: "2026-12-30" };
+
 export function pageDates(path) {
   const d = PAGE_DATES[path];
   if (!d) throw new Error(`No date for ${path} in src/page-dates.js`);
