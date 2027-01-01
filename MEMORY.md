@@ -9,6 +9,13 @@
 
 ## Change Log
 
+### 2027-01-01 — Full-site audit (branch fix/adsense-audit)
+- Math generators: extra templates for linear equations, linear functions, systems, inequalities and quadratics; a set no longer repeats a question; worked example is not repeated in the practice set; wording bugs fixed ("3th", "a increase", "Subtract −3").
+- Author: M.Sc. is ongoing (not completed); data science role was an internship.
+- Home page no longer has a quiz. Skill pages link to guides about that skill.
+- Reading and Writing worked examples are separate items in `src/lib/quiz/worked.js`.
+- Six queued guides got small text fixes.
+
 ### 2026-12-30 — Accuracy and trust pass
 - Later the same day: a worked-problem section on all 16 skill pages (`src/lib/quiz/deeper.js`); IndexNow sent all 79 URLs.
 - Google indexing quota hit after 11 requests (also /sat/math-formulas/, two new guides, /sat/math/circles/). Next: the other 15 skill pages, starting with /sat/math/percentages/.

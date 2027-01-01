@@ -5,6 +5,7 @@ import HubLayout from "../../layouts/HubLayout.astro";
 import Quiz from "./Quiz.tsx";
 import { LESSONS } from "../../lib/quiz/lessons.js";
 import { DEEPER } from "../../lib/quiz/deeper.js";
+import { WORKED, RELATED } from "../../lib/quiz/worked.js";
 import { SOURCES } from "../../lib/data/sources.js";
 import { pageDates } from "../../page-dates.js";
 import { webAppSchema } from "../../lib/schema.js";
@@ -26,13 +27,18 @@ const d = pageDates(skill.href);
 const sectionName = section === "math" ? "Math" : "Reading and Writing";
 const sectionHref = `/sat/${section}/`;
 const crumbs = [{ name: "Home", path: "/" }, { name: `SAT ${sectionName}`, path: sectionHref }, { name: skill.name, path: skill.href }];
-const ex = questions[0];
+// Math: the first generated item is the worked example and is left out of the set.
+// Reading and Writing: a separate hand-written example, so nothing is repeated.
+const ex = generated ? questions[0] : (WORKED as any)[skill.key];
+const practice = generated ? questions.slice(1) : questions;
+if (!ex) throw new Error(`No worked example for ${skill.key}`);
 const LET = ["A", "B", "C", "D"];
 const sameDomain = siblings.filter((s) => s.domain === skill.domain && s.key !== skill.key);
 
 ---
 <HubLayout
   topic={section}
+  related={(RELATED as any)[skill.key]}
   title={L.title}
   h1={`${skill.name}: SAT practice`}
   description={L.description}
@@ -44,7 +50,7 @@ const sameDomain = siblings.filter((s) => s.domain === skill.domain && s.key !==
   facts={[
     { label: "Section", value: `SAT ${sectionName}` },
     { label: "Domain", value: skill.domain },
-    { label: "Questions here", value: generated ? "10 per set, unlimited sets" : `${questions.length}` },
+    { label: "Questions here", value: generated ? "10 per set, unlimited sets" : `${practice.length}` },
     { label: "Explanations", value: "Every choice" },
   ]}
   extraSchema={[webAppSchema({ name: `${skill.name} SAT practice`, description: L.description, path: skill.href })]}
@@ -70,7 +76,7 @@ const sameDomain = siblings.filter((s) => s.domain === skill.domain && s.key !==
 
   <h2 id="practice-set">Practice set</h2>
   <div class="not-prose">
-    <Quiz client:visible questions={questions} skill={skill.key} generated={generated} />
+    <Quiz client:visible questions={practice} skill={skill.key} generated={generated} />
   </div>
 
   {sameDomain.length > 0 && (

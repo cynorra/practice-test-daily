@@ -48,7 +48,7 @@ export default function Quiz({ questions, skill, generated = false, estimate = f
   const newSet = () => {
     const next = setNo + 1;
     setSetNo(next);
-    setQs(makeSet(skill, (next - 1) * qs.length + 1, qs.length) as Q[]);
+    setQs(makeSet(skill, (next - 1) * 100 + 1, qs.length) as Q[]);
     setPicked({});
     document.getElementById("practice")?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
