@@ -2,7 +2,7 @@
 title: "Pronoun Agreement and Unclear Reference: Exam Questions Worked"
 description: "Match a pronoun to the noun it replaces, fix vague this, which and they, and work through five exam-style items with the reasoning for each choice."
 published: 2026-12-17
-updated: 2026-12-29
+updated: 2027-01-01
 tool: english
 draft: false
 ---
@@ -73,7 +73,7 @@ Now try the [pronoun practice questions](/english/grammar-test/pronouns/), or th
 
 ## Three more to try
 
-**A.** "Neither of the two printers works, so ___ must both be repaired."
+**A.** "The two printers are broken, so ___ must both be repaired."
 The blank refers to the two printers taken together and is followed by "both", so "they" is correct.
 
 **B.** "The company told its drivers that ___ would receive new uniforms."

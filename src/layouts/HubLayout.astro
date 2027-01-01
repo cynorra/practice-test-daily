@@ -25,14 +25,16 @@ interface Props {
   checked?: string; // YYYY-MM-DD the data was last verified
   crumbs?: { name: string; path: string }[];
   extraSchema?: object[];
+  related?: string[]; // guide ids about this page; default: latest in the topic
 }
 
-const { topic, title, h1 = title, description, lead, facts = [], sources = [], published, updated, checked, crumbs: crumbsProp, extraSchema = [] } = Astro.props;
+const { topic, title, h1 = title, description, lead, facts = [], sources = [], published, updated, checked, crumbs: crumbsProp, extraSchema = [], related } = Astro.props;
 const path = Astro.url.pathname;
 const crumbs = crumbsProp ?? [{ name: "Home", path: "/" }, { name: title, path }];
-const guides = (await getCollection("guides", (g) => !g.data.draft && g.data.tool === topic))
-  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf())
-  .slice(0, 8);
+const published_ = await getCollection("guides", (g) => !g.data.draft);
+const guides = related
+  ? related.flatMap((id) => published_.filter((g) => g.id === id))
+  : published_.filter((g) => g.data.tool === topic).sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf()).slice(0, 8);
 
 const bodyHtml = await Astro.slots.render("default");
 const { html, toc } = addHeadingIds(bodyHtml);

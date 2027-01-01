@@ -4,7 +4,7 @@ description: "The English grammar rules adult learners get wrong most often: art
 published: 2026-12-06
 tool: english
 draft: false
-updated: 2026-12-29
+updated: 2027-01-01
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> Adult learners most often go wrong on articles (a, an, the), prepositions, countable and uncountable nouns (much and many, fewer and less), since and for, verb patterns (enjoy doing, suggest doing) and word order in reported questions. Each of these has a short rule, and most mistakes disappear once you learn the rule and check your own writing against it.</p></div>
@@ -128,8 +128,6 @@ The email was understandable all along, which is why such mistakes survive. Run 
 5. Repeat the next week with two other rules.
 
 Working on two rules at a time is slow but it works, because you can finally notice and correct the mistake in your own writing.
-
-## Sources
 
 The rules in this checklist are standard English usage, and every explanation and example was written for this guide.
 

@@ -18,6 +18,13 @@ for (const skill of SKILL_KEYS) {
   });
 }
 
+test("a set never repeats a question", () => {
+  for (const skill of SKILL_KEYS) for (let n = 0; n < 20; n++) {
+    const set = makeSet(skill, n * 100 + 1, 11);
+    assert.equal(new Set(set.map((q) => q.stem)).size, 11, skill);
+  }
+});
+
 test("sets are deterministic", () => {
   assert.deepEqual(makeSet("percentages", 1, 5), makeSet("percentages", 1, 5));
 });

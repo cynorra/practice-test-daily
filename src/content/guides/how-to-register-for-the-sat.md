@@ -2,7 +2,7 @@
 title: "How to Register for the SAT: Steps, Deadlines and Fees"
 description: "How to register for the SAT online with a College Board account: the steps, the 2026–27 test dates and deadlines, the fees, late registration and fee waivers."
 published: 2026-11-03
-updated: 2026-12-29
+updated: 2027-01-01
 tool: strategy
 ---
 
@@ -12,10 +12,10 @@ Registering for the SAT is straightforward, but it has deadlines and a few rules
 
 ## Step by step
 
-1. **Choose a test date.** Look at the dates and deadlines in the table below and pick one that leaves you enough time to prepare. Leave yourself enough time to prepare before the date you choose.
+1. **Choose a test date.** Look at the dates and deadlines in the table below and pick one that leaves you enough time to prepare.
 2. **Find a test center.** College Board lets you explore test center locations before you register.
 3. **Sign in to a College Board account, or create one.** The account is free. College Board says you need to register for yourself, and that a parent or counselor cannot do it for you.
-4. **Complete online registration.** You complete your official SAT test registration and exam registration by entering identifying details, selecting your preferred test center, and uploading a photo that meets the photo requirements.
+4. **Complete online registration.** Finish by entering identifying details, selecting your preferred test center, and uploading a photo that meets the photo requirements.
 5. **Pay the fee or use a fee waiver code.**
 6. **Prepare your device and ticket.** The SAT is a digital test, so plan how you will take it and make sure you know the requirements. After registration, your admission ticket becomes accessible through the Bluebook app. Our guide on [how the digital SAT works](/guides/digital-sat-format/) explains the format.
 
@@ -26,9 +26,6 @@ College Board says the process takes about 30 minutes, that you can start it and
 <div class="table-wrap"><table>
 <thead><tr><th>Test date</th><th>Registration deadline</th><th>Late registration and change deadline</th></tr></thead>
 <tbody>
-<tr><td>October 3, 2026</td><td>September 18, 2026</td><td>September 22, 2026</td></tr>
-<tr><td>November 7, 2026</td><td>October 23, 2026</td><td>October 27, 2026</td></tr>
-<tr><td>December 5, 2026</td><td>November 20, 2026</td><td>November 24, 2026</td></tr>
 <tr><td>March 6, 2027</td><td>February 19, 2027</td><td>February 23, 2027</td></tr>
 <tr><td>May 1, 2027</td><td>April 16, 2027</td><td>April 20, 2027</td></tr>
 <tr><td>June 5, 2027</td><td>May 21, 2027</td><td>May 25, 2027</td></tr>
@@ -40,7 +37,7 @@ College Board states that SAT Weekend deadlines expire at 11:59 p.m. ET and that
 
 Every row in the table follows the same spacing: the regular deadline falls 15 days before the test, and the late deadline 4 days after that, which is 11 days before the test. That is our reading of the published dates, not a stated rule, so trust the official page if a date ever breaks it.
 
-As of December 29, 2026, the October, November and December 2026 dates in the table have passed, and the next one listed is March 6, 2027, with a regular deadline of February 19. Registering after that deadline, but by February 23, turns a $68 fee into $106.
+The 2026 test dates are over. The next one listed is March 6, 2027, with a regular deadline of February 19. Registering after that deadline, but by February 23, turns a $68 fee into $106.
 
 ## SAT test cost and fees (2026–27)
 
@@ -99,13 +96,13 @@ Fees and dates can change, so check these pages before you register. This site i
 
 ## Frequently asked questions
 
-### What is the total SAT test cost and exam price?
+### How much does the SAT cost?
 
-The standard SAT test cost is $68. If you sign up during the late registration window, an additional $38 late fee applies, bringing the full SAT exam price to $106. Qualifying low-income students pay $0 with a fee waiver.
+The standard SAT test cost is $68. If you sign up during the late registration window, an additional $38 late fee applies, bringing the total to $106. Qualifying low-income students pay $0 with a fee waiver.
 
 ### Where do I access my SAT ticket after test registration?
 
-Once your SAT test registration is confirmed, your admission ticket is stored in your College Board account and automatically connects with the Bluebook testing application on your exam laptop or tablet.
+Once your registration is confirmed, your admission ticket is stored in your College Board account and automatically connects with the Bluebook testing application on your laptop or tablet.
 
 ### Can a parent register me for the SAT?
 

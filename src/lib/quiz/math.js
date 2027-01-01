@@ -75,18 +75,43 @@ const def = (key, meta, gen, check) => (SKILLS[key] = { key, ...meta, gen, check
 // Algebra --------------------------------------------------------------------------
 def("linear-equations-one-variable", { domain: "Algebra", name: "Linear equations in one variable" },
   (r) => {
+    const kind = pick(r, ["solve", "solve", "nosolution", "distribute"]);
+    if (kind === "nosolution") {
+      const a = int(r, 2, 12), b = int(r, 1, 15), c = int(r, 16, 30);
+      const { choices, answer } = mc(r, String(a), [String(-a), String(c - b), String(b)]);
+      return { difficulty: 3, stem: `In the equation ${lin(a, b)} = kx + ${c}, k is a constant. If the equation has no solution, what is the value of k?`, choices, answer, data: { kind, a, b, c },
+        explanation: [`Move the x terms to one side: (${a} − k)x = ${c - b}.`, `If k = ${a}, the left side is 0 for every x while the right side is ${c - b}, so no value of x works.`, `The x coefficients match and the constants differ, so k = ${a}.`] };
+    }
+    if (kind === "distribute") {
+      const p = int(r, 2, 8), x = int(r, -9, 12), q = nz(r, -9, 9), rhs = p * (x + q);
+      const { choices, answer } = mc(r, num(x), numWrongs(x, [rhs - q, x + q, (rhs - q) / p]).map(num));
+      return { difficulty: 2, stem: `If ${p}(x ${signed(q)}) = ${num(rhs)}, what is the value of x?`, choices, answer, data: { kind, p, q, rhs },
+        explanation: [`Divide both sides by ${p}: x ${signed(q)} = ${num(x + q)}.`, `${q < 0 ? "Add" : "Subtract"} ${Math.abs(q)} ${q < 0 ? "to" : "from"} both sides: x = ${num(x)}.`, `Distributing first also works, but ${p} has to multiply both x and ${num(q)}.`] };
+    }
     const x = int(r, -9, 12), a = nz(r, 2, 9), c = nz(r, -6, 6), b = int(r, -15, 15);
     if (a === c) return null;
     const d = (a - c) * x + b; // a x + b = c x + d
     const stem = `If ${lin(a, b)} = ${lin(c, d)}, what is the value of x?`;
     const { choices, answer } = mc(r, num(x), numWrongs(x, [(d + b) / (a - c), (d - b) / (a + c), -x, (d - b) / a]).map(num));
     return { difficulty: 1, stem, choices, answer, data: { a, b, c, d },
-      explanation: [`Collect the x terms on one side: ${cx(a)} − ${c < 0 ? `(${cx(c)})` : cx(c)} = ${num(d)} − ${pn(b)}.`, `That gives ${cx(a - c)} = ${num(d - b)}.`, `Divide both sides by ${num(a - c)}: x = ${num(x)}.`, `Check: ${a}(${num(x)}) ${signed(b)} = ${num(a * x + b)} and ${c === 1 ? "" : num(c)}(${num(x)}) ${signed(d)} = ${num(c * x + d)}. Both sides match.`] };
+      explanation: [`Collect the x terms on one side: ${cx(a)} − ${c < 0 ? `(${cx(c)})` : cx(c)} = ${num(d)} − ${pn(b)}.`, `That gives ${cx(a - c)} = ${num(d - b)}.`, ...(a - c === 1 ? [] : [`Divide both sides by ${num(a - c)}: x = ${num(x)}.`]), `Check: ${a}(${num(x)}) ${signed(b)} = ${num(a * x + b)} and ${c === 1 ? "" : num(c)}(${num(x)}) ${signed(d)} = ${num(c * x + d)}. Both sides match.`] };
   },
-  (it) => { const { a, b, c, d } = it.data; const x = Number(it.choices[it.answer].replace("−", "-")); return a * x + b === c * x + d; });
+  (it) => {
+    const dt = it.data, x = Number(it.choices[it.answer].replace("−", "-"));
+    if (dt.kind === "nosolution") return x === dt.a && dt.b !== dt.c;
+    if (dt.kind === "distribute") return dt.p * (x + dt.q) === dt.rhs;
+    return dt.a * x + dt.b === dt.c * x + dt.d;
+  });
 
 def("linear-functions", { domain: "Algebra", name: "Linear functions" },
   (r) => {
+    const kind = pick(r, ["points", "points", "fee"]);
+    if (kind === "fee") {
+      const fee = int(r, 3, 15) * 5, rate = int(r, 4, 18) * 5, hours = int(r, 2, 9), total = fee + rate * hours;
+      const { choices, answer } = mc(r, String(hours), numWrongs(hours, [total / rate, hours + 1, (total + fee) / rate]).map(String));
+      return { difficulty: 2, stem: `A repair service charges a $${fee} visit fee plus $${rate} for each hour of work. A customer's bill was $${total}. How many hours of work were billed?`, choices, answer, data: { kind, fee, rate, total },
+        explanation: [`The bill is C(h) = ${rate}h + ${fee}: the hourly rate is the slope and the visit fee is the starting value.`, `${rate}h + ${fee} = ${total}, so ${rate}h = ${total - fee}.`, `h = ${total - fee} / ${rate} = ${hours}.`] };
+    }
     const m = nz(r, -6, 6), b = int(r, -12, 12), x1 = int(r, -5, 3), x2 = x1 + int(r, 1, 6), k = int(r, 4, 12);
     const y1 = m * x1 + b, y2 = m * x2 + b, ans = m * k + b;
     const stem = `A linear function f satisfies f(${num(x1)}) = ${num(y1)} and f(${num(x2)}) = ${num(y2)}. What is the value of f(${k})?`;
@@ -94,10 +119,18 @@ def("linear-functions", { domain: "Algebra", name: "Linear functions" },
     return { difficulty: 2, stem, choices, answer, data: { x1, y1, x2, y2, k },
       explanation: [`Slope: m = (${num(y2)} − ${pn(y1)}) / (${num(x2)} − ${pn(x1)}) = ${num(y2 - y1)} / ${x2 - x1} = ${num(m)}.`, `Intercept: ${num(y1)} = ${num(m)}(${num(x1)}) + b, so b = ${num(b)}.`, `So f(x) = ${lin(m, b)}, and f(${k}) = ${num(m)}(${k}) ${signed(b)} = ${num(ans)}.`] };
   },
-  (it) => { const { x1, y1, x2, y2, k } = it.data; const v = y1 + ((y2 - y1) / (x2 - x1)) * (k - x1); return Number(it.choices[it.answer].replace("−", "-")) === v; });
+  (it) => { if (it.data.kind === "fee") return it.data.fee + it.data.rate * Number(it.choices[it.answer]) === it.data.total; const { x1, y1, x2, y2, k } = it.data; const v = y1 + ((y2 - y1) / (x2 - x1)) * (k - x1); return Number(it.choices[it.answer].replace("−", "-")) === v; });
 
 def("systems-of-linear-equations", { domain: "Algebra", name: "Systems of linear equations" },
   (r) => {
+    const kind = pick(r, ["solve", "solve", "tickets"]);
+    if (kind === "tickets") {
+      const pa = int(r, 8, 15), pc = int(r, 3, 7), adults = int(r, 12, 60), kids = int(r, 10, 60);
+      const n = adults + kids, total = pa * adults + pc * kids;
+      const { choices, answer } = mc(r, String(adults), numWrongs(adults, [kids, n - 1, Math.round(total / (pa + pc))]).map(String));
+      return { difficulty: 2, stem: `A theater sold ${n} tickets for a total of $${total}. Adult tickets cost $${pa} and child tickets cost $${pc}. How many adult tickets were sold?`, choices, answer, data: { kind, pa, pc, n, total },
+        explanation: [`Let a be adult tickets and c child tickets: a + c = ${n} and ${pa}a + ${pc}c = ${total}.`, `Substitute c = ${n} − a: ${pa}a + ${pc}(${n} − a) = ${total}.`, `That gives ${pa - pc}a = ${total - pc * n}, so a = ${adults}.`] };
+    }
     const x = int(r, -6, 9), y = int(r, -6, 9), a = nz(r, 1, 5), b = nz(r, -5, 5), c = nz(r, 1, 5), d = nz(r, -5, 5);
     if (a * d - b * c === 0) return null;
     const e = a * x + b * y, f = c * x + d * y;
@@ -106,13 +139,25 @@ def("systems-of-linear-equations", { domain: "Algebra", name: "Systems of linear
     const term = (co, v, first) => (first ? lin(co, 0, v) : `${co < 0 ? "−" : "+"} ${Math.abs(co) === 1 ? "" : Math.abs(co)}${v}`);
     const stem = `${term(a, "x", true)} ${term(b, "y")} = ${num(e)}\n${term(c, "x", true)} ${term(d, "y")} = ${num(f)}\nIf (x, y) is the solution to the system of equations above, what is the value of ${ask}?`;
     const { choices, answer } = mc(r, num(ans), numWrongs(ans, ask === "x" ? [y, -x, x + y] : [x - y, x, y]).map(num));
+    const g = gcd(b, d), m1 = Math.abs(d) / g, m2 = Math.abs(b) / g, s = Math.sign(d) / g;
+    const op = b * d > 0 ? "subtract the second from the first" : "add the two equations";
+    const scale = [m1 > 1 ? `multiply the first equation by ${m1}` : "", m2 > 1 ? `multiply the second by ${m2}` : ""].filter(Boolean).join(" and ");
+    const step = scale ? `${scale}, then ${op}` : op;
     return { difficulty: 2, stem, choices, answer, data: { a, b, c, d, e, f, ask },
-      explanation: [`Eliminate one variable. Multiply the first equation by ${num(d)} and the second by ${num(b)}, then subtract: ${cx(a * d - b * c)} = ${num(e * d - f * b)}.`, `So x = ${num(x)}. Substitute into the first equation: ${a === 1 ? "" : a}(${num(x)}) ${b < 0 ? "−" : "+"} ${Math.abs(b) === 1 ? "" : Math.abs(b)}y = ${num(e)}, so y = ${num(y)}.`, ask === "x" ? `The question asks for x: ${num(x)}.` : `The question asks for x + y = ${num(x)} + ${pn(y)} = ${num(x + y)}.`] };
+      explanation: [`Eliminate y: ${step}. This gives ${cx(s * (a * d - b * c))} = ${num(s * (e * d - f * b))}.`, `So x = ${num(x)}. Substitute into the first equation: ${a === 1 ? "" : a}(${num(x)}) ${b < 0 ? "−" : "+"} ${Math.abs(b) === 1 ? "" : Math.abs(b)}y = ${num(e)}, so y = ${num(y)}.`, ask === "x" ? `The question asks for x: ${num(x)}.` : `The question asks for x + y = ${num(x)} + ${pn(y)} = ${num(x + y)}.`] };
   },
-  (it) => { const { a, b, c, d, e, f, ask } = it.data; const det = a * d - b * c; const x = (e * d - b * f) / det, y = (a * f - c * e) / det; const v = ask === "x" ? x : x + y; return Number(it.choices[it.answer].replace("−", "-")) === v; });
+  (it) => { const t = it.data; if (t.kind === "tickets") { const v = Number(it.choices[it.answer]); return t.pa * v + t.pc * (t.n - v) === t.total; } const { a, b, c, d, e, f, ask } = it.data; const det = a * d - b * c; const x = (e * d - b * f) / det, y = (a * f - c * e) / det; const v = ask === "x" ? x : x + y; return Number(it.choices[it.answer].replace("−", "-")) === v; });
 
 def("linear-inequalities", { domain: "Algebra", name: "Linear inequalities" },
   (r) => {
+    const kind = pick(r, ["value", "value", "budget"]);
+    if (kind === "budget") {
+      const fee = int(r, 2, 12) * 5, price = int(r, 3, 14), budget = fee + price * int(r, 5, 20) + int(r, 1, price - 1);
+      const max = Math.floor((budget - fee) / price);
+      const { choices, answer } = mc(r, String(max), numWrongs(max, [max + 1, Math.floor(budget / price), max - 1]).map(String));
+      return { difficulty: 2, stem: `A club has $${budget} to spend. It pays a $${fee} setup fee and then $${price} for each shirt. What is the greatest number of shirts the club can order?`, choices, answer, data: { kind, fee, price, budget },
+        explanation: [`With n shirts, the cost must not pass the budget: ${fee} + ${price}n ≤ ${budget}.`, `${price}n ≤ ${budget - fee}, so n ≤ ${(budget - fee) / price > max ? "about " : ""}${Math.round(((budget - fee) / price) * 100) / 100}.`, `Shirts come whole and a maximum rounds down, so the answer is ${max}.`] };
+    }
     const a = nz(r, -6, 6), k = int(r, -8, 8), b = int(r, -10, 10);
     const c = a * k + b; // a x + b > c  <=>  x > k (a>0) or x < k (a<0)
     const rel = pick(r, [">", "<"]);
@@ -123,14 +168,20 @@ def("linear-inequalities", { domain: "Algebra", name: "Linear inequalities" },
     const stem = `Which of the following values of x satisfies the inequality ${lin(a, b)} ${rel} ${num(c)}?`;
     const { choices, answer } = mc(r, num(ok), numWrongs(ok, bad).map(num));
     return { difficulty: flip ? 2 : 1, stem, choices, answer, data: { a, b, c, rel },
-      explanation: [`Subtract ${num(b)} from both sides: ${cx(a)} ${rel} ${num(c - b)}.`, `Divide by ${num(a)}${flip ? ", and because it's negative, flip the inequality sign" : ""}: x ${sol} ${num(k)}.`, `Only ${num(ok)} is ${sol === ">" ? "greater" : "less"} than ${num(k)}. (x = ${num(k)} itself makes the two sides equal, so it doesn't work.)`] };
+      explanation: [...(b === 0 ? [] : [`${b < 0 ? "Add" : "Subtract"} ${Math.abs(b)} ${b < 0 ? "to" : "from"} both sides: ${cx(a)} ${rel} ${num(c - b)}.`]), ...(a === 1 ? [] : [`Divide by ${num(a)}${flip ? ", and because it's negative, flip the inequality sign" : ""}: x ${sol} ${num(k)}.`]), `Only ${num(ok)} is ${sol === ">" ? "greater" : "less"} than ${num(k)}. (x = ${num(k)} itself makes the two sides equal, so it doesn't work.)`] };
   },
-  (it) => { const { a, b, c, rel } = it.data; const ok = it.choices.map((s) => Number(s.replace("−", "-"))).map((x) => (rel === ">" ? a * x + b > c : a * x + b < c)); return ok.filter(Boolean).length === 1 && ok[it.answer]; });
+  (it) => { if (it.data.kind === "budget") { const t = it.data, n = Number(it.choices[it.answer]); return t.fee + t.price * n <= t.budget && t.fee + t.price * (n + 1) > t.budget; } const { a, b, c, rel } = it.data; const ok = it.choices.map((s) => Number(s.replace("−", "-"))).map((x) => (rel === ">" ? a * x + b > c : a * x + b < c)); return ok.filter(Boolean).length === 1 && ok[it.answer]; });
 
 // Advanced math ------------------------------------------------------------------------
 def("quadratic-equations", { domain: "Advanced Math", name: "Quadratic equations" },
   (r) => {
-    const p = int(r, -9, 9), q = int(r, -9, 9);
+    if (pick(r, ["factor", "factor", "onesolution"]) === "onesolution") {
+      const h = int(r, 2, 12), ans = h * h;
+      const { choices, answer } = mc(r, String(ans), [String(h), String(2 * h), String(4 * h * h)]);
+      return { difficulty: 3, stem: `x² − ${2 * h}x + c = 0\nIn the equation above, c is a constant. If the equation has exactly one real solution, what is the value of c?`, choices, answer, data: { kind: "onesolution", h },
+        explanation: [`Exactly one real solution means the discriminant b² − 4ac is 0.`, `(−${2 * h})² − 4c = 0, so 4c = ${4 * h * h}.`, `c = ${ans}, and the equation becomes (x − ${h})² = 0.`] };
+    }
+    const p = nz(r, -9, 9), q = nz(r, -9, 9);
     if (p === q || p === -q) return null;
     const B = -(p + q), C = p * q;
     const ask = pick(r, ["sum", "positive"]);
@@ -143,7 +194,7 @@ def("quadratic-equations", { domain: "Advanced Math", name: "Quadratic equations
     return { difficulty: 2, stem, choices, answer, data: { B, C, ask },
       explanation: [`Factor: find two numbers that multiply to ${num(C)} and add to ${num(B)}. They are ${num(-p)} and ${num(-q)}, so the equation is (x ${signed(-p)})(x ${signed(-q)}) = 0.`, `The solutions are x = ${num(p)} and x = ${num(q)}.`, ask === "sum" ? `Their sum is ${num(p + q)}. (Shortcut: for x² + bx + c = 0 the sum of the solutions is −b.)` : `The positive solution is ${num(Math.max(p, q))}.`] };
   },
-  (it) => { const { B, C, ask } = it.data; const disc = B * B - 4 * C; const r1 = (-B + Math.sqrt(disc)) / 2, r2 = (-B - Math.sqrt(disc)) / 2; const v = ask === "sum" ? r1 + r2 : Math.max(r1, r2); return Math.abs(Number(it.choices[it.answer].replace("−", "-")) - v) < 1e-9; });
+  (it) => { if (it.data.kind === "onesolution") return (2 * it.data.h) ** 2 - 4 * Number(it.choices[it.answer]) === 0; const { B, C, ask } = it.data; const disc = B * B - 4 * C; const r1 = (-B + Math.sqrt(disc)) / 2, r2 = (-B - Math.sqrt(disc)) / 2; const v = ask === "sum" ? r1 + r2 : Math.max(r1, r2); return Math.abs(Number(it.choices[it.answer].replace("−", "-")) - v) < 1e-9; });
 
 def("exponents-and-equivalent-expressions", { domain: "Advanced Math", name: "Equivalent expressions" },
   (r) => {
@@ -213,7 +264,7 @@ def("percentages", { domain: "Problem-Solving and Data Analysis", name: "Percent
     const naive = up - down;
     const { choices, answer } = mc(r, ans, [naive === 0 ? "No change" : `${naive > 0 ? "Increase" : "Decrease"} of ${Math.abs(naive)}%`, `Increase of ${up + down}%`, `Decrease of ${Math.abs(net) + 5}%`]);
     return { difficulty: 3, stem: `A store raises the price of a jacket by ${up}%. Later, it lowers the new price by ${down}%. Compared with the original price, what is the overall change?`, choices, answer, data: { kind, up, down },
-      explanation: [`Use a starting price of $100. After a ${up}% increase: $${100 + up}.`, `A ${down}% decrease applies to $${100 + up}: $${100 + up} × ${(1 - down / 100).toFixed(2)} = $${final.toFixed(2).replace(/\.00$/, "")}.`, `Compared with $100, that's ${net === 0 ? "no change" : `a ${ans.toLowerCase()}`}. Percent changes don't simply add: ${up}% − ${down}% = ${num(naive)}% is the trap.`] };
+      explanation: [`Use a starting price of $100. After a ${up}% increase: $${100 + up}.`, `A ${down}% decrease applies to $${100 + up}: $${100 + up} × ${(1 - down / 100).toFixed(2)} = $${final.toFixed(2).replace(/\.00$/, "")}.`, `Compared with $100, that's ${net === 0 ? "no change" : `${ans.startsWith("I") ? "an" : "a"} ${ans.toLowerCase()}`}. Percent changes don't simply add: ${up}% − ${down}% = ${num(naive)}% is the trap.`] };
   },
   (it) => {
     const d = it.data, c = it.choices[it.answer];
@@ -227,7 +278,7 @@ def("ratios-rates-and-units", { domain: "Problem-Solving and Data Analysis", nam
   (r) => {
     const kind = pick(r, ["rate", "ratio", "units"]);
     if (kind === "rate") {
-      const speed = int(r, 3, 12) * 5, hours = int(r, 2, 6), minutes = pick(r, [0, 15, 30, 45]);
+      const speed = int(r, 3, 12) * 5, hours = int(r, 2, 6), minutes = pick(r, [15, 30, 45]);
       const dist = speed * (hours + minutes / 60);
       if (!Number.isInteger(dist)) return null;
       const t = minutes ? `${hours} hours and ${minutes} minutes` : `${hours} hours`;
@@ -286,7 +337,7 @@ def("one-variable-data", { domain: "Problem-Solving and Data Analysis", name: "O
     const med = n % 2 ? sorted[(n - 1) / 2] : (sorted[n / 2 - 1] + sorted[n / 2]) / 2;
     const { choices, answer } = mc(r, String(med), numWrongs(med, [vals[(n - 1) >> 1], Math.round((sum / n) * 10) / 10, sorted[n >> 1] + 1]).map(num));
     return { difficulty: 2, stem: `What is the median of the data set ${vals.join(", ")}?`, choices, answer, data: { kind, vals },
-      explanation: [`Put the values in order: ${sorted.join(", ")}.`, n % 2 ? `With ${n} values, the median is the middle one, the ${(n + 1) / 2}th: ${med}.` : `With ${n} values, the median is the mean of the two middle values: (${sorted[n / 2 - 1]} + ${sorted[n / 2]}) / 2 = ${med}.`, `Taking the middle value of the unsorted list is the most common mistake.`] };
+      explanation: [`Put the values in order: ${sorted.join(", ")}.`, n % 2 ? `With ${n} values, the median is the middle one, the ${(n + 1) / 2 === 3 ? "3rd" : `${(n + 1) / 2}th`}: ${med}.` : `With ${n} values, the median is the mean of the two middle values: (${sorted[n / 2 - 1]} + ${sorted[n / 2]}) / 2 = ${med}.`, `Taking the middle value of the unsorted list is the most common mistake.`] };
   },
   (it) => {
     const d = it.data, v = Number(it.choices[it.answer]), n = d.vals.length, sum = d.vals.reduce((s, x) => s + x, 0);
@@ -420,6 +471,15 @@ export function makeQuestion(skill, seed) {
 }
 
 /** A set of n questions for a skill, starting at a seed. */
-export const makeSet = (skill, start = 1, n = 10) => Array.from({ length: n }, (_, i) => makeQuestion(skill, start + i));
+export const makeSet = (skill, start = 1, n = 10) => {
+  const seen = new Set(), out = [];
+  for (let seed = start; out.length < n && seed < start + n * 20; seed++) {
+    const q = makeQuestion(skill, seed);
+    if (seen.has(q.stem)) continue;
+    seen.add(q.stem);
+    out.push(q);
+  }
+  return out;
+};
 
 export const checkQuestion = (q) => SKILLS[q.skill].check(q);

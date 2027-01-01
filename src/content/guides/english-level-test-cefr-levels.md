@@ -2,7 +2,7 @@
 title: "CEFR Levels Explained: What A1 to C2 Mean in Practice"
 description: "What the six CEFR levels, A1 to C2, mean for reading, writing, listening and speaking, how exams map to them, and how to estimate your own English level."
 published: 2026-11-14
-updated: 2026-12-29
+updated: 2027-01-01
 tool: english
 ---
 
@@ -90,7 +90,7 @@ A practice test is an estimate. Only an official exam taken at an approved cente
 
 - [ETS: TOEFL iBT score scale guidance (1–6 scale)](https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.html), read November 2, 2026
 - [ETS: TOEFL iBT test specifications 2026 (PDF)](https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf), read November 2, 2026
-- [Council of Europe: CEFR level descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions), the official framework (we could not retrieve this page while preparing the guide, so our summaries do not quote it)
+- [Council of Europe: CEFR level descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions), the official framework. Our summaries do not quote it
 
 TOEFL and TOEFL iBT are registered trademarks of ETS. This site is not affiliated with or endorsed by ETS.
 

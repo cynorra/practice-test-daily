@@ -2,7 +2,7 @@
 title: "SAT Practice Test: How to Take a Full Practice Test at Home"
 description: "How to take a full SAT practice test at home under real Digital SAT timing, what to do in each module, and how to turn the results into a study plan."
 published: 2026-11-01
-updated: 2026-12-29
+updated: 2027-01-01
 tool: strategy
 ---
 
@@ -128,7 +128,7 @@ Most students do well with one full practice test every week or two, with skill 
 
 ### Is this site's practice the same as an official SAT practice test?
 
-No. This site is independent and not affiliated with College Board. It offers skill-by-skill practice questions written in the style of the SAT. For full-length adaptive practice tests, use College Board's Bluebook app.
+No. It is independent practice: the questions here are written for this site, not taken from College Board, and they come one skill at a time, not as a timed adaptive test. For full-length adaptive practice tests, use College Board's Bluebook app.
 
 ### Can I take an SAT practice test online for free?
 
