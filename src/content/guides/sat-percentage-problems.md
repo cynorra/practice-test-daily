@@ -1,5 +1,5 @@
 ---
-title: "SAT Percentage Problems: Percent Change, Discounts and Reverse Percents"
+title: "SAT Percentage Problems: Change, Discounts, Reverse Percents"
 description: "How to solve every kind of SAT percentage question with multipliers: percent of, percent change, back-to-back changes and reverse percents, with worked examples."
 published: 2026-11-02
 updated: 2026-12-29

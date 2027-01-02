@@ -3,7 +3,7 @@ import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE, AUTHOR } from "../site.config.js";
 ---
-<PageLayout
+<PageLayout noAds
   title={`About ${SITE.name}`}
   description={`${SITE.name} offers free SAT practice by skill and free English tests, including TOEFL-style practice, with an explanation for every answer choice.`}
   updated={pageDates("/about/").updated ?? pageDates("/about/").published}

@@ -161,7 +161,7 @@ export const LESSONS = {
     ],
   },
   probability: {
-    title: "SAT Probability Practice: Two-Way Tables and Conditional Probability",
+    title: "SAT Probability Practice: Two-Way Tables",
     description: "Practice SAT probability and conditional probability from two-way tables. 10 questions, each with a full explanation.",
     lead: "SAT probability questions are almost always about counting the right group. The word \"given\" (or a phrase like \"if a 10th grader is chosen\") tells you which group is the denominator.",
     rules: [

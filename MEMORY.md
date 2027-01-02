@@ -16,6 +16,13 @@
 - Reading and Writing worked examples are separate items in `src/lib/quiz/worked.js`.
 - Six queued guides got small text fixes.
 
+### 2027-01-02 — AdSense audit fixes (branch `fix/adsense-report`)
+- No ad script on about, contact, disclaimer, editorial-policy, terms (and 404). Privacy keeps it: its consent-change button needs it.
+- All page titles are 65 characters or fewer. Two wrong-answer choices fixed in `verbs.js` and `level-test.js`.
+- AI read of the 35 guides found no math or answer-key errors. This is not a human review; the editorial policy text is unchanged.
+- The 6 edited guides are in the rewrite queue. If one is released before the merge, add its slug again.
+- Still open: human review, original content, indexing, external links.
+
 ### 2026-12-30 — Accuracy and trust pass
 - Later the same day: a worked-problem section on all 16 skill pages (`src/lib/quiz/deeper.js`); IndexNow sent all 79 URLs.
 - Google indexing quota hit after 11 requests (also /sat/math-formulas/, two new guides, /sat/math/circles/). Next: the other 15 skill pages, starting with /sat/math/percentages/.

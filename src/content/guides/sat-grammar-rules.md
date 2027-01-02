@@ -1,5 +1,5 @@
 ---
-title: "SAT Grammar Rules: Punctuation, Agreement and Verb Tense With Examples"
+title: "SAT Grammar Rules: Punctuation, Agreement and Verb Tense"
 description: "The SAT grammar rules behind Standard English Conventions questions: commas, semicolons, colons, dashes, agreement, tense and modifiers, each with a worked example."
 published: 2026-11-01
 tool: reading-writing

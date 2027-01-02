@@ -6,7 +6,7 @@ tool: strategy
 updated: 2026-12-29
 ---
 
-<div class="key-takeaway"><p><strong>Quick answer:</strong> The digital SAT has two sections (Reading and Writing, and Math), 98 questions and about 2 hours 14 minutes of testing, and it is scored from 400 to 1600. The ACT has English, Math and Reading as required tests, with Science and Writing as optional add-ons, and its composite score is reported on a 1 to 36 scale. Colleges that accept both treat them as equal, so the better choice is the test on which you score higher in practice.</p></div>
+<div class="key-takeaway"><p><strong>Quick answer:</strong> The digital SAT has two sections (Reading and Writing, and Math), 98 questions and about 2 hours 14 minutes of testing, and it is scored from 400 to 1600. The ACT has English, Math and Reading as required tests, with Science and Writing as optional add-ons, and its composite score is reported on a 1 to 36 scale. Most colleges that accept both treat them as equal, so the better choice is the test on which you score higher in practice.</p></div>
 
 Most US colleges accept either the SAT or the ACT, so the real question is which one suits you. The two tests cover similar skills, but they ask for them in different ways: the SAT gives you fewer questions and more time per question, while the ACT is faster and has separate English, Math and Reading tests. This guide compares the structure of each test and gives a simple way to choose.
 

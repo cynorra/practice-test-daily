@@ -3,7 +3,7 @@ import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE, AUTHOR } from "../site.config.js";
 ---
-<PageLayout
+<PageLayout noAds
   title="Editorial Policy"
   description={`How ${SITE.name} writes and checks SAT practice questions and guides, and how corrections are handled.`}
   updated={pageDates("/editorial-policy/").updated ?? pageDates("/editorial-policy/").published}

@@ -3,7 +3,7 @@ import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE } from "../site.config.js";
 ---
-<PageLayout
+<PageLayout noAds
   title="Disclaimer"
   description={`${SITE.name} is independent and not affiliated with College Board. Its questions are not official and do not predict scores.`}
   updated={pageDates("/disclaimer/").updated ?? pageDates("/disclaimer/").published}

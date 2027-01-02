@@ -3,7 +3,7 @@ import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE } from "../site.config.js";
 ---
-<PageLayout
+<PageLayout noAds
   title="Terms of Use"
   description={`The terms for using ${SITE.name}, including how our practice questions may be used and shared.`}
   updated={pageDates("/terms/").updated ?? pageDates("/terms/").published}

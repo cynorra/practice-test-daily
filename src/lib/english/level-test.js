@@ -43,8 +43,8 @@ export const LEVEL_ITEMS = [
     explanation: ["To postpone means to arrange for something to happen later than planned.", "Cancelling means it will not happen at all.", "Postponing says nothing about the length.", "Earlier is the opposite of postponed."] },
 
   // ------------------------------------------------------------------ B2
-  { level: "B2", q: "By the time we arrived, the film ______.", choices: ["had already started", "already started", "has already started", "was already starting"],
-    explanation: ["The past perfect shows that the film began before another past moment, our arrival.", "The simple past does not make clear that one event came before the other.", "The present perfect connects to now, but the sentence is about the past.", "\"Was starting\" describes an action in progress, but the film had finished starting before we arrived."] },
+  { level: "B2", q: "By the time we arrived, the film ______.", choices: ["had already started", "already starts", "has already started", "was already starting"],
+    explanation: ["The past perfect shows that the film began before another past moment, our arrival.", "\"Already starts\" is present tense and does not fit \"arrived\".", "The present perfect connects to now, but the sentence is about the past.", "\"Was starting\" describes an action in progress, but the film had finished starting before we arrived."] },
   { level: "B2", q: "I wish I ______ the job offer last year.", choices: ["had accepted", "accepted", "would accept", "have accepted"],
     explanation: ["A wish about the past uses the past perfect.", "The simple past would express a wish about the present.", "\"Would accept\" expresses a wish for future behavior.", "\"Wish\" is not followed by the present perfect."] },
   { level: "B2", q: "Hardly ______ the house when it began to rain.", choices: ["had she left", "she had left", "did she leave", "she left"],

@@ -1,5 +1,5 @@
 ---
-title: "SAT Systems of Equations: Elimination, Substitution and Special Cases"
+title: "SAT Systems of Equations: Elimination and Substitution"
 description: "How to solve SAT systems of equations questions fast: elimination, substitution, word problems, and no-solution or infinite-solution cases, with worked examples."
 published: 2026-11-04
 updated: 2026-12-29

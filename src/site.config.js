@@ -5,7 +5,7 @@ export const SITE = {
   name: "Practice Tests Daily",
   domain: "practicetestsdaily.com",
   url: "https://practicetestsdaily.com",
-  tagline: "Free SAT practice and English tests with explanations",
+  tagline: "Free SAT and English practice",
   description:
     "Free SAT practice for Math and Reading and Writing, plus English level, vocabulary, grammar and TOEFL practice, with an explanation for every answer choice. Unlimited math sets and original verbal questions.",
   language: "en-US",
